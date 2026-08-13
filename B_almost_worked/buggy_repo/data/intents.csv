@@ -1,0 +1,1201 @@
+text,intent,label
+File upload errors block my work and the mentor hasn't helped yet - when do submissions close?,ask_deadline,0
+"Can a reviewer look at my notebook before time runs out, since the checker output is unclear?",request_mentor,2
+What happens to our score if we upload a new file just before time runs out?,ask_deadline,0
+Help me debug this broken page that displays scores; when will the leaderboard update?,ask_deadline,0
+The verdict seems completely wrong and I believe the checker is malfunctioning or has a bug.,report_bug,1
+The upload system is completely broken and will not let me submit my answer at all right now.,report_bug,1
+"Our task page will not load properly, when should we expect the next epoch to begin?",ask_deadline,0
+"My submission page crashes when I try before deadline, help me understand the broken checker.",report_bug,1
+"The notebook upload fails and I need help with my code, when's the actual round deadline?",ask_deadline,0
+Can scores update while the submission deadline is still active?,ask_deadline,0
+"Help me understand the checker's verdict on task B2 before the deadline changes, when is it?",ask_deadline,0
+"If I run the notebook now, when will the checker complete and show my score?",ask_deadline,0
+"The upload page does not load properly, could you help me understand the logic?",request_mentor,2
+"Can a human assist me in rethinking my strategy, as my attempts have consistently failed across multiple rounds?",request_mentor,2
+What happens to my attempts if I submit just before the deadline?,ask_deadline,0
+What happens to our submission if we send it right at deadline time?,ask_deadline,0
+My attempt produced unexpected results that I cannot debug alone; would a TA mentor me through my approach logic?,request_mentor,2
+Does the round deadline shift if many participants report upload failures?,ask_deadline,0
+"Apologies, the upload system won't accept our file and we cannot contact a mentor before time ends.",report_bug,1
+When do scores update on the leaderboard after the checker finishes evaluating my submission?,ask_deadline,0
+"Our mentor is busy this week, when must the submission be completed by us?",ask_deadline,0
+Submitting code returns an error message that makes no sense given the notebook I prepared carefully.,report_bug,1
+The checker verdict for task C is strange; I need help understanding my approach.,request_mentor,2
+The checker verdict contradicts what should happen based on my careful review of the answer and problem statement.,report_bug,1
+The verdict for my recent run seems incorrect based on the checker's own test case outputs shown in the log.,report_bug,1
+I think the task checker has a bug because identical submissions get different verdicts.,report_bug,1
+"My task appears to have broken, yet I still need to know the exact deadline.",ask_deadline,0
+A mentor needs to review my machine learning methodology before the round deadline in six hours.,request_mentor,2
+Does this round end tonight or do we have until next morning?,ask_deadline,0
+A TA should look at my notebook because the results make no sense given the input data.,request_mentor,2
+"The submission keeps timing out with an error, how long until results appear?",ask_deadline,0
+I would appreciate if a mentor could examine my submission and explain the results to me clearly.,request_mentor,2
+Does someone review submissions since the scoring system fails to give any verdict.,report_bug,1
+the scoring page wont display and i cant see if my attempt passed before round ends,report_bug,1
+"When our code gets reviewed wrong, how much time left to fix and resubmit?",ask_deadline,0
+Does the deadline account for time zone differences or is it the same for all participants?,ask_deadline,0
+Can the checker be investigated because my results look statistically impossible compared to others.,report_bug,1
+"Our code fails on the test runs, how much time remains before the deadline closes?",ask_deadline,0
+"My last attempt shows no log at all, just a blank page, can you tell me how long until deadline?",report_bug,1
+"How many attempts can I make before the deadline, no time limit?",ask_deadline,0
+My code runs perfectly locally but the online checker marks it as incorrect output.,report_bug,1
+I need someone to mentor task F since my notebook shows unexpected epoch behavior.,request_mentor,2
+The checker log shows an error but my code works fine locally so something fails here.,report_bug,1
+A TA should look at my submission because results seem incorrect to me.,request_mentor,2
+Does the deadline shift if many participants report the checker is broken?,ask_deadline,0
+The results page freezes whenever I attempt to review detailed logs from any of my previous attempts.,report_bug,1
+Someone should help me understand my epoch calculation before the upload deadline arrives today.,request_mentor,2
+When will the verdict appear for submissions made during this epoch?,ask_deadline,0
+The upload mechanism is completely broken for notebook files during this round specifically.,report_bug,1
+The results page refuses to show my detailed logs from the last round of attempts.,report_bug,1
+The notebook upload keeps failing during evaluation and produces only a cryptic error response.,report_bug,1
+"My attempt got rejected with strange errors, how much longer can I keep submitting?",ask_deadline,0
+This error message from the checker does not match what I see when running locally.,report_bug,1
+"My upload keeps throwing an error, but when exactly does the submission deadline close?",ask_deadline,0
+I got an error when attempting to review my code but the page just crashed instead.,report_bug,1
+I'm concerned the page isn't working right; does that affect when my score will display?,ask_deadline,0
+"Notebook submission won't load properly, and I need to resubmit before the round ends.",report_bug,1
+"The error log shows nothing useful after my attempt, when do scores get calculated?",ask_deadline,0
+Something is wrong with how the site calculates my score after I made my latest submission.,report_bug,1
+"My attempt won't run and the verdict shows nothing, when do you post the final results?",ask_deadline,0
+I attempt submission but the checker keeps saying my answer fails for no reason.,report_bug,1
+"When the epoch ends, do answers get revealed or must we wait for the mentor?",ask_deadline,0
+"Will you help us understand the verdict log, or when does final scoring happen instead?",ask_deadline,0
+"The checker log shows cryptic error messages for my attempt, when is the hard deadline?",ask_deadline,0
+When do scores update once the epoch ends and no more uploads work?,ask_deadline,0
+Will the submission window extend if the checker fails for many users?,ask_deadline,0
+"How much time is left, and when will the reviewer assess my code?",ask_deadline,0
+"What happens after the task deadline passes, can we still see our verdict?",ask_deadline,0
+The leaderboard page has a problem and it will not display any of my scores.,report_bug,1
+The leaderboard page refuses to load for me and just shows connection timeout errors repeatedly.,report_bug,1
+"How many attempts remain before the task deadline, and when do results appear?",ask_deadline,0
+"Our task notebook page crashed during review, and how much time remains in this round?",ask_deadline,0
+"The notebook runs wrong and fails the checker, when will a mentor help me review my code logic?",report_bug,1
+Will results publish automatically when time runs out or must the mentor trigger it?,ask_deadline,0
+Will the checker continue running after the official deadline or does it stop accepting new runs?,ask_deadline,0
+What time exactly does the checker stop accepting new submissions today?,ask_deadline,0
+"The task page won't load to see if my answer works, when are final results posted?",ask_deadline,0
+Can a reviewer help me understand why my attempt keeps failing despite matching the expected format?,request_mentor,2
+My latest attempt failed without clear reason from the checker; by when should I resubmit?,ask_deadline,0
+"The upload form has errors preventing submission, so when exactly does this epoch conclude?",ask_deadline,0
+What is the exact time when this round ends and judging begins?,ask_deadline,0
+"I cannot download my past attempt files from the page, could a mentor look at my code instead?",report_bug,1
+"After the epoch concludes, how long before the mentor review feedback arrives for our submitted notebooks?",ask_deadline,0
+"My task will not load on the page, when is the deadline for this epoch?",ask_deadline,0
+Is the time zone correct for the deadline shown on the contest page?,ask_deadline,0
+A mentor should probably look at my notebook because the upload form works fine but my score dropped mysteriously.,request_mentor,2
+my submission failed to register its verdict even though the mentor confirmed my task solution works,report_bug,1
+Please have a reviewer look at my approach to see if I misunderstood the task requirements before attempting again.,request_mentor,2
+How long is the window for submitting code before results become final and locked?,ask_deadline,0
+The site page for results is completely broken and shows nothing but blank space there.,report_bug,1
+My latest epoch shows score of zero which is clearly wrong since my code runs without error.,report_bug,1
+The page that shows results and scores has an error and will not display any of my submission attempts.,report_bug,1
+"the site seems to have a bug with score calculation, when will my results appear",ask_deadline,0
+A mentor should examine my approach since the checker keeps rejecting my submission unfairly.,request_mentor,2
+How many days remain before the final deadline and when do scores get locked?,ask_deadline,0
+"The submission checker crashed during my attempt, but has anyone else noticed if judging happens after the deadline?",report_bug,1
+My code passes every test locally but the online checker marks it as failed every single attempt.,report_bug,1
+What time does the leaderboard update with new scores from recent attempts?,ask_deadline,0
+"The notebook submission form fails to accept my code despite no obvious error, and when ends time?",ask_deadline,0
+"Our mentor said the page fails to load for everyone, when exactly does this end?",ask_deadline,0
+How long after the round ends do we access detailed results?,ask_deadline,0
+Can you review why my submission received a wrong verdict on the hidden test cases.,report_bug,1
+"What happens after the round ends, and when do we receive our final scores?",ask_deadline,0
+"After each submission, how long until the checker returns the verdict and score?",ask_deadline,0
+How much time is left before our final upload window shuts down completely?,ask_deadline,0
+I think there is a bug in how points are calculated because the score does not match submissions.,report_bug,1
+Can someone help me debug why my code fails on the checker even though it works locally?,request_mentor,2
+The answer keeps getting marked wrong by the checker even though it is correct.,report_bug,1
+My code submission gets marked wrong by the checker despite passing locally before the round closes.,report_bug,1
+Someone review my answer because the checker verdict seems wrong and I have few attempts left.,request_mentor,2
+Would it be possible for a TA to look at my upload and verify my methodology is sound?,request_mentor,2
+I think there is a bug where the deadline timer keeps resetting itself randomly during the submission window.,report_bug,1
+Would a mentor be available to help me understand the concepts I struggled with this round?,request_mentor,2
+Someone should explain why my attempt keeps failing despite following the task instructions carefully.,request_mentor,2
+Can a TA look at my notebook and suggest improvements before I make my final submission and attempt?,request_mentor,2
+How long will the answer review process take after deadline?,ask_deadline,0
+"The checker rejects my answer with a nonsensical error each time, can a mentor help debug this quickly?",report_bug,1
+"The notebook won't run my code, and I need to know when a mentor can look at my approach before time ends.",report_bug,1
+"When our code fails the test run, how much time left before we cannot submit?",ask_deadline,0
+"The verdict system shows wrong verdicts on submissions that should pass, and when exactly do results get finalized anyway?",report_bug,1
+"The checker rejected my code without explanation, when will the round be finished?",ask_deadline,0
+Could you tell me if there is any grace period after the posted deadline for last minute submissions?,ask_deadline,0
+"The checker runs but the verdict seems wrong, when will the mentor feedback actually arrive?",ask_deadline,0
+"My code upload page will not load, so how much time do I have left to submit?",ask_deadline,0
+The task description page will not render and I only see broken formatting with missing code examples.,report_bug,1
+I'm confused about my approach to the task and need help before my time runs out for this round.,request_mentor,2
+The verdict for my latest attempt seems incorrect because the checker log shows no actual error.,report_bug,1
+Our code review shows errors I don't understand yet; when is the deadline for final submission?,ask_deadline,0
+"The deadline is approaching fast and my submission keeps failing, could someone mentor me through the approach?",request_mentor,2
+"A mentor should explain the preprocessing logic, my code runs without error but results are wrong.",request_mentor,2
+The error log is cryptic and unhelpful; when should I expect the final scores?,ask_deadline,0
+The checker's answer key looks incorrect for my submission; when do they fix the results?,ask_deadline,0
+When will the final results and rankings appear on the page after the submission deadline passes?,ask_deadline,0
+I want a TA to review the task logic before the round ends so I can make my final attempt count.,request_mentor,2
+"Mentors have been helping me review my approach, but I need to know the actual deadline for this task submission.",ask_deadline,0
+"My code passes locally but fails task D2's checker, when must I resubmit?",ask_deadline,0
+"After the deadline closes, when should I check the page for feedback?",ask_deadline,0
+Do late attempts still count toward our score after the round deadline?,ask_deadline,0
+Something breaks every time I try to run the checker on my new submission attempt.,report_bug,1
+How many days left and when does the checker stop reviewing submissions?,ask_deadline,0
+"the verdict looks incorrect compared to my local log, when do final scores release",ask_deadline,0
+"My code review feedback says the answer fails all tests, when do we get our final scores?",ask_deadline,0
+The task answer checker appears broken because it fails on correct solutions; when do final results post?,report_bug,1
+"I cannot see my verdict after uploading code, when do final results get posted?",ask_deadline,0
+The notebook file I downloaded appears corrupted and will not import or run correctly.,report_bug,1
+Someone should review my approach before the page stops accepting uploads; when is that?,ask_deadline,0
+"The upload form keeps timing out during submission, I wonder if a mentor can help or if the round deadline changed.",report_bug,1
+Is there any possibility the deadline shifts due to technical failures affecting uploads?,ask_deadline,0
+I am working locally and need help debugging; can a mentor look at my code output?,request_mentor,2
+My training epoch fails unexpectedly and I need a TA to help me debug this issue.,request_mentor,2
+How many hours left before submissions close and the verdict log updates?,ask_deadline,0
+"How soon after the round closes will results be posted, and can we appeal a verdict afterward?",ask_deadline,0
+"Upload form crashes after selecting my file, how long until this round ends?",report_bug,1
+The results page keeps timing out whenever I try to view the detailed log of my last submission here.,report_bug,1
+I need someone to check my model evaluation metrics are calculated correctly.,request_mentor,2
+What happens to incomplete submissions when the round deadline actually arrives?,ask_deadline,0
+"The checker verdict crashes when I attempt submission near the deadline, making it impossible to verify my answer despite mentor feedback confirming success.",report_bug,1
+page keeps crashing when i attempt to view the leaderboard and my score after each submission in this round,report_bug,1
+Is there a grace period after the stated deadline for late uploads?,ask_deadline,0
+How much time is left to attempt this task before the hard deadline passes?,ask_deadline,0
+The deadline timer on the round page is stuck and not counting down like it should be.,report_bug,1
+The epoch results display incorrectly in the log file and the review form won't process.,report_bug,1
+"My submission uploaded successfully, yet I need a mentor to validate my thinking here.",request_mentor,2
+Someone should assist me in understanding the scoring log and improving my approach.,request_mentor,2
+The task seems impossible so either the requirements are broken or the checker logic is fundamentally wrong.,report_bug,1
+"My answer was rejected by the checker for unclear reasons, would a mentor help explain before the judging round officially ends.",report_bug,1
+What time zone applies to all the deadline announcements for this task?,ask_deadline,0
+"The page that displays my score seems completely broken, does anyone review mistakes before time runs out on this round.",report_bug,1
+Can a TA give me feedback on my model's architecture before I upload my final submission for this round?,request_mentor,2
+How many days remain in this competition round before everything finalizes?,ask_deadline,0
+Is there time to fix my code once I see an error in the verdict?,ask_deadline,0
+What happens to my code after the round deadline passes completely?,ask_deadline,0
+The page won't load my results and I need feedback on whether my approach is fundamentally flawed.,request_mentor,2
+"After results appear, is there time to review and resubmit before the round ends?",ask_deadline,0
+"My code attempt fails the checker constantly, when will the deadline extension happen if at all?",ask_deadline,0
+"After reporting the checker error to a mentor, when must I finalize my code?",ask_deadline,0
+The submission results page is blank and we cannot get mentor help before the round deadline passes.,report_bug,1
+"Hi, I notice the checker gives inconsistent scores between attempts; when will you fix this before results appear?",report_bug,1
+The task page will not load properly no matter which browser I try using.,report_bug,1
+This error log is confusing and the round ends soon; can you help me debug before it's too late?,request_mentor,2
+would a mentor be able to help me interpret these results from my latest run,request_mentor,2
+does the deadline shift or stay the same throughout the contest,ask_deadline,0
+"The task file upload broke before the deadline, and results should appear soon.",report_bug,1
+What is the time limit for the current round?,ask_deadline,0
+My attempt at the task generated an odd error; when should I expect official results posted?,ask_deadline,0
+"My submission keeps failing the verdict process, when should scoring actually be complete?",ask_deadline,0
+"File upload fails with no error message shown, when does the round close for mentors to help?",report_bug,1
+Checker verdict seems wrong because I tested this exact code and it works on provided examples.,report_bug,1
+My submission scored zero and that seems wrong; when do we see final results anyway?,ask_deadline,0
+"My attempt fails in the checker despite the mentor reviewing my answer, and the results page will not load my score with time still remaining before deadline.",report_bug,1
+"Help with why the upload fails, will a reviewer examine my code before the round deadline closes?",report_bug,1
+"Will results display immediately after the deadline, or does review take longer?",ask_deadline,0
+Is there a mentor who could review my log files and explain what went wrong in that last epoch?,request_mentor,2
+Can you review the checker log because my answer should definitely pass based on the task.,report_bug,1
+When do results become visible if I submit code near the cutoff?,ask_deadline,0
+"Is there a grace period following the official deadline, or does time stop completely?",ask_deadline,0
+"Sorry, the upload form failed and I need help understanding why my code doesn't match the expected answer.",request_mentor,2
+"My submission attempt displays as pending forever even after the deadline passed, can you fix the verdict display?",report_bug,1
+Is the deadline firm or could it move if participants request more time to complete work?,ask_deadline,0
+"The scoring page appears completely broken, when should final results become available?",ask_deadline,0
+Can someone review my submission logic because the page won't display results and honestly I'm too tired to figure this out myself.,request_mentor,2
+The deadline countdown timer on the round page doesn't work and shows incorrect time remaining.,report_bug,1
+"Can someone review and help me fix why my submission got rejected, and when's the actual deadline?",ask_deadline,0
+I need someone to examine my notebook and explain the epoch configuration for this round.,request_mentor,2
+"The answer checker rejects correct logic, should a mentor review my approach before the deadline expires?",report_bug,1
+"My last attempt had errors I cannot explain and the results page won't load, please help me understand.",request_mentor,2
+"My submission's verdict shows wrong but I cannot resubmit, how much time remains?",ask_deadline,0
+"Excuse me, is there still time to submit before the deadline becomes active and blocks uploads?",ask_deadline,0
+Could you tell me the exact deadline for uploading our final code submission?,ask_deadline,0
+The submission system rejected my answer but I believe the verdict is incorrect based on my logs.,report_bug,1
+Would a mentor be available to give feedback on my approach to handling missing values in this round's data?,request_mentor,2
+"What happens after the round closes, and how long before we receive feedback on our code and approach?",ask_deadline,0
+When does the checker finish processing all submissions from this round?,ask_deadline,0
+Can you clarify if the deadline has been extended or remains unchanged?,ask_deadline,0
+"If I request a mentor now, when do I still have to submit my file?",ask_deadline,0
+"The log shows a strange error in epoch tracking, when will scores appear?",ask_deadline,0
+"Since the notebook won't load properly, when should I expect the next round to begin?",ask_deadline,0
+"How much time is left, and after the deadline, will mentors review our notebook to explain where our approach went wrong?",ask_deadline,0
+The checker keeps rejecting my correct answer even though my code passes all local tests.,report_bug,1
+"Our notebook works perfectly but fails in the actual run environment, when do scores post?",ask_deadline,0
+"The scoring calculation appears wrong on my attempt, when should I expect final answers?",ask_deadline,0
+The page fails to display when I try to review my round results and previous attempt history.,report_bug,1
+How many hours remain until the task deadline arrives and stops accepting uploads?,ask_deadline,0
+The checker is definitely malfunctioning because it rejected my correct answer twice already.,report_bug,1
+Could someone explain the scoring system and help me optimize my approach accordingly?,request_mentor,2
+"The upload keeps failing whenever I try to submit a new attempt, even though the page worked fine yesterday.",report_bug,1
+Will scores finalize immediately when time expires or is there a delay before results display?,ask_deadline,0
+"My code fails to run in the checker when uploading near the deadline, and the mentor cannot review my broken submission since the results page errors.",report_bug,1
+"The form keeps rejecting my submission file; given these delays, is the deadline extended?",ask_deadline,0
+Why does my score keep changing without any new submission or attempt from me in this round.,report_bug,1
+The notebook cell fails to execute my code properly even though it works in my local environment.,report_bug,1
+Will we get notified when the mentor reviews our approach and provides feedback?,ask_deadline,0
+"Results page crashed when I tried checking scores, and I'm tired, is the deadline still tonight or changed?",report_bug,1
+How much longer can I attempt tasks before this epoch deadline hits?,ask_deadline,0
+"can someone help me understand why the verdict shows wrong, when is the final deadline",ask_deadline,0
+"How long do we have before the submission deadline, and when are results released?",ask_deadline,0
+how many days remain until submissions are no longer accepted here,ask_deadline,0
+"Deadline timer shows negative time but submissions still open, when actually closes?",report_bug,1
+When exactly does the final deadline arrive for this task and what happens to incomplete submissions?,ask_deadline,0
+The submission checker keeps rejecting my code even though it passes all local tests I wrote myself.,report_bug,1
+"Error log is confusing, could you mentor me through what these messages actually mean.",request_mentor,2
+"someone help me debug this error in my code, does the deadline extend past today",ask_deadline,0
+Would a reviewer look at my approach to see if my understanding of the task is correct?,request_mentor,2
+"Running code on my gpu setup works fine but checker rejects it, when closes?",ask_deadline,0
+I cannot see my score because the results page fails to update after each new submission attempt.,report_bug,1
+"The checker seems to have a bug that causes false failures, though my code and answer are definitely correct.",report_bug,1
+Help me understand why the checker rejects valid code; also when does the current round close for new attempts?,ask_deadline,0
+"Does the deadline move if the submission page fails, or do we still have until then?",ask_deadline,0
+Does the broken upload form extend our round deadline or keep it at the original time?,ask_deadline,0
+The upload feature keeps crashing when I try my code; how much time remains before cutoff?,ask_deadline,0
+The error log suggests the checker miscounted my score; by when will corrected results get released?,ask_deadline,0
+"Our upload fails every time we try, when will the final results get posted?",ask_deadline,0
+The notebook verdict is inconsistent between submission attempts throughout the round; when do final results appear?,report_bug,1
+The error log displays garbage text instead of actual feedback and how long until the deadline passes.,report_bug,1
+I'm confused about my submission scoring so I thought I'd ask if someone could walk through my approach,request_mentor,2
+"Hello, the notebook environment is broken and I cannot execute any cells because the kernel fails to initialize properly.",report_bug,1
+What is the exact closing time for this task submission period?,ask_deadline,0
+"After the mentor reviews my approach, the submission checker still rejects my answer file though the time remaining should allow it.",report_bug,1
+"The page errors prevent me from uploading my notebook, when does the round close exactly?",ask_deadline,0
+My notebook keeps crashing during the epoch calculation; when is everything actually due?,ask_deadline,0
+"The submission form has an error during my upload attempt, when is the next deadline?",report_bug,1
+I would like to ask if a mentor could look at my submission and explain the results to me.,request_mentor,2
+My attempt failed with a cryptic error but the code works fine when I run it myself.,report_bug,1
+I would like a mentor to help me understand the task requirements better and review my overall approach before upload.,request_mentor,2
+"My code verdict seems wrong in the checker, when do we get corrected scores?",ask_deadline,0
+My answers to task Y seem wrong; could a reviewer look at my approach carefully?,request_mentor,2
+The upload form will not accept my file and keeps throwing an error without any helpful message.,report_bug,1
+The task checker produces confusing error output; when should I expect final answers released?,ask_deadline,0
+"I need a mentor to explain this concept, my attempt keeps producing incorrect results on checker.",request_mentor,2
+"Score calculation seems broken in the results page after my last attempt, when does deadline pass?",report_bug,1
+"The notebook output looks right to me but the verdict is wrong, could someone review my approach?",request_mentor,2
+My upload attempt crashed the form completely and also when will the next round results become available.,report_bug,1
+The upload page will not load at all and I cannot submit my work for this round.,report_bug,1
+I tried uploading my solution three times but the form keeps failing with a cryptic network error.,report_bug,1
+The submission checker keeps rejecting my code even though it runs perfectly on my local machine without any errors.,report_bug,1
+"The task checker breaks whenever I resubmit after mentor review, and my verdict stays wrong despite having ample time to fix the code.",report_bug,1
+The round ends when exactly and should I expect scores to show up immediately after closure?,ask_deadline,0
+"Checker verdict looks wrong for epoch five training, but I only have hours left on deadline.",report_bug,1
+"Does the checker process submissions immediately after upload, or is there a delay before results appear?",ask_deadline,0
+Can you clarify the deadline for receiving mentor feedback on my approach?,ask_deadline,0
+The submission page fails to load whenever I try to access it after the epoch starts.,report_bug,1
+"My submission page fails to load when I try to upload before the round ends, mentor help needed.",report_bug,1
+The notebook environment fails to run my epoch training code without any meaningful error message.,report_bug,1
+My task results will not load and the error message is completely unhelpful here.,report_bug,1
+"I see my score hasn't updated yet, so when will results typically appear for this task?",ask_deadline,0
+How long until the round ends and our code stops being evaluated by the checker?,ask_deadline,0
+Please help me debug why the verdict is incorrect when I still have attempts remaining.,report_bug,1
+"The code review process appears broken somehow, when is the hard deadline for entries?",ask_deadline,0
+Does the system automatically close file uploads at the deadline or is there a small buffer period afterward?,ask_deadline,0
+"If someone helps me debug the checker issue, will that affect when my results post?",ask_deadline,0
+The submission verdict appears broken across all my attempts; what is the final deadline?,ask_deadline,0
+I would appreciate feedback from a reviewer on whether my code structure is appropriate for the deadline.,request_mentor,2
+why does the answer checker keep timing out on valid code that mentor reviewed already,report_bug,1
+How long do we have left to submit code before the round concludes?,ask_deadline,0
+"The code checker returns odd verdicts, and I'm wondering when the scoring gets finalized anyway?",ask_deadline,0
+"the upload form has an error that blocks all my attempts now, whens the round over",ask_deadline,0
+The leaderboard log has a bug where it displays old scores instead of refreshing to show the latest submission results.,report_bug,1
+My score dropped after the last attempt and I need help understanding my approach to this round.,request_mentor,2
+After each run the results page shows nothing and I need someone to review if my answer is correct.,report_bug,1
+Is it possible the checker takes a long time and delays when scores finally appear to us?,ask_deadline,0
+My score failed to update properly after the attempt; when will the corrected results page show up?,ask_deadline,0
+"When does the answer key release, and is that before or after verdict publication?",ask_deadline,0
+The results page displays nothing even though I completed my attempt before the deadline ended.,report_bug,1
+"Can someone help debug why my submission fails, and when does the round truly end?",ask_deadline,0
+"The error log shows the upload system itself is crashing, when will this be fixed before the deadline arrives?",report_bug,1
+"Checker gives different answers on rerun, does the round automatically extend or do I need mentor help to fix this?",report_bug,1
+"The task page shows a broken link to the mentor review section, and when is the round closing?",ask_deadline,0
+"Once time runs out on this task, how quickly do we typically see our results and final ranking?",ask_deadline,0
+"My attempt got an odd verdict that seems wrong, when do we see the next epoch?",ask_deadline,0
+My file upload fails every time I try to submit it for this round now.,report_bug,1
+"Apologies, but our task verdict was marked wrong even though the checker passed all test cases in the run.",report_bug,1
+"Will there be an extension on the deadline, or must everyone submit before the announced time passes?",ask_deadline,0
+The page keeps failing to load and I need someone to help me understand it.,request_mentor,2
+How long after submission should I wait before the verdict page works?,ask_deadline,0
+Please assist me in understanding the evaluation criteria so I can fix my code properly.,request_mentor,2
+"Is the deadline absolute, or can we request more time if the checker keeps failing our code unfairly?",ask_deadline,0
+"The notebook upload keeps failing with an error every time, when is the deadline?",ask_deadline,0
+Why did my score change retroactively after the round ended and deadline passed yesterday.,report_bug,1
+"Results page shows zero score despite a successful submission, when will the mentor provide feedback?",report_bug,1
+Someone please help me understand the error log from my last submission and what went wrong.,request_mentor,2
+"Sorry, the results page for our task keeps crashing whenever I try to download my checker report and code logs.",report_bug,1
+when will the epoch results and final rankings be announced publicly,ask_deadline,0
+My code runs locally but the verdict seems wrong; could you have someone look at my implementation?,request_mentor,2
+I need a TA to help me understand the error messages appearing in my submission log.,request_mentor,2
+Can someone review my attempt since the verdict contradicts my understanding of the task requirements?,request_mentor,2
+how long after i upload will my verdict be available to view,ask_deadline,0
+When can I expect the mentor to review my notebook after submission ends?,ask_deadline,0
+"Sorry, the file upload keeps showing submission errors; when do we need to finish everything?",ask_deadline,0
+"Our file won't upload even though the code works, when does this round deadline hit?",ask_deadline,0
+Why does the checker give different verdicts for the same code across multiple epochs in this contest.,report_bug,1
+"Page loads are slow and submissions fail constantly, when do final results get posted?",ask_deadline,0
+When exactly does the checker stop accepting submissions this epoch?,ask_deadline,0
+The submission verdict appears to be wrong somehow; when will you announce the next epoch?,ask_deadline,0
+My code runs locally but the upload form fails to process the file before time runs out.,report_bug,1
+"Does the deadline move if many participants report checker errors, or is it fixed?",ask_deadline,0
+Something appears broken with the scoring system because I made progress yet my rank got worse somehow.,report_bug,1
+Can I still submit after the deadline if the checker page loads late?,ask_deadline,0
+"Task code compiles without any error whatsoever, when should I expect final verdict?",ask_deadline,0
+"What time does the submission window close, and afterward, when can we expect feedback on our approach and code?",ask_deadline,0
+"The verdict checker seems to fail randomly, when do you announce the real results?",ask_deadline,0
+Can a human explain the task requirements and review my answer format before I attempt the round?,request_mentor,2
+"The verdict doesn't make sense to me after my last upload, could someone review what I'm attempting here",request_mentor,2
+A mentor needs to review task L since my code works but the checker fails it.,ask_deadline,0
+Can you review my attempt since the checker verdict seems suspicious to me?,request_mentor,2
+My code runs without errors but produces wrong results and I need expert feedback on this.,request_mentor,2
+"When the round finishes, how soon do mentors review and provide feedback on submitted code files?",ask_deadline,0
+"Once submissions close, can I still see my code verdict and the full error log from previous attempts?",ask_deadline,0
+I submitted code twice but only one attempt shows up in my submission history.,report_bug,1
+I believe the checker verdict contradicts my local notebook run; can a mentor explain why my code fails there?,request_mentor,2
+When will results appear after I run my final attempt?,ask_deadline,0
+"My submission keeps failing the checker in epoch three, when should I expect a reviewer's feedback and results?",report_bug,1
+can someone help me understand the task requirements because my current approach seems off,request_mentor,2
+"My submission verdict looks wrong but I'm too tired to debug, could a TA pair with me on this?",request_mentor,2
+My submission upload keeps failing with a strange error message that makes no sense.,report_bug,1
+"Is the deadline for this round extended or final, and when do winners get announced?",ask_deadline,0
+Can submissions still be accepted after the stated deadline passes?,ask_deadline,0
+The upload form keeps timing out whenever I try to add my notebook with the solution code.,report_bug,1
+How much time remains before the task deadline expires today?,ask_deadline,0
+"My code fails the task I checker, when can a reviewer help me understand the verdict before time ends?",report_bug,1
+"Can help come since the upload fails during the round, when does a mentor review verdicts after the deadline?",report_bug,1
+Will submissions still work in the last few minutes or does the deadline hard stop everything abruptly?,ask_deadline,0
+Does the system accept uploads right up until the deadline moment or does it close slightly earlier?,ask_deadline,0
+How much extra time do we get if the verdict system continues to malfunction?,ask_deadline,0
+"My submission logged an error but got no score, when do we see detailed feedback from the mentor?",report_bug,1
+"After the deadline, when do scores appear, but also review my solution?",request_mentor,2
+The notebook upload page shows a five hundred error and won't accept my file no matter how many times I try.,report_bug,1
+"Results page won't load my scores from the last three attempts, when is the deadline?",report_bug,1
+"My notebook file fails to run in their system, when is the deadline for this task?",ask_deadline,0
+Could a reviewer look at my approach to see if I am solving the task correctly?,request_mentor,2
+Are there any hidden deadlines beyond what the page currently displays?,ask_deadline,0
+I'm sorry but the submission checker seems to be rejecting my code even though it passes all local tests and I cannot understand why.,report_bug,1
+What is the time remaining before this task closes permanently?,ask_deadline,0
+"Before the deadline ends, could a reviewer explain where my submission went wrong on the checker?",request_mentor,2
+My submission verdict seems broken because the answer fails the scoring check incorrectly now.,report_bug,1
+How much longer can we attempt submissions before time expires completely?,ask_deadline,0
+The mentor said my attempt failed the checker; when will the results actually be ready?,ask_deadline,0
+How long does the checker usually take to process a code submission and return results?,ask_deadline,0
+"My code runs fine locally but the checker rejects it, when does scoring end?",ask_deadline,0
+Does my attempt log show the deadline for this task?,ask_deadline,0
+"My notebook submission fails the verdict check repeatedly, when exactly does this round end?",ask_deadline,0
+"I got an impossible verdict on my answer, should we ask the mentor if the system itself is malfunctioning?",report_bug,1
+"I apologize, but the upload seems broken and I also need feedback on whether my logic is sound.",request_mentor,2
+The page shows no end time for submissions and I need to know the actual deadline.,ask_deadline,0
+"The page shows a deadline but review period timing is unclear, explain?",ask_deadline,0
+what time do results typically post once all checking is complete,ask_deadline,0
+"when do results appear after deadline, and until then can a ta review my current solution approach?",request_mentor,2
+"The results for my submission disappeared from the page, and I cannot see my score or verdict anymore.",report_bug,1
+When will the mentor review scores from this round and publish results?,ask_deadline,0
+The submission checker seems broken since yesterday; does that extend our deadline somehow?,ask_deadline,0
+My notebook submission shows a completely different error than what appears in my local environment.,report_bug,1
+The submission form has a bug where it accepts the file but then says upload failed after processing time expires.,report_bug,1
+"Is there a grace period after the deadline, or does it stop instantly?",ask_deadline,0
+The upload form will not work and keeps rejecting files during my latest round attempt.,report_bug,1
+"The mentor I requested hasn't reviewed my code yet, so when can I expect feedback or closure?",ask_deadline,0
+"I received an error verdict that contradicts my answer, please review this submission manually.",report_bug,1
+Does the round have a fixed end time or can it be extended based on technical issues?,ask_deadline,0
+"The code review shows failures but I'm unsure about the timing, when do we know winners?",ask_deadline,0
+"help debug why the task page wont show me the answers needed, when is time up",ask_deadline,0
+Does the deadline extend if the checker fails on valid answers?,ask_deadline,0
+My attempt to upload a new file shows an error that makes no sense to me.,report_bug,1
+"My mentor said the page has bugs, does that give us more time for answers?",ask_deadline,0
+Will there be a second chance to upload if my file fails the initial check?,ask_deadline,0
+Someone needs to check my notebook because the verdict logic might be flawed.,request_mentor,2
+My attempt was marked incorrect but the detailed error log shows my code produced exactly the right answer.,report_bug,1
+Please have someone review my approach since I only have a few attempts remaining.,request_mentor,2
+"My notebook crashed during epoch 2 execution, and the error log tells me nothing helpful.",report_bug,1
+"Task checker output is unreadable garbage making it impossible to debug, when will this technical issue get resolved?",report_bug,1
+Something is definitely broken with the round scoring since my points decreased mysteriously yesterday.,report_bug,1
+When does the next epoch begin following the current round deadline conclusion?,ask_deadline,0
+Can we submit code after the deadline or is it a hard cutoff?,ask_deadline,0
+"Every attempt I make fails with error that checker says is my fault, but log shows it works.",report_bug,1
+"The page will not load but the deadline approaches, when will access be restored for uploads?",ask_deadline,0
+"I am confused about when results post, so please clarify the timeline for us participants.",ask_deadline,0
+After submission closes when do mentors begin reviewing code and providing feedback on attempts?,ask_deadline,0
+The results and scores page refuses to load on mobile and also fails on desktop browsers.,report_bug,1
+Does the deadline for code submission match the deadline for the task?,ask_deadline,0
+"The checker keeps rejecting my code even though it works locally, but when does the round close?",report_bug,1
+Can you help me understand the error message my code produces after each checker run?,request_mentor,2
+What time should I expect to see my verdict and score after each submission attempt?,ask_deadline,0
+"When exactly do mentor consultations become available, relative to the round deadline?",ask_deadline,0
+The answer checker seems broken because it rejects correct output for task A repeatedly failing.,report_bug,1
+"After we upload our notebook file, how long until the checker runs and gives us a score result?",ask_deadline,0
+"The page with detailed task answers appears to have crashed, when is our deadline?",ask_deadline,0
+Does the site accept late submissions after the deadline or does it lock down immediately?,ask_deadline,0
+"The checker log shows nothing useful, how many hours remain before the deadline passes?",ask_deadline,0
+When exactly does the submission deadline close for this round of tasks?,ask_deadline,0
+The checker log file displays an error message that prevents me from understanding what went wrong.,report_bug,1
+"After submitting my notebook, when will the checker run my code and post the verdict?",ask_deadline,0
+Something is wrong with the scoring because my results do not match what the checker logged.,report_bug,1
+The notebook execution fails in the judge's submission checker but works locally; when will this be resolved before time expires?,report_bug,1
+The verdict on task A appears wrong because my answer matches the expected output exactly.,report_bug,1
+The verdict appears incorrect and I need guidance on my approach to the task.,request_mentor,2
+"Checker rejects my code repeatedly, would mentor help me understand the problem statement?",request_mentor,2
+"Will the page update with final scores, or do we check separately?",ask_deadline,0
+The answer key page fails to load; when do we find out if our attempts were correct?,ask_deadline,0
+I need a mentor to help me understand the log output from my latest attempt and what it means for my next submission.,request_mentor,2
+Why does my submission show as failed when the log clearly displays correct output answers?,report_bug,1
+"The checker log is corrupted and I cannot see what failed, would someone help review my work before the round officially concludes.",report_bug,1
+The upload feature breaks when I try submitting my answer more than once per deadline cycle.,report_bug,1
+"I need help from a mentor on my approach, but first, when exactly does the time limit expire for new submissions?",ask_deadline,0
+My last attempt was marked wrong though the log shows all assertions passed during the run.,report_bug,1
+I think the verdict returned by the checker contradicts what should happen with my logic.,report_bug,1
+After my last epoch of training the results vanished and now I cant see any scores at all.,report_bug,1
+"The submission form keeps rejecting valid code, when exactly closes the deadline window?",ask_deadline,0
+This epoch seems to have a problem with how the checker counts my attempts.,report_bug,1
+Will the deadline shift if many people report the upload page fails?,ask_deadline,0
+"The task page shows an error loading my submission, when exactly do we get results?",ask_deadline,0
+"The verdict seems wrong and I need clarification, so when can I expect the mentor review to happen?",ask_deadline,0
+"The notebook environment fails to run code, when do we get technical help or mentor support?",report_bug,1
+"My code upload page won't load properly, so how much time remains until the deadline?",ask_deadline,0
+Will the deadline move later if the upload form fails during the final hours?,ask_deadline,0
+The scoring system appears to have miscalculated my epoch results and shows an incorrect total.,report_bug,1
+Will checker results log update before or after the official deadline passes?,ask_deadline,0
+"File submission keeps breaking in the checker, when should I expect mentor review feedback?",ask_deadline,0
+"The submission file shows an error log, though I'm unsure when results get published after attempts?",ask_deadline,0
+"The page shows an error when we try to check results, so when will the verdict be visible after our submission runs?",ask_deadline,0
+The automatic checker seems broken because my correct code keeps getting marked as failed attempt.,report_bug,1
+I submitted valid Python but the system claims my file is corrupted or unreadable somehow.,report_bug,1
+My attempt failed with a verdict that contradicts what the log shows actually happened when my code ran successfully.,report_bug,1
+"My file will not upload today, what time does submission close for this epoch?",ask_deadline,0
+The checker verdict keeps flipping between accepted and rejected for the identical task submission I uploaded.,report_bug,1
+I am requesting that a human expert review my preprocessing steps and validate my approach here.,request_mentor,2
+Would it be possible to get a TA to look at my code and provide feedback on the architecture?,request_mentor,2
+"Can submissions still work after the official deadline, or is it strict?",ask_deadline,0
+Will the results page show scores after the deadline passes?,ask_deadline,0
+"My code fails the checker completely, could someone help me understand the task requirements and my approach?",request_mentor,2
+My code verdict looks wrong after the last run; when will final scores be posted?,ask_deadline,0
+What is the cutoff time for code uploads today?,ask_deadline,0
+"After submission closes, how long before the checker runs and shows verdicts?",ask_deadline,0
+The task checker gives wrong verdicts repeatedly; when will you fix it before deadline passes?,ask_deadline,0
+Can you explain what my checker output means and help me fix the underlying issue?,request_mentor,2
+My last answer attempt shows as failed in the results but the log output indicates it succeeded.,report_bug,1
+"My file upload fails every time with page errors, when is the final deadline here?",ask_deadline,0
+is the deadline firm or can extensions be granted for submissions,ask_deadline,0
+"Excuse me, the task checker is giving strange verdicts; when does the current round finish exactly?",ask_deadline,0
+The submission page fails to display properly and I cannot run my code or check results.,report_bug,1
+"Can a TA look at my code logic, since the checker rejects it but I cannot see what is wrong with my answer?",request_mentor,2
+The epoch results seem corrupted because scores jump around without any explanation here.,report_bug,1
+"Score disappeared entirely when I made another attempt, when do final results actually get posted?",report_bug,1
+The answer verification keeps showing errors in verdicts; how long until the round actually closes?,ask_deadline,0
+The task requirements page appears to have changed but the checker still uses old validation rules somehow.,report_bug,1
+The task deadline is approaching and I need clarity on when final ranking scores will be published online?,ask_deadline,0
+How many hours are left before we cannot attempt more submissions?,ask_deadline,0
+My verdict appears to be incorrect based on what the log file shows me.,report_bug,1
+When will you help review my approach before the round deadline closes completely?,ask_deadline,0
+"Every upload attempt triggers an error, so I'm confused when the round actually closes now?",report_bug,1
+"The round page displays my score as zero even though submissions clearly ran, how much longer until deadline?",report_bug,1
+The deadline approaches and my submission fails the checker so I need mentor feedback quickly.,request_mentor,2
+My code runs correctly locally but the checker gives wrong verdict after I submit the file.,report_bug,1
+"The contest site says deadline is soon, but what counts as on time?",ask_deadline,0
+"I've noticed the submission form behaves oddly, and I'm wondering when the deadline arrives.",ask_deadline,0
+"My attempt failed mysteriously and I need mentor help to debug, when do we get feedback?",ask_deadline,0
+"My notebook environment shows errors but code is correct, when do we stop submitting?",ask_deadline,0
+"Getting failures on every run in my notebook environment, what time does submission close?",ask_deadline,0
+Does the time extend if I report that the upload form fails during the round?,ask_deadline,0
+Does the final deadline move if many people have issues with upload?,ask_deadline,0
+"The upload form is completely broken for me, what is the final submission time?",ask_deadline,0
+The verdict system broke halfway through and could a TA review whether my score got calculated right.,report_bug,1
+What time exactly should I expect the final scores and verdicts to show?,ask_deadline,0
+Something is broken with how the notebook runs the epoch calculations and produces errors.,report_bug,1
+My upload form appears broken because the file field will not respond to clicks or selections.,report_bug,1
+How long between the deadline and when results get posted?,ask_deadline,0
+"The submission page has a critical bug preventing uploads, when do results appear and can someone review the issue?",report_bug,1
+My attempt to run the checker produced an error and now the verdict page will not load.,report_bug,1
+Someone needs to help me understand this wrong verdict; when does the round end?,ask_deadline,0
+"The checker gives wrong answers on test cases, when do corrected results appear?",ask_deadline,0
+"The contest deadline approaches soon, so when precisely does it close for all participants?",ask_deadline,0
+"The checker seems to fail legitimate answers, so when can we resubmit, and does that count as a new attempt?",ask_deadline,0
+"The page breaks when loading my previous attempt results, how much time left in competition?",report_bug,1
+"The checker page does not respond and my score is stuck, need TA help.",request_mentor,2
+"The verdict system is broken and not scoring right, when do results show for review help?",report_bug,1
+Help me understand what the verdict really indicates when my submission runs but produces unusual results in the log.,request_mentor,2
+I want help understanding why my neural network is not converging properly.,request_mentor,2
+Can you confirm when scores will be visible to all participants?,ask_deadline,0
+How long until the submission deadline forces us to stop working?,ask_deadline,0
+"The verdict system appears broken after each attempt I make, so how much time remains in this round?",report_bug,1
+"I am sorry, but when does the next round start after this one ends and scores get released?",ask_deadline,0
+I found the checker gives wrong answer verdicts for submissions that clearly match the expected output format.,report_bug,1
+After I submit my answer does the checker run instantly or do verdicts take time to appear?,ask_deadline,0
+"The mentor feedback I requested takes ages to arrive, when are submission windows closing?",ask_deadline,0
+"The upload fails with a cryptic error, when is the absolute final deadline here?",ask_deadline,0
+I've read the rules carefully and understand that this batch requires hard negatives where request_mentor intent is primary while mentioning deadline or bug topics.,request_mentor,2
+The download link for task files returns an error every single time I click it.,report_bug,1
+"The epoch training in my notebook fails to run without details, and when are final scores due?",ask_deadline,0
+I need guidance on the code structure before uploading my final attempt for this round.,request_mentor,2
+I cannot see my results page because the site returns an error every single time.,report_bug,1
+"the mentor said my approach needs review before i submit, when do results come out",ask_deadline,0
+"The page for task I displays errors constantly, when will we know our final scores?",ask_deadline,0
+"A mentor should examine my code since the checker marked it wrong, when do results post?",ask_deadline,0
+when should i expect feedback on my last submission attempt,ask_deadline,0
+"How many hours remain before the task deadline, and when are scores finalized and published?",ask_deadline,0
+The page for downloading round results is giving a server error when I attempt access.,report_bug,1
+"Submission fails every time with file errors, when exactly do we get our final scores?",ask_deadline,0
+"The upload feature fails to accept my file, but when can I expect the results?",ask_deadline,0
+"The submission page error persists, and I need a mentor before the deadline tomorrow.",report_bug,1
+How much time until the notebook upload deadline for this task?,ask_deadline,0
+How much longer until this round ends and when do we learn if our code passed the full test suite?,ask_deadline,0
+"The task deadline looms, yet can we still fix our code somehow?",ask_deadline,0
+"Checker verdict errors prevent me seeing my code score, when will mentor help actually arrive?",ask_deadline,0
+"I think the form is rejecting my file unfairly; regardless, when does the round terminate?",ask_deadline,0
+"Will the verdict appear immediately, or does review happen after deadline?",ask_deadline,0
+will another epoch run after tonight or does the round end completely,ask_deadline,0
+"My attempt answer keeps failing the checker, when can I get a mentor's feedback on the error log?",report_bug,1
+Someone should review my attempt because I think the code has issues.,request_mentor,2
+"When do results appear, and could someone review my approach before the round closes?",request_mentor,2
+"Why won't the upload work for task M, when can a mentor help me review the checker error?",report_bug,1
+"Task answers seem to work fine for me, but when does the submission deadline pass?",ask_deadline,0
+"The checker keeps failing on my submissions, but when exactly does this round end?",ask_deadline,0
+"How many hours remain until we must submit, and does the system show individual scores before final results?",ask_deadline,0
+"The error log is confusing and the deadline approaches, I need a mentor to explain my code's behavior step by step please.",request_mentor,2
+Does the results page update immediately or is there a delay after submission?,ask_deadline,0
+I requested mentor help understanding the checker logic; when does the contest close regardless?,ask_deadline,0
+"Apologies, but I'm stuck and need someone to walk me through the task requirements once more before I resubmit.",request_mentor,2
+The task checker failed yesterday for everyone; did that push back our round deadline?,ask_deadline,0
+Can someone help me understand why my score seems lower than expected for this round?,request_mentor,2
+"Does the site failure yesterday mean the deadline shifted, or stays the same?",ask_deadline,0
+Something breaks in my run at epoch twenty and I'd like expert help diagnosing what's going wrong,request_mentor,2
+The checker stopped working during the round but nobody told me when it will be fixed.,report_bug,1
+how much time is left in this round before all submissions close,ask_deadline,0
+"If my submission fails the checker, will I have time to attempt another fix before the deadline?",ask_deadline,0
+The results page is broken and refuses to show my scores from the completed round.,report_bug,1
+"Is there a specific hour when submissions stop being accepted, and how soon after do we see our verdict?",ask_deadline,0
+"My review with the mentor was helpful, though I still need to know when scores get published after the round ends.",ask_deadline,0
+The scoring page failed to load for everyone; when will it be back and when ends the time?,ask_deadline,0
+"The file upload is broken, and the error message does not explain why my code cannot be submitted now.",report_bug,1
+"The notebook page won't load properly; regardless, when is the absolute final deadline?",ask_deadline,0
+My file upload attempt shows an error even though the format is correct; when can we resubmit in this round?,report_bug,1
+My file upload keeps breaking and now all attempts fail because the form will not work.,report_bug,1
+"I apologize, but my score results disappeared after submission and the mentor review period starts soon.",report_bug,1
+"Once the task deadline passes, does anything prevent me from viewing the checker logs or feedback?",ask_deadline,0
+how much time remains before the contest ends and final results appear,ask_deadline,0
+"The scoring system appears to have miscalculated my verdict, I'd like a human to review the error before time runs out.",report_bug,1
+"The page displaying my round results will not load, but the submission deadline approaches very quickly now.",report_bug,1
+Can I still attempt the task if my first run fails badly?,ask_deadline,0
+"Help from a mentor on my failing code would be great, but when's the submission deadline exactly?",ask_deadline,0
+Can the deadline extend if the site fails during submission time?,ask_deadline,0
+My submission file failed to upload and I need help immediately; how long until cutoff?,ask_deadline,0
+When should results display if my last upload was before the deadline?,ask_deadline,0
+"after the deadline passes will results show immediately, or should i ask a mentor to check my work first?",request_mentor,2
+Will a mentor review my notebook and help me debug this task submission error?,request_mentor,2
+"The submission checker has a known bug that fails valid solutions, so could you help me work around this issue quickly?",report_bug,1
+"The page showing my task results and checker feedback will not load, so I cannot diagnose what went wrong here.",report_bug,1
+"Results won't load because the checker appears corrupted, when exactly does this round end and when is help available?",report_bug,1
+the page where i review my submission results keeps loading forever and never shows the scores or verdict details,report_bug,1
+"What time does the leaderboard update with scores, and when are final results posted?",ask_deadline,0
+The results table won't load my scores even though the page says my submission attempt was processed.,report_bug,1
+I'm stuck on understanding how the loss function works during training; can a TA explain this concept?,request_mentor,2
+The verdict system seems broken after my last run; how much time remains in this round?,ask_deadline,0
+Can you confirm when the next epoch starts after this ends?,ask_deadline,0
+Can you tell me when final results appear and scoring concludes?,ask_deadline,0
+The checker keeps failing my submission even though I verified my code works in every test case.,report_bug,1
+submission system is down and will not accept my upload for the current round no matter how many attempts,report_bug,1
+Could someone look at my notebook and tell me if my epoch logic is correct?,request_mentor,2
+"Does someone review notebooks during the round, because my submission verdict seems incorrect when I check results?",report_bug,1
+"Excuse me, the round closes soon and the checker gave errors, could a mentor help with my code review?",request_mentor,2
+"Verdict keeps changing randomly each time I view the same submission, and when will the checker be fixed for accuracy?",report_bug,1
+Can you check why the checker rejected my notebook when the output appears completely correct.,report_bug,1
+I am asking if a reviewer could examine my approach and suggest how to improve my score.,request_mentor,2
+"Is there a hard deadline tonight, and once exceeded, can we still upload code and have it checked by the mentor?",ask_deadline,0
+What happens if we submit minutes before the deadline closes?,ask_deadline,0
+When I submit the checker takes forever and either times out or gives confusing error log.,report_bug,1
+What happens to my score if the verdict shows an error?,ask_deadline,0
+the file upload keeps rejecting my attempt saying error but the mentor confirmed the logic works,report_bug,1
+can you tell me when the leaderboard updates with new scores,ask_deadline,0
+I think the verdict on my last attempt is wrong because the logic definitely handles that edge case.,report_bug,1
+"Results are not appearing after submission, can you help us understand the broken verdict system?",report_bug,1
+My attempt was marked wrong but I cannot access the full error log to debug this issue.,report_bug,1
+"Apologies, the code runs correctly locally but the submission verdict is always wrong throughout the round.",report_bug,1
+"My task submission page will not load to show the full answer instructions, and when is the deadline?",ask_deadline,0
+"Pardon me, the upload form keeps failing my file; when must all code be submitted by tomorrow?",ask_deadline,0
+"My code will not run in the system, when is the absolute last time to upload?",ask_deadline,0
+The upload form broke yesterday during my submission; when does the round officially end?,ask_deadline,0
+"The checker accepts my file, but someone should review the underlying approach I took.",request_mentor,2
+"The code page will not display my upload history for review, and when does the contest end?",ask_deadline,0
+"Help me understand what fails here, my submission passes some rounds but not others inconsistently.",request_mentor,2
+"The answer key shows errors in the verdict system, when is scoring actually complete for epoch?",ask_deadline,0
+"I cannot download my attempt logs because the results page fails to load, when do final scores appear?",report_bug,1
+Will the page update with answers once the submission deadline actually closes?,ask_deadline,0
+"The page displaying task K2 results has an error, when will corrected scores post?",ask_deadline,0
+Something is wrong with how the scoring works because my answer should earn more points here.,report_bug,1
+"Does the checker have a deadline too, or only our submission attempt window?",ask_deadline,0
+"Should I keep attempting task E fixes before the deadline, or when does grading start?",ask_deadline,0
+"When does the leaderboard freeze and stop accepting new code, and is that visible to participants?",ask_deadline,0
+"The checker returned results, yet the score seems wrong and does not reflect my task completion correctly.",report_bug,1
+"Does the mentor help debug, because the answer checker fails to display results throughout the round time?",report_bug,1
+"Checker results appear corrupted showing impossible scores, and can someone help me verify if my submission actually failed?",report_bug,1
+Could someone have a look at my code before the deadline since the results page shows a strange verdict message?,request_mentor,2
+The site keeps crashing whenever I try to submit a solution for the current round.,report_bug,1
+i need a mentor to explain how the loss function works in this context since im confused,request_mentor,2
+Is there a specific time when leaderboard rankings become final and locked?,ask_deadline,0
+"Excuse me, my score hasn't updated since submission; when do you close the deadline for entry?",ask_deadline,0
+Could a mentor look at my notebook and help me understand what went wrong?,request_mentor,2
+"File upload is completely broken on my end making submission impossible, will the deadline extend due to technical problems?",report_bug,1
+I need a mentor to check if my answer is right because the checker verdict seems broken.,report_bug,1
+I need guidance on the task logic before I run out of time and attempts.,request_mentor,2
+"My epoch numbers look wrong, need someone to review the preprocessing code with me.",request_mentor,2
+"My notebook has errors and before I resubmit, can someone review the approach?",request_mentor,2
+"Your site's submission page will not load during the deadline, when do you post results?",report_bug,1
+My uploaded code file appears corrupted or misread by your system since the verdict is clearly wrong.,report_bug,1
+What happens immediately after the final moment passes and how long until we see all results ranked?,ask_deadline,0
+I would like assistance understanding if my answer format matches what the checker expects.,request_mentor,2
+"The submission keeps failing the checker for no clear reason, how much time is left in this round?",report_bug,1
+Could you please have someone review my notebook before I make further modifications to the code?,request_mentor,2
+What time zone applies when the contest epoch ends and scoring freezes?,ask_deadline,0
+"The task deadline passes in hours, when exactly does the round lock and stop taking submissions?",ask_deadline,0
+Could a reviewer check my task e code because the score dropped after my last upload?,request_mentor,2
+I would like feedback on whether my approach to this round is fundamentally sound.,request_mentor,2
+"My code passes locally but the submission checker always fails it, when do scores finalize and is there time to resubmit?",report_bug,1
+"Answers from the mentor would help debug my code, but first when's the deadline for submissions?",ask_deadline,0
+Does the contest close at midnight or is there additional time available?,ask_deadline,0
+notebook upload keeps failing with cryptic errors and i cannot submit my code for the task before the round ends,report_bug,1
+When is the absolute final moment to submit my file?,ask_deadline,0
+Will there be an extension on the deadline or does everything lock down at the scheduled time?,ask_deadline,0
+Can a mentor review my approach to this classification task before I submit again?,request_mentor,2
+Will another attempt be possible if the first upload fails the checker right before the deadline moment?,ask_deadline,0
+After the deadline passes will scoring work because the results page shows an error now.,report_bug,1
+"When will the checker finish processing all submissions, and when do results become visible to participants?",ask_deadline,0
+"My submission keeps failing mysteriously, what time should I expect the next round to start?",ask_deadline,0
+Is there an extension possible if the upload page fails right before the deadline ends?,ask_deadline,0
+"Scores appear incorrectly in my results page, yet the checker still reports failure for code that should pass by the deadline.",report_bug,1
+When will my attempt receive a review score following the round completion time?,ask_deadline,0
+Is there a way to see how much time left before epoch ends?,ask_deadline,0
+My submission page shows errors everywhere; how much time remains before deadline?,ask_deadline,0
+"My notebook won't open and clicking help just errors, should I ask when the round ends or if someone assists sooner.",report_bug,1
+Our code submission system seems broken; approximately how many days remain for this epoch?,ask_deadline,0
+"Every time I try to upload a new file, the form fails with a cryptic error message that makes no sense.",report_bug,1
+"The form keeps rejecting uploads though my file is correct, will this affect when final results appear?",report_bug,1
+The task checker appears broken because it fails on valid code without proper error messages.,report_bug,1
+The page displays an error for every submission I attempt; when should answers be visible?,ask_deadline,0
+How long until the current task expires and when will the leaderboard update with new scores?,ask_deadline,0
+Every time I try uploading my solution the system returns an error after the deadline passes.,report_bug,1
+"How long until the deadline, and once we upload our file, when does the checker start its run on our code?",ask_deadline,0
+I need help understanding my code since the results page shows errors that I cannot interpret alone.,request_mentor,2
+"The verdict notification never arrived after my upload, when will I see the final answer?",ask_deadline,0
+The upload page errors are happening to many; does the round deadline stay unchanged?,ask_deadline,0
+"My code produces the right answer locally but fails the verdict, who can help debug?",report_bug,1
+"Upload errors block my submission attempt entirely, when does the review period actually close?",ask_deadline,0
+I've been working on this for hours and would appreciate if a TA could pair with me to review my notebook.,request_mentor,2
+"Can someone help me understand why the checker verdict is wrong, and when do scores update?",ask_deadline,0
+"The results page will not load my round scores, and support documentation is unhelpful here.",report_bug,1
+"The mentor suggested reviewing my approach, but before that, when do submissions close exactly?",ask_deadline,0
+Does the contest deadline extend if the submission page fails to work?,ask_deadline,0
+"The checker is failing to evaluate my epochs correctly, and when will the organizers post scores?",ask_deadline,0
+The task checker is completely failing our code; when will you extend the submission time?,ask_deadline,0
+How many attempts do I have left before time runs out and the round deadline closes completely?,ask_deadline,0
+Why does the checker fail my code but accepts nearly identical solutions from other people.,report_bug,1
+How long do we have to upload and when does the system stop accepting any new attempts from anyone?,ask_deadline,0
+"The notebook fails to run my code, so when would you extend the submission deadline?",ask_deadline,0
+"My attempt shows the wrong score in the checker, when will you fix and recalculate?",ask_deadline,0
+The checker rejected my submission claiming my answer fails when it actually works on examples.,report_bug,1
+"Getting consistent failures from the checker despite working code, when are final answers due?",ask_deadline,0
+When does the round close and final results get calculated?,ask_deadline,0
+"My submission failed again, can you mentor me through the error messages and what they mean.",request_mentor,2
+"Checker rejects my submission claiming it is wrong but provides no useful error message, and could someone help me debug?",report_bug,1
+It seems the checker has a bug since identical code gets different verdicts on successive runs.,report_bug,1
+"The checker won't accept my attempt and the score is stuck, when do final results post?",ask_deadline,0
+"Could you assign someone to review my approach, because I want feedback before attempting the next round?",request_mentor,2
+"someone needs to help review my code before checking it, when are results announced",ask_deadline,0
+My last attempt received a strange verdict from the checker; when are final results due?,ask_deadline,0
+"Will results appear immediately after the deadline, or is there a delay?",ask_deadline,0
+the verdict system broke and now displays nothing even though my code works like the mentor showed,report_bug,1
+The scoring algorithm appears wrong because my submission outperforms the leaderboard baseline completely.,report_bug,1
+"When do scores appear after submission, and how long for mentor review?",ask_deadline,0
+I need feedback on whether my data preprocessing approach makes sense.,request_mentor,2
+"My logs show the checker failed again, but I need help understanding where my logic went wrong first.",request_mentor,2
+"I submitted working code but the checker fails it with an impossible error verdict, time is running out?",report_bug,1
+Could a human reviewer look at my uploaded file and explain if my implementation works as intended?,request_mentor,2
+"The upload form itself is malfunctioning and won't let me submit, when do final results appear and when is help given?",report_bug,1
+Every run produces an error that the log refuses to show properly and when does the deadline hit.,report_bug,1
+Someone needs to mentor me through this error because the deadline is soon and I can't figure out my mistake alone.,request_mentor,2
+"If the checker fails on my upload, do I get more time to resubmit before closing?",ask_deadline,0
+What happens to pending attempts after the round deadline passes exactly?,ask_deadline,0
+"The upload page works, but could a reviewer look at my code before the deadline ends?",request_mentor,2
+"the error log is cryptic and the page keeps timing out, would a ta help me understand what's happening?",request_mentor,2
+My notebook has errors I cannot debug alone; when does the deadline for submissions pass?,ask_deadline,0
+"The checker log shows nonsense output that fails every time, but can someone review my approach before time ends?",report_bug,1
+My uploaded file seems corrupted because the page will not load the notebook at all.,report_bug,1
+Could you please have a mentor review my results and explain the discrepancy in my score?,request_mentor,2
+The checker verdict contradicts itself because one log shows passing while the final result marks it failed.,report_bug,1
+The upload form fails to accept my code submission; what time does this deadline arrive?,ask_deadline,0
+"My task results show a strange error and I'm unsure, how much time do we have left?",ask_deadline,0
+Task submission fails with error code that the help page does not explain at all whatsoever.,report_bug,1
+The checker seems to have issues with my submission; when does the round actually close?,ask_deadline,0
+can you clarify when exactly the round finishes and scoring ends,ask_deadline,0
+How long do I have to submit before this epoch ends and the round moves to review?,ask_deadline,0
+Would a reviewer be willing to look at my file and explain what I'm missing conceptually?,request_mentor,2
+Help me understand if my code works correctly; the verdict is unclear and I need someone to review it.,request_mentor,2
+When will feedback and detailed logs appear for my last attempt?,ask_deadline,0
+"the task checker fails every submission i make in the log, when do results post",ask_deadline,0
+"Does the round end at midnight, and when will final results display?",ask_deadline,0
+"How long until this task deadline, and when do mentors review submissions?",ask_deadline,0
+When exactly does the notebook stop accepting new runs and task attempts?,ask_deadline,0
+The results appear broken because my score dropped after I submitted better code than my previous attempt in the round.,report_bug,1
+"Can a mentor help me understand why my code verdict looks wrong, and when do results typically appear after attempts?",ask_deadline,0
+"The verdict shows wrong for task I2 but I cannot reupload, when do I try again?",ask_deadline,0
+My code runs fine locally but the checker keeps rejecting it; who reviews failed attempts?,report_bug,1
+i would appreciate a mentor reviewing my attempt to implement the required algorithm,request_mentor,2
+My submission verdict keeps showing an error that looks like a checker bug; when will judging be complete and results posted?,ask_deadline,0
+"Our code upload fails every time we attempt it, when does the round close for review?",report_bug,1
+"My code works locally but fails in the system, mentor please review my logic.",request_mentor,2
+Help me fix the code that keeps failing in your checker system; also when is the actual deadline for this round of tasks?,ask_deadline,0
+Someone should help me debug this failing run; when is the absolute cutoff time?,ask_deadline,0
+When will the checker log show my verdict following the epoch completion time?,ask_deadline,0
+Can you check if the checker is broken because it rejects valid solutions to this epoch task.,report_bug,1
+Will you help debug why my code fails in the checker before the deadline?,ask_deadline,0
+Is there an exact time when this task must be completed?,ask_deadline,0
+Does the deadline for this task extend beyond the announced round end?,ask_deadline,0
+My file upload consistently fails with an error message about file type validation rules.,report_bug,1
+When will the verdict logs show detailed feedback on our last upload?,ask_deadline,0
+The page breaks whenever I try to view my previous attempt logs or access historical submission records.,report_bug,1
+"I'd like help understanding why my submission failed, but first, when does evaluation conclude?",ask_deadline,0
+The results page wont display my scores or show any meaningful feedback about what went wrong at all.,report_bug,1
+The epoch is almost over and I wonder when final verdicts appear and scores become permanent?,ask_deadline,0
+I'm confused about task G requirements; could you help me understand the answer format?,request_mentor,2
+"Help me with task L2 since the file upload breaks constantly, when's the submission deadline?",ask_deadline,0
+"The deadline page shows conflicting times, when exactly should I finish?",ask_deadline,0
+Does the deadline extend if the page fails to load?,ask_deadline,0
+"When exactly do results appear after submission, given the current checker is working now?",ask_deadline,0
+The page with the checker results looks broken; when do they publish the final rankings?,ask_deadline,0
+"When do results become available, and will mentors review afterward as well?",ask_deadline,0
+"I cannot submit because the file form keeps failing, when do scores get calculated?",ask_deadline,0
+Is the deadline flexible if the checker has errors affecting my verdict accuracy?,ask_deadline,0
+Can a TA help me understand why the checker verdict seems incorrect when I review my own code logic step by step?,request_mentor,2
+When will the verdict for my last attempt be available?,ask_deadline,0
+The error message from the run suggests the system is broken; could you clarify when the next deadline for submissions is?,ask_deadline,0
+My notebook upload form is totally broken and wont accept any file type whatsoever.,report_bug,1
+"I apologize, but help with the broken page is needed; when does the round officially end?",ask_deadline,0
+"My score dropped after resubmission, could a mentor review my code to see what I changed incorrectly?",request_mentor,2
+When does the submission deadline close for this round and will scores update right after?,ask_deadline,0
+I have an error in my notebook that I cannot fix; can someone mentor me through it?,request_mentor,2
+Is there a grace period after the stated deadline for late submissions?,ask_deadline,0
+The file upload broke completely and now I cannot attach anything for new attempts anymore.,report_bug,1
+My file won't process through the checker properly; what time should I expect final results?,ask_deadline,0
+"The checker failed on my upload and gave no explanation, when does the round finish?",ask_deadline,0
+"My task J answer fails the checker repeatedly, when does feedback come and can someone help review my code?",report_bug,1
+The upload form rejected my submission with code but didn't explain why and when do results appear.,report_bug,1
+The deadline is approaching and I need to know when results go live for all participants?,ask_deadline,0
+Is there a specific time when the checker stops accepting new submissions?,ask_deadline,0
+My file upload works but the scoring page shows an error and I need help understanding my actual score.,report_bug,1
+"My code submission returns an error verdict, but I believe the answer should be accepted regardless of time remaining.",report_bug,1
+My error logs for task U are confusing; can someone mentor me through the solution?,request_mentor,2
+"The deadline timer on my task keeps showing errors, can a mentor check what is wrong?",report_bug,1
+"The checker algorithm seems to have a bug affecting many attempts, when does this round finish?",ask_deadline,0
+"I need help with my task implementation, could a mentor guide me through it?",request_mentor,2
+"My epoch training produces weird errors, could a reviewer help me understand the output?",request_mentor,2
+could you connect me with someone who can explain the scoring rubric for this round,request_mentor,2
+The page for submitting solutions keeps timing out before my file finishes uploading completely.,report_bug,1
+What happens to my attempts if I submit after the deadline accidentally?,ask_deadline,0
+"Someone help me understand the task requirements, my attempt passes locally but fails on the actual page.",request_mentor,2
+How long until results post after mentors finish reviewing all submitted attempts?,ask_deadline,0
+The verdict log shows failures for task N; please help me understand my approach.,request_mentor,2
+"After submission closes, how long until the verdict file is ready?",ask_deadline,0
+The scoring verdict looks completely wrong; how long do we have to challenge it?,ask_deadline,0
+The error log shows strange messages that make no sense and look like corrupted data.,report_bug,1
+"The answer verdict seems wrong based on my code logic, when will mentor feedback appear?",report_bug,1
+"The results page fails to load my attempt history, which means I cannot review my previous task submissions.",report_bug,1
+I attempted the quiz 5 times but the score calculation seems broken and unfair.,report_bug,1
+I would like a TA to pair with me on debugging this epoch where everything fails.,request_mentor,2
+"I attempted 4 times to upload my task file, but the form keeps rejecting it incorrectly.",report_bug,1
+Can you help me understand the error before the round closes tomorrow?,request_mentor,2
+Could a human mentor pair with me on fixing this epoch configuration in my notebook?,request_mentor,2
+What deadline applies to uploading the final notebook file for this task?,ask_deadline,0
+"Checker has a bug rejecting valid submissions, when is this fixed relative to the final deadline?",report_bug,1
+"Our team's notebook won't run properly in the system, so when exactly should we expect the final results to appear?",ask_deadline,0
+Our checker appears to have a bug because it fails on correct answers without explanation.,report_bug,1
+"Request help reviewing my approach since the upload keeps rejecting my code, when's the deadline?",ask_deadline,0
+"the notebook i wrote has bugs that only appear in the checker, how much time is left",ask_deadline,0
+Why does my submission fail the checker validation when everything works in my local notebook?,report_bug,1
+"The submission system seems to have an issue processing my work, but when will the next scoring period begin exactly?",ask_deadline,0
+The results show my score dropped unexpectedly after my last upload; can a mentor explain what went wrong in my approach?,request_mentor,2
+I need help understanding if my current score reflects the actual quality of my model or if the checker has a bug.,request_mentor,2
+"The task checker won't accept my file format even though it matches specs, when does round close?",report_bug,1
+Is there a specific hour when round two starts and how long do we have to complete it?,ask_deadline,0
+The notebook failed to upload before deadline and I need to know if there is a resubmit window.,ask_deadline,0
+"When the round ends, do scores update right away or after a delay for review?",ask_deadline,0
+"Code passes checker in my notebook but fails in submission verdict, when will mentor respond?",report_bug,1
+Does the page update scores while submissions are open or after deadline?,ask_deadline,0
+When do you publish the checker logs so we can see what went wrong?,ask_deadline,0
+The file upload works sometimes but fails inconsistently; when exactly do you stop accepting entries?,ask_deadline,0
+"Why does the verdict change between epochs if I have not resubmitted anything, when will results be available?",report_bug,1
+"The code runs locally but fails in the checker, when exactly is our deadline?",ask_deadline,0
+Will the page update with results once the round deadline passes?,ask_deadline,0
+I apologize that help understanding the broken page is needed; when does the round officially finish today?,ask_deadline,0
+"After the round closes, when do final rankings and scores get published?",ask_deadline,0
+The checker is rejecting valid Python syntax which makes me think there is a parsing bug.,report_bug,1
+"My attempt for task N keeps timing out in the checker, when must I complete it?",ask_deadline,0
+Would someone help me understand why my code fails the checker but seems correct locally?,request_mentor,2
+Could a teaching assistant please review my attempt and help me understand where I should focus effort?,request_mentor,2
+My recent attempt shows a verdict that does not match the checker output I see in logs.,report_bug,1
+Would someone be willing to review my approach to this task and help me refine my strategy further?,request_mentor,2
+Does the round deadline move if the checker page fails to load properly?,ask_deadline,0
+I ran the code successfully but the verdict says it fails on some unknown test case.,report_bug,1
+"The mentor help queue is backed up significantly, when do we get our final scores?",ask_deadline,0
+Could you assign a reviewer to examine my attempt and provide constructive feedback today?,request_mentor,2
+Can you mentor me through the preprocessing because my attempt keeps failing the checker?,request_mentor,2
+Does the deadline extend if technical issues prevent uploading my code?,ask_deadline,0
+The checker keeps returning wrong verdicts even though my code works correctly during local testing.,report_bug,1
+Checker seems to have a bug processing my file format and I need help understanding why.,report_bug,1
+"After checking the submission status, when should results and scores become visible?",ask_deadline,0
+"Help me understand this verdict, and when will the next round deadline be announced?",ask_deadline,0
+"The submission page is broken and will not accept my upload, so when does time run out?",ask_deadline,0
+"Does anything change after the official deadline, such as the checker stopping or the page becoming read-only?",ask_deadline,0
+The upload feature is broken and prevents me to submit my notebook before the deadline expires.,report_bug,1
+"Task description won't render and time runs short, does extending the deadline happen automatically?",report_bug,1
+I'm stuck on the preprocessing step; could a mentor explain the concept to me?,request_mentor,2
+"Should I expect the verdict log to appear immediately after my attempt, or does it take time?",ask_deadline,0
+Can someone experienced help me understand what the verdict feedback actually means here?,request_mentor,2
+"When do final scores lock in, and will there be any changes after the deadline has passed?",ask_deadline,0
+The notebook checker seems to have a bug in how it processes my epoch data; when's the cutoff?,ask_deadline,0
+How much time remains before submissions close for this epoch and when do results post?,ask_deadline,0
+"I cannot see my score anywhere after submission, when will the leaderboard update?",ask_deadline,0
+"What is the deadline specifically, and how should I sync my clock with the contest server?",ask_deadline,0
+The round ends soon but first can you mentor me through the algorithm?,request_mentor,2
+"The verdict keeps showing errors on my last answer, when's the review period actually ending?",ask_deadline,0
+The submission system has errors preventing uploads; what is the deadline for this epoch?,ask_deadline,0
+The error log shows my attempt ran but the score never appeared in the results table afterward.,report_bug,1
+My code runs fine locally but the checker fails to process it; how much time remains before the submission deadline passes?,ask_deadline,0
+the upload kept failing so i missed the deadline but the page still shows wrong verdict,report_bug,1
+"The verdict system seems off, but mainly I need someone to review my model design.",request_mentor,2
+"The file upload keeps failing; regardless, when does this specific round officially close?",ask_deadline,0
+"My code submission failed the checker but the error log is completely empty, how long until the deadline?",report_bug,1
+Help me understand my submission results since the error log suggests something wrong but my code seems correct to me.,request_mentor,2
+"Sorry for asking, but how much time is left before we cannot submit any more attempts?",ask_deadline,0
+When will the notebook environment stop accepting new code submissions tomorrow?,ask_deadline,0
+"The verdict system fails to recognize my correct answer, and I cannot get help from a mentor to review what went wrong with the attempt.",report_bug,1
+"Will results display once all submissions are checked, or at fixed time?",ask_deadline,0
+Would it be possible to get a mentor's opinion on whether my preprocessing strategy for this round makes sense?,request_mentor,2
+"Upload form lost my file halfway through before the round ends, can someone help recover it?",report_bug,1
+"Our answer gets rejected by the checker error, when should the deadline move for mentor?",report_bug,1
+"If the mentor gives feedback late, when must we finish before time is up?",ask_deadline,0
+"The checker verdict contradicts my local notebook results, can a mentor explain the discrepancy?",report_bug,1
+my notebook file refuses to upload and the error message on the page gives no useful information about what fails,report_bug,1
+"The checker's error message makes no sense for my code, when do rankings appear?",ask_deadline,0
+The file upload does not work and I need guidance on my approach before round closes.,request_mentor,2
+Help me understand why the submission checker rejected my answer when I followed all requirements.,report_bug,1
+When do the official results become visible after all submissions have been collected from us?,ask_deadline,0
+"Score calculation appears wrong after submission, can someone review my approach please?",request_mentor,2
+I cannot upload my file because the form appears broken right now; when will submissions reopen for additional time to work?,ask_deadline,0
+Task C answer checker seems broken because correct output still gets a wrong verdict response.,report_bug,1
+A TA should review my notebook to check if preprocessing works correctly.,request_mentor,2
+"The reviewer said the code has issues, when will epoch results finally be posted?",ask_deadline,0
+"My code verdict looks incorrect and the review says it needs fixes, when is the deadline?",ask_deadline,0
+"The file upload error suggests a site bug, but when will the final results be available?",ask_deadline,0
+"The scoring page won't load after submission, I'm curious when the deadline passes and if anyone reviews attempts afterward.",report_bug,1
+"The log shows the checker crashes on task D, but when can I get help understanding the error?",report_bug,1
+My file upload form fails consistently; do we still have time before the round closes?,ask_deadline,0
+"The verdict checker gives conflicting error messages across runs, so when do I get final results posted?",report_bug,1
+When should participants expect their final verdict after the round concludes?,ask_deadline,0
+Could someone experienced help me understand why this particular answer format keeps failing validation?,request_mentor,2
+Your upload form is clearly broken since my file won't process; when will you accept submissions again after fixing it?,ask_deadline,0
+The checker keeps rejecting my submission even though my code passes all local tests.,report_bug,1
+The system marked my answer incorrect but the expected output matches my code submission perfectly.,report_bug,1
+When will results show up because the scoring system is broken and not working correctly?,report_bug,1
+"Can someone review whether my feature selection approach is reasonable for this task, or should I attempt something completely different?",request_mentor,2
+How long after the round ends will the final results become available?,ask_deadline,0
+Could someone review whether my checker logic works or if it's a system bug?,ask_deadline,0
+Time is running out this round and my code fails the checker; can a TA review my approach?,request_mentor,2
+"I got error in notebook and deadline is soon, need TA to check my work.",request_mentor,2
+How long do I have to review feedback after the mentor logs their verdict?,ask_deadline,0
+When will the checker release verdicts for submissions from the last epoch?,ask_deadline,0
+"Help me understand why my submission failed, plus when does the next attempt window open?",ask_deadline,0
+Why does the page fail to display my latest attempt results when I upload answers shortly before the deadline ends for that round.,report_bug,1
+The verdict log shows errors for my last three attempts; when do results finalize?,ask_deadline,0
+"Can a mentor explain the task scoring, my attempt gets rejected though the answer seems mathematically correct.",request_mentor,2
+"The notebook submission failed with a cryptic error, I'd appreciate if someone reviewed it before the deadline passes this evening.",report_bug,1
+Does the deadline move if many participants report the upload form breaks?,ask_deadline,0
+"I requested guidance from a mentor about the task, but when does scoring actually end?",ask_deadline,0
+The scoring system is giving inconsistent results when I resubmit identical code as a new attempt in the same round.,report_bug,1
+"If the broken page prevents access, how do we know when the epoch actually ends?",ask_deadline,0
+"The checker for task J appears broken based on my log analysis, when ends the round?",ask_deadline,0
+"The scoring page for task G fails to load, when do results appear so a mentor can help me understand?",report_bug,1
+The error message from the verdict system is unclear so I cannot fix my answer in time.,report_bug,1
+"After I upload, how long until the checker runs and shows results?",ask_deadline,0
+"The checker verdict looks incorrect and my run failed entirely, what is the time limit?",ask_deadline,0
+"a mentor should review my approach before i run the checker, when are results posted",ask_deadline,0
+"The checker keeps crashing when I submit, even though the deadline is still open tomorrow.",report_bug,1
+Does the deadline change if submissions keep failing?,ask_deadline,0
+my submission upload broke after i refreshed the page so the file never reached the server for the round checker,report_bug,1
+The task verification system gave me contradictory verdicts across 2 identical submission attempts.,report_bug,1
+The page won't load and I can't see my log; when do they announce final results?,ask_deadline,0
+"The task description on the page has errors that confuse my answer, so when is the deadline?",ask_deadline,0
+"The verdict looks incorrect, but can you also help me understand the approach?",request_mentor,2
+The task checker seems to have errors in how it evaluates my code; when's the deadline here?,ask_deadline,0
+"The mentor guidance page will not load for my task, when is the next round?",ask_deadline,0
+"The results page shows an impossible score after my attempt, when does the mentor review period start?",report_bug,1
+"My upload keeps failing with an error the checker cannot explain, could someone review my approach soon?",report_bug,1
+Can a mentor help me understand the error messages in my log?,request_mentor,2
+Someone please explain why my submission works locally but the verdict says it's incorrect.,request_mentor,2
+"Task verification failed mysteriously on attempt 4, when will final scores post exactly?",ask_deadline,0
+page navigation broke after i submitted and now i cannot access the results or see the score for my attempt,report_bug,1
+I uploaded the file but received an error saying it failed validation without explanation or details.,report_bug,1
+I need someone to review my notebook and help me debug this because my code runs but fails.,request_mentor,2
+"The error log shows my code failed unexpectedly, though deadline extension might help me fix it.",report_bug,1
+Can you tell me when results will appear after the round finishes?,ask_deadline,0
+My submission shows strange behavior in the log file and I'd like help determining if it's a code issue,request_mentor,2
+Will the deadline move if many participants request an extension this round?,ask_deadline,0
+"The upload form errors every time I try, when is the review window actually closing?",ask_deadline,0
+"After the round finishes, how long before the mentor reviews my notebook?",ask_deadline,0
+"my notebook fails when i run it locally but works on the site, when do we get scores",ask_deadline,0
+What happens to pending submissions if I run out of time before the epoch closes?,ask_deadline,0
+"The results page shows error after my attempt, can someone review my work?",request_mentor,2
+When does the checker actually process my notebook file and post the verdict to my account?,ask_deadline,0
+The verdict I received seems completely wrong based on my local test run results.,report_bug,1
+"How long until the deadline, and when are scores published?",ask_deadline,0
+"The page loads slowly and fails; regardless, when precisely does this round finish?",ask_deadline,0
+"After we submit, when do you typically review and post the answers?",ask_deadline,0
+The leaderboard page crashes every time I try to check my score relative to other participants.,report_bug,1
+why does the form keep failing to upload my notebook when the deadline for results nears,report_bug,1
+"Hi there, the task page will not load properly and I get a blank screen whenever I attempt to view it.",report_bug,1
+"The error log shows nothing helpful, when do I get another chance to submit?",ask_deadline,0
+"The rules mention a review phase, so when does that phase start after the deadline?",ask_deadline,0
+"Hi there, the task verdict page won't load while the round is still active, can you help?",report_bug,1
+"Scoring results appear broken so I need to review, when will you post corrected verdicts?",ask_deadline,0
+I cannot submit my code because the upload form has an error and rejects every attempt I make.,report_bug,1
+"The upload form deadline confused me, when exactly do submissions stop working?",ask_deadline,0
+The verdict appears incorrect yet the deadline is in five hours and scoring won't load.,report_bug,1
+The checker appears to have a bug where it fails my submission but accepts identical code later.,report_bug,1
+"The review system shows an incorrect score for my last file, when does it update?",ask_deadline,0
+"How long do we have left before submission closes, and when do final scores get published?",ask_deadline,0
+When do scores become visible to all participants?,ask_deadline,0
+The page to review my score and attempt history won't load or refresh no matter how many times I try again.,report_bug,1
+Does the contest extend the deadline if the checker experiences downtime?,ask_deadline,0
+"I think the verdict is wrong for my last attempt, what time closes this round exactly?",ask_deadline,0
+The submission checker keeps failing my answer with a vague error instead of helping me improve.,report_bug,1
+"I thought my answer was correct but the score suggests otherwise, could a mentor take a look and advise",request_mentor,2
+Can someone explain when the round officially ends and whether late submissions still get reviewed by the mentor?,ask_deadline,0
+"My code verdict keeps showing wrong results, though I wanted to ask when scores get published after the round finishes?",ask_deadline,0
+The task page will not load properly so I cannot see the full problem description or requirements.,report_bug,1
+"The form rejected my file despite being correct, making me tired at night, when will the mentor review this?",report_bug,1
+I need a mentor to look at my results and explain why my score is so low.,request_mentor,2
+When will my score update after the notebook runs through the automatic checker system completely?,ask_deadline,0
+"The file upload keeps rejecting my code for mysterious reasons, and when do results release?",ask_deadline,0
+"When the round finishes, do results appear instantly or is there a delay before scores and rankings show?",ask_deadline,0
+I'm confused about what the checker actually tests; would a TA help me review my understanding of requirements?,request_mentor,2
+"How soon after the deadline do mentors begin reviewing code submissions, and when are reviews finished?",ask_deadline,0
+my checker output shows impossible results compared to what the mentor said my code should do,report_bug,1
+Our task submission keeps getting rejected by the checker; when does this round officially end?,ask_deadline,0
+"The submission attempt counter looks wrong, but I need a mentor to help me rethink my whole approach anyway.",request_mentor,2
+"If my task checker fails repeatedly, can the deadline extend just for my code attempt?",ask_deadline,0
+The notebook has bugs that break my attempt - how much time's left before the epoch ends?,ask_deadline,0
+"My attempt shows an error that should not occur, when will the mentor review this verdict?",report_bug,1
+The task answer upload fails repeatedly and the deadline is in twelve hours now.,report_bug,1
+"the upload page fails to load for me, do we know when the next epoch starts",ask_deadline,0
+I need help interpreting the checker feedback on my submission because the error message is not clear to me yet.,request_mentor,2
+Why does the checker keep failing my answer when the expected output exactly matches what my code produces here.,report_bug,1
+"The verdict on my last attempt appears incorrect, so when will final results be published?",ask_deadline,0
+Why does the verdict say my answer is wrong when it clearly works in the notebook.,report_bug,1
+"The log shows my code ran but the checker still fails, when will correct results appear before time runs out?",report_bug,1
+could an expert look at my notebook and suggest improvements to the current approach,request_mentor,2
+My code submission fails the checker even though it runs perfectly in my local notebook.,report_bug,1
+The verdict looks suspicious after multiple attempts; could someone help before time runs out today?,ask_deadline,0
+"The notebook environment fails to run code but shows no error messages, yet I need help understanding why this happens.",report_bug,1
+"What time does this round end, exactly?",ask_deadline,0
+How long until this epoch ends if the checker currently works for everyone?,ask_deadline,0
+"Someone should explain why my submission fails consistently, even though I followed the task description exactly.",request_mentor,2
+The checker's answer verdict appears broken because it contradicts our mentor's feedback before the round closes.,report_bug,1
+Help understanding the data format because my code runs but the verdict fails unexpectedly.,request_mentor,2
+"I need mentor guidance on task R since the checker behavior seems totally wrong, when ends it?",ask_deadline,0
+"After submission, how long typically passes before the checker runs and returns verdict?",ask_deadline,0
+"The scoring system appears broken somehow, so when should I expect corrected scores to appear?",ask_deadline,0
+"Apologies, the submission verdict conflicts with our mentor's review; when can we appeal this before time runs out?",report_bug,1
+"My epoch completed successfully in the notebook but the verdict fails, who can help debug?",report_bug,1
+"The checker for task A keeps crashing when I submit, but when does the deadline close?",report_bug,1
+"My recent attempt shows an odd error; given potential fixes needed, when's the actual deadline?",ask_deadline,0
+"Excuse the interruption, my last run had errors and I'd like a reviewer to look at my epoch logs.",request_mentor,2
+"The scoring system appears broken after my submission, when do official results get posted?",report_bug,1
+"the verdict displayed seems wrong after my code ran, do we get extended time",ask_deadline,0
+"Upload keeps timing out with no error message in the log, how long until round ends?",report_bug,1
+Does the verdict change if I resubmit before the deadline ends?,ask_deadline,0
+Every time I run my code against the test cases it works but checker fails my attempt.,report_bug,1
+"The deadline approaches and the verdict seems incorrect, but mainly I need a reviewer to guide my logic.",request_mentor,2
+Is there a grace period after the stated deadline for uploads?,ask_deadline,0
+"The help file has errors inside it, when do we see the final scores posted?",ask_deadline,0
+"The verdict system seems broken for task 3, and I need to know when results post.",ask_deadline,0
+"Task runs different code than what I uploaded, when do we get mentor help diagnosing this?",report_bug,1
+The answer checker appears buggy since my code matches the expected output before time expires.,report_bug,1
+notebook upload feature stopped working after i tried to attach the large file for this task submission,report_bug,1
+A reviewer should examine my attempt because I think there's an error in the verdict.,request_mentor,2
+The submission checker is giving an inconsistent verdict compared to what the problem statement actually requires.,report_bug,1
+"The checker is slow and my attempts keep timing out, but does the deadline still apply normally?",ask_deadline,0
+"The page says deadline but does not say when, so when exactly must we finish uploading?",ask_deadline,0
+How much time remains before we need to finalize our code and upload the final attempt?,ask_deadline,0
+The answer got marked wrong by the checker but I believe my logic is sound and needs review help.,report_bug,1
+When does the current round end and how much time remains for submissions?,ask_deadline,0
+"The results won't load but that's fine, I really need a human to mentor me on the task requirements before time ends.",request_mentor,2
+"Hi, I must report that the checker is failing on valid code that passed all tests when I ran it locally before upload.",report_bug,1
+My submission upload form is broken and will not accept any file type or size.,report_bug,1
+When will the final results appear and become available after the deadline has passed?,ask_deadline,0
+The page with task results crashed and we cannot access it; how long until the next review session?,report_bug,1
+Can a mentor explain the task better because the instructions confuse me?,request_mentor,2
+Could you clarify if there is more time before the submission period ends completely?,ask_deadline,0
+Can the mentor check my approach since the notebook upload form won't work today.,report_bug,1
+Sorry to report this but the notebook checker is giving contradictory verdicts for the same attempt when I rerun it.,report_bug,1
+"Why does the checker reject my answer attempt, when can someone help review my approach before the deadline?",report_bug,1
+"The results page errors out every time, can someone help review the broken verdict system?",report_bug,1
+"The verdict seems wrong on my last attempt, how much time remains before submission closes?",report_bug,1
+I need a mentor to review my code before I submit the final version.,request_mentor,2
+The checker verdict seems wrong because my code definitely works as the log shows.,report_bug,1
+"The submission window closes when exactly, in hours from this moment?",ask_deadline,0
+Would it be possible to get a human to examine my code and explain what's wrong with my approach to this epoch?,request_mentor,2
+"Could the deadline have moved without notification, or is the original time still correct for submission?",ask_deadline,0
+"The submission failed with a cryptic error log, when will someone review why the checker is broken?",report_bug,1
+"I attempted five times but the verdict stays broken, when does the competition end?",ask_deadline,0
+"My submission shows an error verdict, when should I expect the next review cycle?",ask_deadline,0
+The site page for the round shows a broken error message; when do scores finalize?,ask_deadline,0
+The results page displays an error whenever I try to review my score from last epoch.,report_bug,1
+i need a human to review my attempt at the ml pipeline before final upload,request_mentor,2
+The verdict for my submission appears incorrect based on my manual run; when do you typically release final results and scores?,ask_deadline,0
+I would appreciate feedback from a mentor on my overall strategy so far.,request_mentor,2
+How many minutes remain until the round deadline and when should we expect the leaderboard to update?,ask_deadline,0
+"If the page errors continue, when will the round deadline automatically extend for everyone?",ask_deadline,0
+Code runs correctly when I test it locally yet the automatic checker marks it wrong.,report_bug,1
+"My answer received a broken verdict from the system, when will the mentor help explain what's happening before time?",report_bug,1
+"The task notebook generates errors during execution, how much time remains in this round?",ask_deadline,0
+"Deadline approaching fast, can a TA review my notebook before I submit anything else.",request_mentor,2
+"My file won't upload through the form despite being correctly formatted, but does the deadline shift if the platform has issues?",report_bug,1
+My file appears corrupted in the upload system; by when must all final answers be submitted?,ask_deadline,0
+I need help understanding my score feedback because the results page shows unexpected numbers.,request_mentor,2
+"Checker output file is corrupted and unreadable, when do I get support or a mentor to help?",report_bug,1
+"Excuse me, can you look at why my file upload keeps timing out before the checker can even process it?",report_bug,1
+"the upload keeps failing so i havent tried my attempt yet, when does this round end",ask_deadline,0
+The verdict system is broken because it marks identical code as both correct and wrong inconsistently here.,report_bug,1
+"A reviewer should look at my approach since the checker results seem buggy, though honestly I might just be implementing it wrong.",request_mentor,2
+The upload button fails silently and my notebook file never reaches the checker for this task.,report_bug,1
+"The error logs for task F2 are confusing, when do we get final results?",ask_deadline,0
+Can you tell me if the round closes before or after midnight tonight given recent issues?,ask_deadline,0
+Can I upload another attempt after the deadline if my previous submission failed in the checker?,ask_deadline,0
+"The checker fails to provide helpful error messages on my attempts, and when ends this round?",ask_deadline,0
+My notebook won't connect to the checker and I need help knowing if time is still available.,report_bug,1
+Something is wrong with the site because the page to view round results keeps failing to load.,report_bug,1
+Is there a possibility that the deadline will be extended?,ask_deadline,0
+"Why does my submission show as failed when I never even submitted anything, when do official results appear?",report_bug,1
+"When uploading my answer, the checker fails to process the file correctly, leaving my score results broken and preventing mentor review before deadline approaches.",report_bug,1
+Can someone explain why the checker rejects my submission when the log shows no error?,request_mentor,2
+What happens with my attempts if deadline passes before verdict shows?,ask_deadline,0
+How long until this epoch closes and the next round of tasks becomes available for attempts?,ask_deadline,0
+"Will the deadline move if technical issues occur, or is it absolutely final regardless of problems?",ask_deadline,0
+"My submission gets stuck and never runs the checker, can you help before the round ends?",report_bug,1
+"The notebook checker has an error in epoch calculation that affects all verdicts, when does scoring end?",report_bug,1
+"My score didn't update after submission, but the deadline is tomorrow and I need review.",report_bug,1
+The page won't load properly and I need help understanding the task instead.,request_mentor,2
+My code produces correct answers locally but the checker verdict says it is completely wrong.,report_bug,1
+"The code checker keeps timing out on epoch runs, so when exactly does the deadline hit?",ask_deadline,0
+How long until the checker stops accepting new submissions?,ask_deadline,0
+My uploaded notebook file corrupted during submission process while working on the final task.,report_bug,1
+When should I expect to receive my score and review feedback?,ask_deadline,0
+"The submission form broke during my attempt, and I need to know when scoring happens.",report_bug,1
+When will feedback on my file upload appear after the round ends?,ask_deadline,0
+The checker keeps timing out on my submissions making it impossible to get any verdict feedback.,report_bug,1
+Can you check if the verdict for my last submission is actually correct or if there is a bug?,report_bug,1
+"I need help understanding why my score shows incorrectly on the leaderboard, when will the next epoch start?",report_bug,1
+The scoring system is inconsistent because two nearly identical attempts got wildly different results in this round contest.,report_bug,1
+How much longer can we attempt this task before time runs out?,ask_deadline,0
+This task takes ages to run; how many hours remain before the deadline?,ask_deadline,0
+The submission form appears broken because it will not accept any files I try to upload to the round.,report_bug,1
+I reported that the upload page fails for several users; what time do we have left before submission ends?,ask_deadline,0
+My code won't upload correctly and I need a human to help me trace it.,request_mentor,2
+A TA should review my approach because I am worried about my remaining attempts.,request_mentor,2
+My code works in the notebook but fails in the checker; how much time is left?,ask_deadline,0
+My code ran fine locally but the checker gives wrong verdict on the same test case.,report_bug,1
+"Our upload form breaks whenever we try submitting, though I wanted to ask when the round officially concludes anyway.",report_bug,1
+The score calculation in the submission log is clearly wrong and we need help from the review team before the deadline.,report_bug,1
+Can you tell us when results will be posted and whether the deadline shifts if the upload page has errors?,ask_deadline,0
+"Will results post immediately when the round deadline passes, or later?",ask_deadline,0
+"Checker marks identical submissions with different verdicts each epoch, should mentor review my code?",report_bug,1
+Is the deadline for code upload moving or staying the same?,ask_deadline,0
+"The rules define a deadline for this task, so when will the checker stop accepting new code uploads?",ask_deadline,0
+The notebook checker runs incorrectly on epoch validation and produces false verdict failures.,report_bug,1
+My file upload fails every time and I need a mentor to review what format the checker actually expects from submissions.,request_mentor,2
+"The checker is rejecting code that works locally, when is the final submission time?",ask_deadline,0
+"My file won't upload and I'm getting repeated errors, should a mentor help troubleshoot or is this expected before time runs out.",report_bug,1
+"The notebook for task Q shows errors in every epoch run, when is the deadline?",ask_deadline,0
+When does the current round close and will submissions still be accepted after?,ask_deadline,0
+How much time remains before the task deadline expires?,ask_deadline,0
+"Does the round end at a specific time, and are results published immediately or after the mentor reviews each submission?",ask_deadline,0
+Something is wrong with the round scoring and my results page shows nothing at all.,report_bug,1
+Could a human review my notebook and suggest whether my preprocessing helps or hurts the score?,request_mentor,2
+"Will results appear immediately after the round deadline, or does the system need time to run the checker?",ask_deadline,0
+my upload form broke when i tried to submit the notebook file so i cannot complete the task at all,report_bug,1
+I think the verdict page has a bug showing my old attempt; when will it refresh with new data?,ask_deadline,0
+"Somebody should review why the upload form breaks, but when is the actual cutoff time?",ask_deadline,0
+"the file upload breaks every time i attempt it, is there more time left in this round",ask_deadline,0
+"Task results page fails to load the broken checker output, when do mentors help with time?",report_bug,1
+"The upload keeps failing with checker errors, when are the final scores and rankings posted?",ask_deadline,0
+"My submission kept failing until I realized the verdict system has a bug, not my code.",report_bug,1
+Is there any way to know my score before the official deadline and results publication?,ask_deadline,0
+Please help me review my submission before the round ends and results appear.,request_mentor,2
+Our code passes every local test case but gets marked failed by your automated checker system.,report_bug,1
+"The mentor feedback I need might help me fix this failed run, but when ends the submission time?",ask_deadline,0
+The upload checker rejects our code file without a clear error message; when does the round actually end?,report_bug,1
+The results page shows my submission received zero points even though my code worked correctly in every test epoch.,report_bug,1
+I want help debugging my notebook since the output is very wrong.,request_mentor,2
+"The page fails to show my score after the attempt, when will mentor review this broken verdict?",report_bug,1
+The log shows my run never completed properly; will there be extra time given for technical issues?,ask_deadline,0
+I need guidance on whether my data augmentation strategy aligns with the task requirements.,request_mentor,2
+The task fails to accept my file upload and the error message is unclear to me right now.,report_bug,1
+"The notebook page fails to load completely; once fixed, when will the next results batch process?",ask_deadline,0
+"When the verdict appears to be wrong, when will the mentor help us understand it?",ask_deadline,0
+why does the verdict system fail to run my code when mentor said the approach works,report_bug,1
+Please have a mentor check my code and explain the error I keep getting in my log.,request_mentor,2
+The task page won't display the full problem statement and times out when loading begins.,report_bug,1
+Upload keeps failing with message about file size even though my notebook is definitely under limit.,report_bug,1
+The upload form fails whenever I try to submit code with more than one file in the batch.,report_bug,1
+"Our mentor mentioned the page won't load properly, does that affect the deadline extension?",ask_deadline,0
+The upload interface has a bug where file selection does not actually attach the code properly.,report_bug,1
+Is there a specific time when the checker stops accepting new attempts?,ask_deadline,0
+My submission verdict seems wrong because identical logic passed in practice but fails in the actual round checker now.,report_bug,1
+"Code upload keeps timing out during submission, though I wonder if a reviewer could check my approach meanwhile.",report_bug,1
+I need someone to review my approach to this problem; before when must I finish?,ask_deadline,0
+When will answers appear after the submission period ends for this epoch?,ask_deadline,0
+"The review system has a bug affecting scores, when is the actual final deadline?",ask_deadline,0
+Does my last attempt count if I upload code right before the deadline hits tonight?,ask_deadline,0
+Why does the verdict page crash whenever I refresh it during the competition time window?,report_bug,1
+"My task runs without errors in colab yet the verdict fails, when is the deadline?",report_bug,1
+"the site appears broken when displaying my submission results page, when will time end",ask_deadline,0
+Why does the leaderboard score display incorrectly for attempts submitted before the deadline ended.,report_bug,1
+"I asked a mentor to review my answer, and separately, when is the deadline for uploading the next task file?",ask_deadline,0
+"The reviewer feedback mentions the checker is broken for some tasks, when do we get final results?",ask_deadline,0
+"The submission checker will not process my file upload, leaving the score results blank and preventing the mentor from reviewing what went wrong before time expires.",report_bug,1
+"The results page won't display properly, though I need feedback on whether my model design makes sense.",request_mentor,2
+Can we resubmit after the deadline if our verdict seems wrong?,ask_deadline,0
+"The deadline for notebook upload keeps changing, what is final time?",ask_deadline,0
+"The attempt failed with bad verdict, when will the next round start for us?",ask_deadline,0
+What time should I expect scores to show after my last attempt uploads?,ask_deadline,0
+Could you check if the upload mechanism is working since my file never processes correctly?,report_bug,1
+"i found a bug in the task checker that makes my code fail, whats the deadline for this round",ask_deadline,0
+When exactly does the submission deadline close for this round?,ask_deadline,0
+The task page wont load at all and I just get a timeout error message repeatedly.,report_bug,1
+"Checker output makes no sense for my latest attempt, when exactly does this round end?",report_bug,1
+When does the contest round officially conclude and stop accepting any new uploads?,ask_deadline,0
+Does the deadline move if there are technical issues with the upload form?,ask_deadline,0
+"How much time remains until the task deadline, and will scores update automatically after we upload?",ask_deadline,0
+"The error message from submission verdict seems nonsensical, when does review period end?",ask_deadline,0
+"my code passes locally but the checker fails it online, by when must i submit",ask_deadline,0
+The submission verdict looks incorrect due to checker errors; when will you release updated scores after the round fully concludes?,ask_deadline,0
+"How long until the submission deadline, and when will the answer key become available?",ask_deadline,0
+The page that reviews my runs keeps timing out; how long before we get the epoch results?,ask_deadline,0
+My notebook fails to execute in the checker system; what is the deadline for getting all remaining submissions processed and scored?,ask_deadline,0
+I believe the checker has a bug because identical submissions get different verdicts on the same task.,report_bug,1
+Will results be released all at once when the round ends or gradually as judging finishes?,ask_deadline,0
+"After I run the code, when will the verdict appear in the log?",ask_deadline,0
+"The submission checker is broken today, what is the exact end time for this round?",ask_deadline,0
+"Help me see why the verdict looks wrong, and when will the next results window open?",ask_deadline,0
+When does the next round begin after this one concludes?,ask_deadline,0
+Does anyone know if the checker error means we get extra time before the deadline?,ask_deadline,0
+Is there a hard stop for submissions or can we upload later today?,ask_deadline,0
+could a mentor look at my attempt and help me refine my understanding of the problem,request_mentor,2
+"The checker seems broken, but will it still process submissions before the deadline arrives?",ask_deadline,0
+My code runs locally but the checker keeps giving wrong results for this task submission.,report_bug,1
+"Is the deadline tonight, tomorrow, or does this epoch run longer?",ask_deadline,0
+The scoring system appears broken because two identical submissions received different scores in this round.,report_bug,1
+Do you know when the final results will show up after the round completes?,ask_deadline,0
+"An error message appears during upload, and no file has been submitted despite multiple attempts in this round.",report_bug,1
+"How many epochs remain before submissions close, and once they do, when are results and feedback made available to us?",ask_deadline,0
+Can someone look at my notebook and explain whether I am implementing the algorithm correctly for this specific contest round?,request_mentor,2
+"After uploading code for review, when should we expect feedback and results to display?",ask_deadline,0
+Can you help me understand why my results are unexpected; I need expert guidance here.,request_mentor,2
+I can't upload the file because the form fails; when does the submission period close?,ask_deadline,0
+How many days remain to submit before the epoch ends and scoring begins?,ask_deadline,0
+"The deadline worries me, so could you confirm the exact time everything stops accepting files?",ask_deadline,0

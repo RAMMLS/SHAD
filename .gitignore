@@ -1,0 +1,20 @@
+.DS_Store
+**/__pycache__/
+*.pyc
+
+# Исходный датасет скачивается отдельно, в Git его не тащим.
+C_garbage_in_garbage_out/noisy_dogs/
+C_garbage_in_garbage_out/noisy_dogs.zip
+
+# В work лежат признаки, картинки аудита и старые чекпоинты.
+C_garbage_in_garbage_out/work/*
+!C_garbage_in_garbage_out/work/curated_manifest.csv
+!C_garbage_in_garbage_out/work/baseline_semantics.npz
+!C_garbage_in_garbage_out/work/research/
+C_garbage_in_garbage_out/work/research/*
+!C_garbage_in_garbage_out/work/research/*.py
+!C_garbage_in_garbage_out/work/research/*.csv
+
+# Локальные артефакты задачи B.
+B_almost_worked/buggy_repo/model.pt
+B_almost_worked/buggy_repo/solution.patch

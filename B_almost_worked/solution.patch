@@ -1,0 +1,77 @@
+diff --git a/config.py b/config.py
+index 37ae86f..eaede10 100644
+--- a/config.py
++++ b/config.py
+@@ -7,7 +7,7 @@ DATA_PATH = ROOT_DIR / "data" / "intents.csv"
+ SEED = 42
+ BATCH_SIZE = 64
+ EPOCHS = 5
+-LR = 5.0
++LR = 0.003
+ EMBEDDING_DIM = 64
+ HIDDEN_DIM = 64
+ NUM_CLASSES = 3
+diff --git a/engine/trainer.py b/engine/trainer.py
+index 5df4522..adbd18c 100644
+--- a/engine/trainer.py
++++ b/engine/trainer.py
+@@ -1,6 +1,7 @@
+ """Training loop for a PyTorch intent classifier."""
+ 
+ from torch import nn
++from torch.nn.utils import clip_grad_norm_
+ 
+ 
+ def train_one_epoch(model: nn.Module, loader, optimizer, device) -> float:
+@@ -15,6 +16,9 @@ def train_one_epoch(model: nn.Module, loader, optimizer, device) -> float:
+         logits = model(input_ids, lengths)
+         loss = criterion(logits, targets)
+         loss.backward()
++
++        # Не даём градиентам разрастись внутри GRU.
++        clip_grad_norm_(model.parameters(), max_norm=1.0, error_if_nonfinite=True)
+         optimizer.step()
+         total_loss += loss.item() * targets.size(0)
+         total_examples += targets.size(0)
+diff --git a/models/layers.py b/models/layers.py
+index 15f6d32..dfaf01f 100644
+--- a/models/layers.py
++++ b/models/layers.py
+@@ -6,7 +6,19 @@ from torch import nn
+ def initialize_recurrent_layers(module: nn.Module) -> None:
+     """Initialize recurrent parameters consistently across model variants."""
+     for name, parameter in module.named_parameters():
+-        if "weight" in name:
+-            nn.init.constant_(parameter, 0.0)
++        if "weight_ih" in name:
++            # У GRU три группы весов, инициализируем каждую отдельно.
++            for gate_weights in parameter.chunk(3, dim=0):
++                nn.init.xavier_uniform_(gate_weights)
++        elif "weight_hh" in name:
++            for gate_weights in parameter.chunk(3, dim=0):
++                nn.init.orthogonal_(gate_weights)
++        elif "weight" in name:
++            nn.init.xavier_uniform_(parameter)
+         elif "bias" in name:
+-            nn.init.constant_(parameter, 0.0)
++            nn.init.zeros_(parameter)
++
++    # padding не должен добавлять модели лишний сигнал
++    for layer in module.modules():
++        if isinstance(layer, nn.Embedding) and layer.padding_idx is not None:
++            nn.init.zeros_(layer.weight[layer.padding_idx])
+diff --git a/utils/metrics.py b/utils/metrics.py
+index 61c141c..20426b1 100644
+--- a/utils/metrics.py
++++ b/utils/metrics.py
+@@ -13,7 +13,7 @@ def macro_f1(predictions: Tensor, targets: Tensor, num_classes: int = 3) -> floa
+         true_positive = ((predictions == class_id) & (targets == class_id)).sum().item()
+         false_positive = ((predictions == class_id) & (targets != class_id)).sum().item()
+         false_negative = ((predictions != class_id) & (targets == class_id)).sum().item()
+-        precision = true_positive / (true_positive + false_negative) if true_positive + false_negative else 0.0
+-        recall = true_positive / (true_positive + false_positive) if true_positive + false_positive else 0.0
++        precision = true_positive / (true_positive + false_positive) if true_positive + false_positive else 0.0
++        recall = true_positive / (true_positive + false_negative) if true_positive + false_negative else 0.0
+         scores.append(2.0 * precision * recall / (precision + recall) if precision + recall else 0.0)
+-    return sum(scores) / (num_classes - 1)
++    return sum(scores) / num_classes
