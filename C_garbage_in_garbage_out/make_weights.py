@@ -12,9 +12,9 @@ RESEARCH = HERE / "work" / "research"
 OUTPUT = HERE / "weights.pt"
 
 # Основная логика лежит рядом с результатами исследований. Так её проще
-# запускать отдельно и не держать две разные версии обучения.
+# запускать отдельно и не держать две разные версии сборки.
 sys.path.insert(0, str(RESEARCH))
-from train_clean_baseline import main as train_backbone  # noqa: E402
+from build_grouped_candidate import main as build_candidate  # noqa: E402
 
 
 def check_saved_weights():
@@ -32,12 +32,10 @@ def check_saved_weights():
 
 
 def main():
-    # Сначала повторяем штатный fine-tuning из baseline на очищенном manifest.
-    train_backbone()
-
-    # Дополнительный refit головы выглядел лучше локально, но на сервере просел
-    # до 13.88. Поэтому оставляем голову, которую обучил сам baseline.
-    ready = RESEARCH / "clean_baseline_weights.pt"
+    # Backbone уже выбран честной групповой проверкой. Здесь пересобираем
+    # регуляризованную голову по всей проверенной разметке.
+    build_candidate()
+    ready = RESEARCH / "grouped_candidate_weights.pt"
     shutil.copyfile(ready, OUTPUT)
 
     check_saved_weights()
