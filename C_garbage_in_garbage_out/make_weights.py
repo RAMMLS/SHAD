@@ -14,7 +14,7 @@ OUTPUT = HERE / "weights.pt"
 # Основная логика лежит рядом с результатами исследований. Так её проще
 # запускать отдельно и не держать две разные версии сборки.
 sys.path.insert(0, str(RESEARCH))
-from build_grouped_candidate import main as build_candidate  # noqa: E402
+from build_grouped_final_candidate import main as build_candidate  # noqa: E402
 
 
 def check_saved_weights():
@@ -32,10 +32,10 @@ def check_saved_weights():
 
 
 def main():
-    # Backbone уже выбран честной групповой проверкой. Здесь пересобираем
-    # регуляризованную голову по всей проверенной разметке.
+    # Backbone собран как усреднение мягких fine-tune запусков. Здесь
+    # пересобираем регуляризованную голову по всей проверенной разметке.
     build_candidate()
-    ready = RESEARCH / "grouped_candidate_weights.pt"
+    ready = RESEARCH / "grouped_final_candidate_weights.pt"
     shutil.copyfile(ready, OUTPUT)
 
     check_saved_weights()

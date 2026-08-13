@@ -1,0 +1,53 @@
+i,old,new,target,labels,teacher,top,top_name,can,time,file
+67,0,1,0.0,{'curated': 0},0,489,chainlink fence,False,"(2026, 7, 21, 3, 42, 14)",images/04/046240a542d0927dc5a7c15a.jpg
+78,1,0,,{},0,354,Arabian camel,False,"(2026, 7, 21, 3, 44, 44)",images/05/057c5f2ff5c76b1c46694bf6.jpg
+80,1,0,,{},0,276,hyena,False,"(2026, 7, 21, 3, 44, 8)",images/05/05fafe78d4d651ca43fa533e.jpg
+121,0,1,,{},0,287,lynx,False,"(2026, 7, 21, 3, 43, 58)",images/09/093d0321731c0df6a9966f0a.jpg
+155,1,0,,{},0,888,viaduct,False,"(2026, 7, 21, 3, 53, 46)",images/0b/0b654de6d43f6f974b5c031d.jpg
+453,0,1,0.0,"{'human': 0, 'reviewed': 0, 'curated': 0}",0,209,Chesapeake Bay retriever,True,"(2026, 7, 21, 3, 42, 16)",images/1f/1f0c854a41fb4f5accf20db7.jpg
+499,0,1,,{},0,348,ram,False,"(2026, 7, 21, 3, 44, 10)",images/22/2252f576a8e963919b2441d4.jpg
+555,0,1,,{},0,295,American black bear,False,"(2026, 7, 21, 3, 44, 4)",images/26/2635510220a78389257d6524.jpg
+664,0,1,,{},1,336,marmot,False,"(2026, 7, 21, 3, 42, 30)",images/2e/2e43b30c40335679e4b64f21.jpg
+727,1,0,,{},0,343,warthog,False,"(2026, 7, 21, 3, 44, 24)",images/33/334d116dc6f41d6897e8e008.jpg
+826,0,1,,{},0,355,llama,False,"(2026, 7, 21, 3, 44, 46)",images/3a/3a050f3a963402b8bd57a774.jpg
+835,1,0,,{},0,404,airliner,False,"(2026, 7, 21, 3, 53, 38)",images/3a/3a80cac6b9d904711589aa45.jpg
+907,1,0,1.0,"{'human': 1, 'reviewed': 1, 'curated': 1}",0,257,Great Pyrenees,True,"(2026, 7, 21, 3, 42, 32)",images/3f/3f8909d65e690e6718d39626.jpg
+964,0,1,1.0,{'curated': 1},0,345,ox,False,"(2026, 7, 21, 3, 42, 26)",images/43/4380c60c4c61ccb5caa09292.jpg
+1158,1,0,,{},0,350,ibex,False,"(2026, 7, 21, 3, 43, 52)",images/51/519f47cf8b914bb7c9d95ca7.jpg
+1192,0,1,,{},0,348,ram,False,"(2026, 7, 21, 3, 44, 8)",images/54/54bb534f7ca800e7874a4a6f.jpg
+1252,0,1,,{},1,368,gibbon,False,"(2026, 7, 21, 3, 44, 14)",images/59/59597ea371c5d714a7924cbd.jpg
+1358,1,0,,{},0,212,English setter,True,"(2026, 7, 21, 3, 44, 2)",images/60/60a66e4d0df964781c08acdd.jpg
+1401,1,0,,{},0,348,ram,False,"(2026, 7, 21, 3, 43, 52)",images/63/6339736ec00e3214d17108cd.jpg
+1427,1,0,,{},0,294,brown bear,False,"(2026, 7, 21, 3, 44, 4)",images/64/647dd8bf965cd111ae351127.jpg
+1449,0,1,,{},1,348,ram,False,"(2026, 7, 21, 3, 44, 14)",images/65/65c0b9583c78c7d8274811d1.jpg
+1524,1,0,,{},0,268,Mexican hairless,True,"(2026, 7, 21, 3, 44, 16)",images/6b/6b605f8581d25f06c58fb38f.jpg
+1585,1,0,,{},0,366,gorilla,False,"(2026, 7, 21, 3, 43, 54)",images/6f/6f77aa242ec7d9c8e948cc72.jpg
+1757,0,1,1.0,{'curated': 1},0,142,dowitcher,False,"(2026, 7, 21, 3, 42, 6)",images/7c/7c3345ecacf2d65cdebb64d1.jpg
+2026,1,0,,{},0,339,sorrel,False,"(2026, 7, 21, 3, 43, 52)",images/8f/8ff60c4cbb2ba70f8d2fd826.jpg
+2175,0,1,,{},1,278,kit fox,True,"(2026, 7, 21, 3, 44, 18)",images/9a/9a3af79cba26a9d7691e4f9e.jpg
+2191,1,0,,{},0,603,horse cart,False,"(2026, 7, 21, 3, 43, 58)",images/9b/9b0d2a884309531250a48eda.jpg
+2255,0,1,,{},0,904,window screen,False,"(2026, 7, 21, 3, 53, 46)",images/9f/9f0a8c4652823b93221dcd47.jpg
+2273,0,1,,{},0,295,American black bear,False,"(2026, 7, 21, 3, 43, 50)",images/9f/9fede70e824dc4bd35f9c4f4.jpg
+2275,1,0,,{},0,243,bull mastiff,True,"(2026, 7, 21, 3, 44, 22)",images/a0/a00630347c3a97a65da96db5.jpg
+2468,0,1,,{},0,743,prison,False,"(2026, 7, 21, 3, 53, 28)",images/ae/ae710f6a8e6f8ae87fc71709.jpg
+2484,1,0,1.0,"{'human': 1, 'reviewed': 1, 'curated': 1}",1,273,dingo,True,"(2026, 7, 21, 3, 42, 42)",images/b0/b0410d6a9046b4fc9a59cae8.jpg
+2824,1,0,,{},0,350,ibex,False,"(2026, 7, 21, 3, 43, 58)",images/c9/c97666cfb62d9a85bedbf937.jpg
+2878,0,1,,{},0,345,ox,False,"(2026, 7, 21, 3, 42, 26)",images/cd/cd9f147b18d677da5d02a682.jpg
+2880,1,0,0.0,"{'human': 0, 'reviewed': 0, 'manual': 0}",0,273,dingo,True,"(2026, 7, 21, 3, 41, 46)",images/cd/cdb742497fc267c99cead624.jpg
+2882,0,1,,{},0,295,American black bear,False,"(2026, 7, 21, 3, 44, 14)",images/cd/cdedbd05435699644a377a9f.jpg
+2967,1,0,,{},0,296,ice bear,False,"(2026, 7, 21, 3, 44, 2)",images/d4/d4784220168dced3a34adddb.jpg
+3035,1,0,,{},1,362,badger,False,"(2026, 7, 21, 3, 41, 58)",images/d8/d8db25dc5e4450d7ac5f39c6.jpg
+3088,0,1,,{},0,348,ram,False,"(2026, 7, 21, 3, 44, 42)",images/dc/dc9abb5ffc0e9a3c364f0d2e.jpg
+3204,0,1,,{},0,295,American black bear,False,"(2026, 7, 21, 3, 44, 8)",images/e6/e61c8ad5d876e25fa661a436.jpg
+3257,1,0,1.0,"{'human': 1, 'reviewed': 1, 'curated': 1}",1,270,white wolf,True,"(2026, 7, 21, 3, 42, 30)",images/ea/ea10a8c0dbd9182f2712cc89.jpg
+3374,1,0,,{},0,343,warthog,False,"(2026, 7, 21, 3, 41, 56)",images/f2/f2b45e61c8343aba4706a3cb.jpg
+3390,1,0,,{},1,299,meerkat,False,"(2026, 7, 21, 3, 53, 34)",images/f4/f411922c862beabbcb6b1e85.jpg
+3424,0,1,,"{'human': 0, 'reviewed': 0, 'curated': 1}",0,170,Irish wolfhound,True,"(2026, 7, 21, 3, 42, 0)",images/f6/f6b541cac48498cb4ca8b828.jpg
+3465,1,0,,{},0,354,Arabian camel,False,"(2026, 7, 21, 3, 44, 4)",images/f9/f94e93beb76397154d84e808.jpg
+3581,1,0,,"{'human': 1, 'reviewed': 1, 'curated': 0}",1,273,dingo,True,"(2026, 7, 21, 3, 42, 46)",images/0c/0c052ebf01d811a091ec1fe6.jpg
+3777,0,1,,{},1,269,timber wolf,True,"(2026, 7, 21, 3, 41, 36)",images/57/572e7704c850c11ec0cb029a.jpg
+3791,0,1,,{},1,280,grey fox,True,"(2026, 7, 21, 3, 53, 38)",images/5b/5b6e6b17072c4808381d9eef.jpg
+3801,1,0,,{},1,287,lynx,False,"(2026, 7, 21, 3, 44, 42)",images/60/60f09f9c4be6b4b8e84c8f9a.jpg
+3840,0,1,,{},0,348,ram,False,"(2026, 7, 21, 3, 44, 12)",images/73/73126fd4fd6edc7670578469.jpg
+3928,0,1,0.0,"{'human': 0, 'reviewed': 0, 'curated': 0}",0,235,German shepherd,True,"(2026, 7, 21, 3, 41, 44)",images/94/94ae573ae714934fe4b0d90c.jpg
+4182,1,0,,{},0,339,sorrel,False,"(2026, 7, 21, 3, 44, 16)",images/f9/f99b391f046255d97daea8f9.jpg
