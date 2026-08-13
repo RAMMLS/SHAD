@@ -14,7 +14,6 @@ OUTPUT = HERE / "weights.pt"
 # Основная логика лежит рядом с результатами исследований. Так её проще
 # запускать отдельно и не держать две разные версии обучения.
 sys.path.insert(0, str(RESEARCH))
-from sweep_clean_backbone_head import main as fit_final_head  # noqa: E402
 from train_clean_baseline import main as train_backbone  # noqa: E402
 
 
@@ -36,10 +35,9 @@ def main():
     # Сначала повторяем штатный fine-tuning из baseline на очищенном manifest.
     train_backbone()
 
-    # Затем заново настраиваем только линейную голову. Порог выбирается по train,
-    # а val до финальной проверки остаётся нетронутым.
-    fit_final_head()
-    ready = RESEARCH / "clean_baseline_refit_weights.pt"
+    # Дополнительный refit головы выглядел лучше локально, но на сервере просел
+    # до 13.88. Поэтому оставляем голову, которую обучил сам baseline.
+    ready = RESEARCH / "clean_baseline_weights.pt"
     shutil.copyfile(ready, OUTPUT)
 
     check_saved_weights()
