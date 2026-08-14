@@ -9,7 +9,7 @@ from torchvision import models
 HERE = Path(__file__).resolve().parent
 RESEARCH = HERE / "work" / "research"
 OUTPUT = HERE / "weights.pt"
-READY = RESEARCH / "species_candidate_weights.pt"
+READY = RESEARCH / "contrastive_refit_weights.pt"
 
 
 def check_saved_weights():
@@ -27,7 +27,7 @@ def check_saved_weights():
 
 
 def main():
-    # Исследовательский скрипт уже выбрал осторожный species-replay soup.
+    # Исследовательские скрипты уже выбрали contrastive backbone и новую голову.
     # Здесь только готовим ровно тот файл, который нужно отправить.
     shutil.copyfile(READY, OUTPUT)
 
