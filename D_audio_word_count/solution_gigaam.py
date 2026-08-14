@@ -435,7 +435,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--model-name",
         default="v3_ctc",
-        choices=["v3_rnnt", "v3_ctc"],
+        choices=["v3_rnnt", "v3_ctc", "v3_e2e_ctc"],
     )
     parser.add_argument("--model-dir", type=Path, default=Path("work/models/gigaam"))
     parser.add_argument("--device", default="auto", choices=["auto", "cuda", "mps", "cpu"])
