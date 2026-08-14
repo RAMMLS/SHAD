@@ -10,7 +10,6 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
     BaseDocTemplate,
     Frame,
-    KeepTogether,
     PageBreak,
     PageTemplate,
     Paragraph,
@@ -23,181 +22,151 @@ from reportlab.platypus import (
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "output" / "pdf" / "F_EAGLE3_analytical_review.pdf"
 
-NAVY = colors.HexColor("#17223B")
-BLUE = colors.HexColor("#2563EB")
-CYAN = colors.HexColor("#0E7490")
-TEXT = colors.HexColor("#1F2937")
-MUTED = colors.HexColor("#5B6474")
-LINE = colors.HexColor("#DCE3EC")
-PALE_BLUE = colors.HexColor("#EEF4FF")
-PALE_CYAN = colors.HexColor("#ECFEFF")
-PALE_GRAY = colors.HexColor("#F7F9FC")
+BLACK = colors.HexColor("#111111")
+DARK_GRAY = colors.HexColor("#444444")
+MID_GRAY = colors.HexColor("#777777")
+LIGHT_GRAY = colors.HexColor("#D9D9D9")
+TABLE_GRAY = colors.HexColor("#F1F1F1")
 
 
 def register_fonts() -> None:
     font_dir = Path("/System/Library/Fonts/Supplemental")
-    pdfmetrics.registerFont(TTFont("ArialCustom", str(font_dir / "Arial.ttf")))
-    pdfmetrics.registerFont(TTFont("ArialCustom-Bold", str(font_dir / "Arial Bold.ttf")))
-    pdfmetrics.registerFont(TTFont("ArialCustom-Italic", str(font_dir / "Arial Italic.ttf")))
+    pdfmetrics.registerFont(TTFont("TimesCustom", str(font_dir / "Times New Roman.ttf")))
+    pdfmetrics.registerFont(TTFont("TimesCustom-Bold", str(font_dir / "Times New Roman Bold.ttf")))
+    pdfmetrics.registerFont(TTFont("TimesCustom-Italic", str(font_dir / "Times New Roman Italic.ttf")))
+    pdfmetrics.registerFont(
+        TTFont("TimesCustom-BoldItalic", str(font_dir / "Times New Roman Bold Italic.ttf"))
+    )
     pdfmetrics.registerFontFamily(
-        "ArialCustom",
-        normal="ArialCustom",
-        bold="ArialCustom-Bold",
-        italic="ArialCustom-Italic",
-        boldItalic="ArialCustom-Bold",
+        "TimesCustom",
+        normal="TimesCustom",
+        bold="TimesCustom-Bold",
+        italic="TimesCustom-Italic",
+        boldItalic="TimesCustom-BoldItalic",
     )
 
 
 def make_styles() -> dict[str, ParagraphStyle]:
-    styles = getSampleStyleSheet()
+    base = getSampleStyleSheet()
     return {
-        "kicker": ParagraphStyle(
-            "Kicker",
-            parent=styles["Normal"],
-            fontName="ArialCustom-Bold",
-            fontSize=7.5,
-            leading=9,
-            textColor=BLUE,
-            tracking=0.7,
-            spaceAfter=3,
+        "task": ParagraphStyle(
+            "Task",
+            parent=base["Normal"],
+            fontName="TimesCustom",
+            fontSize=9.2,
+            leading=11,
+            textColor=DARK_GRAY,
+            alignment=TA_LEFT,
+            spaceAfter=4,
         ),
         "title": ParagraphStyle(
             "Title",
-            parent=styles["Title"],
-            fontName="ArialCustom-Bold",
-            fontSize=20,
-            leading=23,
+            parent=base["Title"],
+            fontName="TimesCustom-Bold",
+            fontSize=16.5,
+            leading=19.5,
+            textColor=BLACK,
             alignment=TA_LEFT,
-            textColor=NAVY,
-            spaceAfter=4,
+            spaceAfter=5,
         ),
-        "subtitle": ParagraphStyle(
-            "Subtitle",
-            parent=styles["Normal"],
-            fontName="ArialCustom",
-            fontSize=8.2,
-            leading=10.2,
-            textColor=MUTED,
-            spaceAfter=9,
+        "paper": ParagraphStyle(
+            "Paper",
+            parent=base["Normal"],
+            fontName="TimesCustom-Italic",
+            fontSize=9.1,
+            leading=11.2,
+            textColor=DARK_GRAY,
+            spaceAfter=10,
         ),
         "section": ParagraphStyle(
             "Section",
-            parent=styles["Heading2"],
-            fontName="ArialCustom-Bold",
+            parent=base["Heading2"],
+            fontName="TimesCustom-Bold",
             fontSize=12.2,
-            leading=14.5,
-            textColor=NAVY,
+            leading=14.4,
+            textColor=BLACK,
             spaceBefore=7,
-            spaceAfter=4,
+            spaceAfter=3,
+            keepWithNext=True,
+        ),
+        "subsection": ParagraphStyle(
+            "Subsection",
+            parent=base["Heading3"],
+            fontName="TimesCustom-Bold",
+            fontSize=10.2,
+            leading=12.2,
+            textColor=BLACK,
+            spaceBefore=5,
+            spaceAfter=2,
             keepWithNext=True,
         ),
         "body": ParagraphStyle(
             "Body",
-            parent=styles["BodyText"],
-            fontName="ArialCustom",
-            fontSize=8.8,
-            leading=11.35,
-            textColor=TEXT,
+            parent=base["BodyText"],
+            fontName="TimesCustom",
+            fontSize=9.65,
+            leading=12.15,
+            textColor=BLACK,
             alignment=TA_LEFT,
-            spaceAfter=4.5,
+            spaceAfter=5,
             splitLongWords=False,
         ),
-        "body_compact": ParagraphStyle(
-            "BodyCompact",
-            parent=styles["BodyText"],
-            fontName="ArialCustom",
-            fontSize=8.3,
-            leading=10.4,
-            textColor=TEXT,
-            alignment=TA_LEFT,
-            spaceAfter=2.5,
-        ),
-        "callout": ParagraphStyle(
-            "Callout",
-            parent=styles["BodyText"],
-            fontName="ArialCustom",
-            fontSize=8.4,
-            leading=10.6,
-            textColor=NAVY,
-        ),
-        "callout_title": ParagraphStyle(
-            "CalloutTitle",
-            parent=styles["BodyText"],
-            fontName="ArialCustom-Bold",
-            fontSize=8.5,
-            leading=10.5,
-            textColor=BLUE,
-            spaceAfter=2,
+        "list": ParagraphStyle(
+            "List",
+            parent=base["BodyText"],
+            fontName="TimesCustom",
+            fontSize=9.35,
+            leading=11.7,
+            textColor=BLACK,
+            leftIndent=7 * mm,
+            firstLineIndent=-4 * mm,
+            spaceAfter=3.2,
         ),
         "table_header": ParagraphStyle(
             "TableHeader",
-            parent=styles["Normal"],
-            fontName="ArialCustom-Bold",
-            fontSize=7.5,
-            leading=9,
-            textColor=colors.white,
+            parent=base["Normal"],
+            fontName="TimesCustom-Bold",
+            fontSize=8.6,
+            leading=10.2,
+            textColor=BLACK,
             alignment=TA_CENTER,
         ),
         "table_cell": ParagraphStyle(
             "TableCell",
-            parent=styles["Normal"],
-            fontName="ArialCustom",
-            fontSize=7.6,
-            leading=9.1,
-            textColor=TEXT,
+            parent=base["Normal"],
+            fontName="TimesCustom",
+            fontSize=8.45,
+            leading=10.1,
+            textColor=BLACK,
         ),
-        "table_cell_center": ParagraphStyle(
-            "TableCellCenter",
-            parent=styles["Normal"],
-            fontName="ArialCustom",
-            fontSize=7.6,
-            leading=9.1,
+        "table_center": ParagraphStyle(
+            "TableCenter",
+            parent=base["Normal"],
+            fontName="TimesCustom",
+            fontSize=8.45,
+            leading=10.1,
+            textColor=BLACK,
             alignment=TA_CENTER,
-            textColor=TEXT,
         ),
-        "step_number": ParagraphStyle(
-            "StepNumber",
-            parent=styles["Normal"],
-            fontName="ArialCustom-Bold",
-            fontSize=8,
+        "note": ParagraphStyle(
+            "Note",
+            parent=base["BodyText"],
+            fontName="TimesCustom-Italic",
+            fontSize=8.2,
             leading=10,
-            alignment=TA_CENTER,
-            textColor=colors.white,
-        ),
-        "step": ParagraphStyle(
-            "Step",
-            parent=styles["BodyText"],
-            fontName="ArialCustom",
-            fontSize=8.25,
-            leading=10.25,
-            textColor=TEXT,
-            spaceAfter=0,
-        ),
-        "risk": ParagraphStyle(
-            "Risk",
-            parent=styles["BodyText"],
-            fontName="ArialCustom",
-            fontSize=7.9,
-            leading=9.85,
-            textColor=TEXT,
+            textColor=DARK_GRAY,
+            spaceBefore=2,
+            spaceAfter=4,
         ),
         "source": ParagraphStyle(
             "Source",
-            parent=styles["BodyText"],
-            fontName="ArialCustom",
-            fontSize=6.8,
-            leading=8.2,
-            textColor=MUTED,
+            parent=base["BodyText"],
+            fontName="TimesCustom",
+            fontSize=7.3,
+            leading=8.8,
+            textColor=DARK_GRAY,
             wordWrap="CJK",
             spaceAfter=1.5,
-        ),
-        "footer": ParagraphStyle(
-            "Footer",
-            parent=styles["Normal"],
-            fontName="ArialCustom",
-            fontSize=6.8,
-            leading=8,
-            textColor=MUTED,
         ),
     }
 
@@ -206,69 +175,101 @@ def P(text: str, style: ParagraphStyle) -> Paragraph:
     return Paragraph(text, style)
 
 
-def section(label: str, title: str, s: dict[str, ParagraphStyle]) -> Paragraph:
-    return P(f'<font color="#2563EB">{label}</font>  {title}', s["section"])
-
-
-def callout(title: str, text: str, s: dict[str, ParagraphStyle], color=PALE_BLUE) -> Table:
-    cell = [P(title, s["callout_title"]), P(text, s["callout"])]
-    table = Table([[cell]], colWidths=[171 * mm])
-    table.setStyle(
-        TableStyle(
-            [
-                ("BACKGROUND", (0, 0), (-1, -1), color),
-                ("BOX", (0, 0), (-1, -1), 0.7, LINE),
-                ("LEFTPADDING", (0, 0), (-1, -1), 8),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 8),
-                ("TOPPADDING", (0, 0), (-1, -1), 6),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
-            ]
-        )
-    )
-    return table
-
-
-def step(number: int, text: str, s: dict[str, ParagraphStyle]) -> Table:
-    table = Table(
-        [[P(str(number), s["step_number"]), P(text, s["step"])]],
-        colWidths=[7 * mm, 164 * mm],
-    )
-    table.setStyle(
-        TableStyle(
-            [
-                ("BACKGROUND", (0, 0), (0, 0), BLUE),
-                ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                ("LEFTPADDING", (0, 0), (0, 0), 1),
-                ("RIGHTPADDING", (0, 0), (0, 0), 1),
-                ("TOPPADDING", (0, 0), (0, 0), 2),
-                ("BOTTOMPADDING", (0, 0), (0, 0), 2),
-                ("LEFTPADDING", (1, 0), (1, 0), 6),
-                ("RIGHTPADDING", (1, 0), (1, 0), 0),
-                ("TOPPADDING", (1, 0), (1, 0), 0),
-                ("BOTTOMPADDING", (1, 0), (1, 0), 4),
-            ]
-        )
-    )
-    return table
+def numbered_item(number: int, text: str, style: ParagraphStyle) -> Paragraph:
+    return P(f"<b>{number}.</b> {text}", style)
 
 
 def draw_page(canvas, doc) -> None:
     canvas.saveState()
     width, height = A4
-    canvas.setStrokeColor(LINE)
-    canvas.setLineWidth(0.6)
-    canvas.line(20 * mm, height - 14 * mm, width - 20 * mm, height - 14 * mm)
-    canvas.setFont("ArialCustom-Bold", 6.8)
-    canvas.setFillColor(BLUE)
-    canvas.drawString(20 * mm, height - 11 * mm, "SHAD / ЗАДАЧА F / DEEP LEARNING")
-    canvas.setFont("ArialCustom", 6.8)
-    canvas.setFillColor(MUTED)
-    canvas.drawRightString(width - 20 * mm, height - 11 * mm, "EAGLE-3 / аналитический разбор")
-    canvas.line(20 * mm, 13 * mm, width - 20 * mm, 13 * mm)
-    canvas.setFont("ArialCustom", 6.8)
-    canvas.drawString(20 * mm, 9 * mm, "14 августа 2026")
-    canvas.drawRightString(width - 20 * mm, 9 * mm, f"{doc.page}")
+    canvas.setStrokeColor(LIGHT_GRAY)
+    canvas.setLineWidth(0.45)
+    canvas.line(22 * mm, height - 15 * mm, width - 22 * mm, height - 15 * mm)
+    canvas.setFillColor(MID_GRAY)
+    canvas.setFont("TimesCustom", 8)
+    canvas.drawString(22 * mm, height - 12 * mm, "Задача F. Семинар Deep Learning")
+    canvas.line(22 * mm, 14 * mm, width - 22 * mm, 14 * mm)
+    canvas.drawRightString(width - 22 * mm, 9.5 * mm, str(doc.page))
     canvas.restoreState()
+
+
+def results_table(s: dict[str, ParagraphStyle]) -> Table:
+    rows = [
+        [
+            P("Эксперимент", s["table_header"]),
+            P("EAGLE-2", s["table_header"]),
+            P("EAGLE-3", s["table_header"]),
+        ],
+        [
+            P("Llama-3.1-8B, MT-Bench, T=0", s["table_cell"]),
+            P("3,16x; τ=4,05", s["table_center"]),
+            P("4,40x; τ=6,13", s["table_center"]),
+        ],
+        [
+            P("Среднее по пяти задачам, T=0", s["table_cell"]),
+            P("3,23x; τ=4,11", s["table_center"]),
+            P("4,44x; τ=6,23", s["table_center"]),
+        ],
+        [
+            P("SGLang 0.4.4, H100, batch=1", s["table_cell"]),
+            P("244,10 ток/с", s["table_center"]),
+            P("373,25 ток/с", s["table_center"]),
+        ],
+    ]
+    table = Table(rows, colWidths=[88 * mm, 39 * mm, 39 * mm], repeatRows=1)
+    table.setStyle(
+        TableStyle(
+            [
+                ("BACKGROUND", (0, 0), (-1, 0), TABLE_GRAY),
+                ("LINEABOVE", (0, 0), (-1, 0), 0.7, BLACK),
+                ("LINEBELOW", (0, 0), (-1, 0), 0.5, BLACK),
+                ("LINEBELOW", (0, -1), (-1, -1), 0.7, BLACK),
+                ("INNERGRID", (0, 1), (-1, -1), 0.25, LIGHT_GRAY),
+                ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+                ("LEFTPADDING", (0, 0), (-1, -1), 5),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 5),
+                ("TOPPADDING", (0, 0), (-1, -1), 4),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+            ]
+        )
+    )
+    return table
+
+
+def resources_table(s: dict[str, ParagraphStyle]) -> Table:
+    rows = [
+        [P("Что нужно", s["table_header"]), P("Конкретная конфигурация", s["table_header"])],
+        [
+            P("Железо", s["table_cell"]),
+            P("1x H100/A100 80 ГБ; как более доступный вариант - 2x RTX 3090 24 ГБ. RAM от 64 ГБ, около 60 ГБ на веса и результаты.", s["table_cell"]),
+        ],
+        [
+            P("Окружение", s["table_cell"]),
+            P("Ubuntu 22.04, CUDA 12.x, Python 3.10, PyTorch 2.6.0, Transformers 4.53.1, Accelerate 0.26.0, FastChat 0.2.31. Код фиксируется на commit cb7e084 [2].", s["table_cell"]),
+        ],
+        [
+            P("Данные и модели", s["table_cell"]),
+            P("80 вопросов MT-Bench из репозитория; дополнительно GSM8K и HumanEval. Target - Llama-3.1-8B-Instruct, draft - официальные веса EAGLE-2 и EAGLE-3 [3].", s["table_cell"]),
+        ],
+    ]
+    table = Table(rows, colWidths=[34 * mm, 132 * mm], repeatRows=1)
+    table.setStyle(
+        TableStyle(
+            [
+                ("BACKGROUND", (0, 0), (-1, 0), TABLE_GRAY),
+                ("LINEABOVE", (0, 0), (-1, 0), 0.7, BLACK),
+                ("LINEBELOW", (0, 0), (-1, 0), 0.5, BLACK),
+                ("LINEBELOW", (0, -1), (-1, -1), 0.7, BLACK),
+                ("INNERGRID", (0, 1), (-1, -1), 0.25, LIGHT_GRAY),
+                ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                ("LEFTPADDING", (0, 0), (-1, -1), 5),
+                ("RIGHTPADDING", (0, 0), (-1, -1), 5),
+                ("TOPPADDING", (0, 0), (-1, -1), 4),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+            ]
+        )
+    )
+    return table
 
 
 def build_pdf() -> None:
@@ -279,13 +280,13 @@ def build_pdf() -> None:
     doc = BaseDocTemplate(
         str(OUTPUT),
         pagesize=A4,
-        leftMargin=20 * mm,
-        rightMargin=20 * mm,
-        topMargin=20 * mm,
-        bottomMargin=18 * mm,
-        title="Аналитический разбор EAGLE-3",
+        leftMargin=22 * mm,
+        rightMargin=22 * mm,
+        topMargin=21 * mm,
+        bottomMargin=19 * mm,
+        title="Разбор статьи EAGLE-3",
         author="SHAD, задача F",
-        subject="Суть метода, план воспроизведения, риски и практическая польза",
+        subject="Семинар Deep Learning",
     )
     frame = Frame(
         doc.leftMargin,
@@ -299,187 +300,113 @@ def build_pdf() -> None:
     )
     doc.addPageTemplates([PageTemplate(id="report", frames=[frame], onPage=draw_page)])
 
-    story = []
-    story.append(P("АНАЛИТИЧЕСКИЙ РАЗБОР НАУЧНОЙ СТАТЬИ", s["kicker"]))
-    story.append(P("EAGLE-3: ускорение LLM через training-time test", s["title"]))
-    story.append(
+    story = [
+        P("Задача F. Аналитический разбор статьи", s["task"]),
+        P("EAGLE-3: ускорение генерации больших языковых моделей", s["title"]),
         P(
-            "Y. Li, F. Wei, C. Zhang, H. Zhang. <i>EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test</i>, arXiv:2503.01840v3, 2025 [1].",
-            s["subtitle"],
-        )
-    )
-    story.append(
-        callout(
-            "Почему выбрана эта статья",
-            "Из семи предложенных работ EAGLE-3 дает наиболее проверяемый эксперимент: опубликованы код, официальные draft-веса и открытые тестовые наборы, а главный результат измеряется напрямую. Базовую гипотезу можно проверить на одном сервере без повторения дорогого обучения draft-модели.",
-            s,
-        )
-    )
-
-    story.append(section("01", "Суть метода и новизна", s))
-    story.append(
+            "Y. Li, F. Wei, C. Zhang, H. Zhang. <i>EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test</i>. arXiv:2503.01840v3, 2025 [1].",
+            s["paper"],
+        ),
         P(
-            "<b>Проблема.</b> Авторегрессионная LLM выдает токены последовательно; при малом batch декодирование ограничено переносом весов из памяти GPU. Спекулятивное декодирование сначала дешево строит дерево кандидатов draft-моделью, затем целевая LLM проверяет несколько токенов одним проходом. Строгое правило принятия сохраняет распределение целевой модели, однако ускорение зависит от длины принятой цепочки <i>τ</i>.",
+            "Из предложенного списка я выбрал EAGLE-3. Причина не только в заявленном ускорении до 6,5 раза. У этой работы есть официальный код, готовые веса и понятный измеримый результат, поэтому основной эксперимент можно повторить, не обучая большую модель с нуля. Для небольшого исследовательского проекта это выглядит реалистичнее остальных вариантов.",
             s["body"],
-        )
-    )
-    story.append(
+        ),
+        P("1. Суть метода", s["section"]),
         P(
-            "<b>Ограничение EAGLE-1/2.</b> Draft-модель предсказывает скрытый вектор верхнего слоя target-LLM и обучается приближать этот вектор. Авторы показывают, что такая feature-регрессия ограничивает выразительность: ошибка накапливается при подаче собственных прогнозов, а увеличение обучающих данных почти не улучшает acceptance.",
+            "Обычная языковая модель генерирует текст по одному токену. На небольшом batch ее скорость часто ограничена не вычислениями, а постоянным чтением весов из памяти GPU. Спекулятивное декодирование пытается обойти это ограничение: маленькая draft-модель быстро предлагает несколько продолжений, а основная модель проверяет их за один проход. Если правило принятия реализовано строго, распределение ответов основной модели не меняется.",
             s["body"],
-        )
-    )
-    story.append(
+        ),
         P(
-            "<b>Новизна EAGLE-3 состоит из двух частей.</b> (1) Feature-loss удален: draft-голова напрямую предсказывает токены и во время обучения несколько раз получает собственные выходы - это training-time test, реализованный специальной маской внимания. (2) Вместо одного верхнего слоя объединяются низкие, средние и высокие признаки target-LLM. Так draft получает синтаксические и семантические сигналы, но итог по-прежнему проверяет неизмененная target-LLM; ускорение заявлено как lossless при строгом acceptance.",
+            "В EAGLE-1 и EAGLE-2 draft-модель должна была предсказывать внутренние признаки верхнего слоя основной LLM. Авторы EAGLE-3 считают это лишним ограничением: ошибка в признаках накапливается, когда draft-модель начинает подавать на вход собственные прогнозы, а добавление обучающих данных почти не помогает.",
             s["body"],
-        )
-    )
-
-    results = [
-        [
-            P("Проверка", s["table_header"]),
-            P("EAGLE-2", s["table_header"]),
-            P("EAGLE-3", s["table_header"]),
-            P("Что важно", s["table_header"]),
-        ],
-        [
-            P("Llama-3.1-8B, MT-Bench, T=0", s["table_cell"]),
-            P("3,16x; τ=4,05", s["table_cell_center"]),
-            P("4,40x; τ=6,13", s["table_cell_center"]),
-            P("чистая абляция метода", s["table_cell"]),
-        ],
-        [
-            P("Среднее по 5 задачам, T=0", s["table_cell"]),
-            P("3,23x; τ=4,11", s["table_cell_center"]),
-            P("4,44x; τ=6,23", s["table_cell_center"]),
-            P("устойчивость по доменам", s["table_cell"]),
-        ],
-        [
-            P("SGLang 0.4.4, H100, batch=1", s["table_cell"]),
-            P("244,10 ток/с", s["table_cell_center"]),
-            P("373,25 ток/с", s["table_cell_center"]),
-            P("vanilla: 158,34 ток/с", s["table_cell"]),
-        ],
-    ]
-    table = Table(results, colWidths=[51 * mm, 31 * mm, 31 * mm, 58 * mm], repeatRows=1)
-    table.setStyle(
-        TableStyle(
-            [
-                ("BACKGROUND", (0, 0), (-1, 0), NAVY),
-                ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, PALE_GRAY]),
-                ("GRID", (0, 0), (-1, -1), 0.45, LINE),
-                ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-                ("LEFTPADDING", (0, 0), (-1, -1), 5),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 5),
-                ("TOPPADDING", (0, 0), (-1, -1), 4),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
-            ]
-        )
-    )
-    story.append(Spacer(1, 2))
-    story.append(table)
-    story.append(P("Числа из табл. 1, 2 и 4 статьи [1]. Speedup зависит от железа, поэтому <i>τ</i> - ключевая аппаратно-независимая контрольная метрика.", s["source"]))
-
-    story.append(section("02", "Ресурсы и данные", s))
-    resources = [
-        [P("Вычисления", s["table_header"]), P("Окружение", s["table_header"]), P("Открытые данные", s["table_header"])],
-        [
-            P("Основной вариант: 1x H100/A100 80 ГБ. Доступная альтернатива: 2x RTX 3090 24 ГБ с device_map. CPU 16+ ядер, RAM 64+ ГБ, диск около 60 ГБ.", s["table_cell"]),
-            P("Ubuntu 22.04; CUDA 12.x; Python 3.10; PyTorch 2.6.0; Transformers 4.53.1; Accelerate 0.26.0; FastChat 0.2.31. Зафиксировать commit cb7e084 репозитория [2].", s["table_cell"]),
-            P("MT-Bench - 80 двухходовых вопросов; вторичная проверка - GSM8K и HumanEval, по 80 примеров в репозитории. Target: Llama-3.1-8B-Instruct; draft: официальный EAGLE-3 checkpoint [3].", s["table_cell"]),
-        ],
-    ]
-    resources_table = Table(resources, colWidths=[57 * mm, 57 * mm, 57 * mm], repeatRows=1)
-    resources_table.setStyle(
-        TableStyle(
-            [
-                ("BACKGROUND", (0, 0), (-1, 0), CYAN),
-                ("BACKGROUND", (0, 1), (-1, 1), PALE_CYAN),
-                ("GRID", (0, 0), (-1, -1), 0.45, LINE),
-                ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                ("LEFTPADDING", (0, 0), (-1, -1), 6),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 6),
-                ("TOPPADDING", (0, 0), (-1, -1), 5),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
-            ]
-        )
-    )
-    story.append(resources_table)
-
-    story.append(section("03", "Практическая польза", s))
-    story.append(
+        ),
         P(
-            "Наибольший выигрыш ожидается в интерактивных чатах, coding assistants, reasoning-агентах и локальном serving, где ответы длинные, batch мал, а задержка target-LLM важнее максимальной загрузки GPU. Метод сохраняет качество базовой модели и совместим с serving-фреймворками, поэтому снижает latency без замены target-весов. Ограничения продукта: отдельный draft-checkpoint для каждой версии target-LLM, дополнительная память и уменьшающийся эффект при большом batch. Следовательно, решение стоит внедрять после A/B-профилирования на реальном распределении длины запросов, а не по максимальным 6,5x из статьи.",
-            s["body_compact"],
-        )
-    )
-
-    story.append(PageBreak())
-
-    story.append(P("ПЛАН ВОСПРОИЗВЕДЕНИЯ", s["kicker"]))
-    story.append(P("Проверка ускорения, lossless-свойства и причин эффекта", s["title"]))
-    story.append(
-        callout(
-            "Основная проверяемая гипотеза",
-            "На одинаковой target-LLM и одинаковых запросах EAGLE-3 принимает более длинные цепочки, чем EAGLE-2, поэтому быстрее vanilla и EAGLE-2 без изменения жадного вывода. Не требуется доверять оценке качества от LLM-судьи: проверяются токены, время и acceptance.",
-            s,
-            color=PALE_CYAN,
-        )
-    )
-    story.append(section("04", "Пошаговый эксперимент", s))
-    story.extend(
-        [
-            step(1, "<b>Зафиксировать среду.</b> Сохранить commit, Docker image, версии CUDA/драйвера, точную модель GPU, power limit, precision и SHA файлов весов. Получить доступ к gated-весам Llama по лицензии Meta.", s),
-            step(2, "<b>Собрать три режима:</b> vanilla autoregressive, официальный EAGLE-2 и официальный EAGLE-3 на одной Llama-3.1-8B-Instruct. Для обоих draft-режимов записать <i>total_token</i>, depth, top-k и chat template; не смешивать настройки из разных версий репозитория.", s),
-            step(3, "<b>Sanity-check lossless.</b> На 20 коротких запросах при temperature=0 сравнить последовательности token-id до первого EOS. Любое расхождение останавливает speed-тест: вероятны другая точность logits, шаблон чата или нестрогое правило acceptance.", s),
-            step(4, "<b>Основной прогон.</b> Все 80 вопросов MT-Bench, temperature=0, max_new_tokens=1024, batch=1. Три warm-up генерации, затем 5 повторов каждого режима; порядок режимов чередовать. Перед каждым замером синхронизировать CUDA, не включать загрузку весов и токенизацию во время.", s),
-            step(5, "<b>Единый подсчет.</b> Для всех режимов считать сгенерированные token-id одним кодом. Метрики: aggregate tokens/s, S=T<sub>vanilla</sub>/T<sub>method</sub>, средняя accepted length <i>τ</i>, p50/p95 latency, peak VRAM. Дать bootstrap 95% CI по вопросам; приложить сырые JSONL.", s),
-            step(6, "<b>Репликация считается сильной,</b> если жадные ответы идентичны, нижняя граница CI для S выше 1, EAGLE-3 быстрее EAGLE-2 не менее чем на 20%, а <i>τ</i> находится в пределах 10% от 6,13. Совпадение S=4,40x проверять с допуском 15%, так как оно аппаратно зависимо.", s),
-            step(7, "<b>Проверка переноса.</b> Повторить сокращенный прогон на GSM8K и HumanEval и на 20 собственных длинных запросах. Отдельно построить кривую batch={1, 8, 32, 64}: статья сама показывает падение выигрыша до 1,38x при batch=64.", s),
-        ]
-    )
-
-    story.append(section("05", "Риски воспроизведения и контроль", s))
-    risk_cells = [
-        [
-            P("<b>1. Некорректный тайминг.</b> В текущем <i>speed.py</i> baseline ретокенизируется, EAGLE берет внутренний счетчик, затем усредняются скорости по вопросам. Это может смещать итог. Нужны единый счетчик и отношение суммарных tokens/time.", s["risk"]),
-            P("<b>2. Железо описано неоднозначно.</b> В §4.4 текст статьи называет RTX 3090, подпись табл. 5 - A100. Kernel, clocks, KV-cache и precision сильно меняют S. Публиковать фактическую конфигурацию и <i>τ</i>, а не только speedup.", s["risk"]),
-        ],
-        [
-            P("<b>3. Дрейф кода и настроек.</b> Репозиторий развивался после статьи; дефолтные depth/total_token и зависимости могли измениться. Решение: commit+container+SHA весов, никаких плавающих версий <i>transformers&gt;=...</i>.", s["risk"]),
-            P("<b>4. Lossless имеет условия.</b> Гарантия относится к строгому speculative acceptance. Quantization, relaxed acceptance, различия logits между fp16/bf16 и иная обработка EOS способны менять вывод. Сначала token-level sanity-check.", s["risk"]),
-        ],
-        [
-            P("<b>5. Checkpoint не доказывает причинность.</b> Инференс подтверждает эффект готовой модели, но не вклад каждого новшества. Полная абляция требует обучить EAGLE-2, вариант без feature-loss и вариант с fusion на одинаковых ShareGPT+UltraChat - это уже многосуточный multi-GPU этап.", s["risk"]),
-            P("<b>6. Выигрыш не универсален.</b> На коротких ответах overhead draft-прохода заметнее; при большом batch target-GPU уже загружена. Нужны разрезы по длине и batch, иначе 4,40x нельзя переносить на production throughput.", s["risk"]),
-        ],
+            "В EAGLE-3 сделаны две основные правки. Во-первых, draft-голова сразу предсказывает токены, без отдельной ошибки на совпадение скрытых признаков. Во время обучения она несколько шагов работает на собственных выходах, то есть заранее попадает в тот же режим, что и на инференсе. Авторы называют это <i>training-time test</i>. Во-вторых, на вход draft-голове идут признаки не одного, а трех уровней основной модели: нижнего, среднего и верхнего. Итоговые токены все равно проверяет неизмененная target-модель, поэтому ускорение остается lossless при строгом правиле acceptance.",
+            s["body"],
+        ),
+        results_table(s),
+        P(
+            "В таблице приведены результаты статьи [1]. Для меня важна не максимальная цифра 6,5x, а одновременный рост скорости и средней длины принятой цепочки τ. Последняя метрика меньше зависит от конкретной видеокарты.",
+            s["note"],
+        ),
+        P("2. План воспроизведения", s["section"]),
+        P(
+            "Я бы начал с минимального эксперимента на готовых checkpoints. Он не докажет вклад каждого решения при обучении, зато позволит проверить главный практический вывод: EAGLE-3 действительно принимает более длинные цепочки и быстрее EAGLE-2 на той же основной модели. В качестве основной точки сравнения беру строку Llama-3.1-8B + MT-Bench при temperature=0: 4,40x и τ=6,13.",
+            s["body"],
+        ),
+        resources_table(s),
+        PageBreak(),
+        P("Ход эксперимента", s["subsection"]),
+        numbered_item(
+            1,
+            "Сохранить точные версии репозитория, драйвера и библиотек, модель GPU, precision, параметры дерева draft-токенов и SHA файлов весов. Это важно, потому что репозиторий обновлялся уже после публикации статьи.",
+            s["list"],
+        ),
+        numbered_item(
+            2,
+            "Запустить три режима на одной Llama-3.1-8B-Instruct: обычную авторегрессию, EAGLE-2 и EAGLE-3. Chat template, max_new_tokens и порядок вопросов должны быть одинаковыми. Основной режим - temperature=0 и batch=1.",
+            s["list"],
+        ),
+        numbered_item(
+            3,
+            "Сначала взять 20 коротких запросов и сравнить последовательности token-id. При жадной генерации ответы vanilla и EAGLE должны совпадать полностью. Если есть расхождение, измерять ускорение рано: скорее всего, отличаются logits, шаблон чата или правило acceptance.",
+            s["list"],
+        ),
+        numbered_item(
+            4,
+            "После трех прогревочных генераций прогнать все 80 вопросов MT-Bench. Каждый режим повторить пять раз, чередуя порядок запусков. В замер не включать загрузку весов и токенизацию; перед стартом и остановкой таймера вызывать CUDA synchronize.",
+            s["list"],
+        ),
+        numbered_item(
+            5,
+            "Считать сгенерированные токены одним и тем же кодом во всех режимах. Основные метрики: суммарные tokens/s, отношение времени vanilla к времени метода, средняя accepted length τ, p50/p95 задержки и peak VRAM. Доверительный интервал можно получить bootstrap по вопросам.",
+            s["list"],
+        ),
+        numbered_item(
+            6,
+            "В конце повторить сокращенный тест на GSM8K и HumanEval, а также проверить batch 1, 8, 32 и 64. Это покажет, сохраняется ли выигрыш вне MT-Bench и насколько быстро он исчезает при росте batch.",
+            s["list"],
+        ),
+        P(
+            "Результат я бы считал убедительным, если жадные ответы совпадут, EAGLE-3 окажется быстрее EAGLE-2 во всех повторах, а τ будет близка к 6,13. Точное совпадение speedup с 4,40x необязательно: эта величина заметно зависит от GPU и реализаций CUDA kernels.",
+            s["body"],
+        ),
+        P("3. Риски воспроизведения", s["section"]),
+        P(
+            "<b>Неоднозначное описание железа.</b> В разделе 4.4 текст статьи говорит про RTX 3090, а подпись к таблице 5 - про A100. Поэтому сравнивать только итоговый speedup без τ и точной конфигурации нельзя.",
+            s["body"],
+        ),
+        P(
+            "<b>Подсчет скорости в открытом коде.</b> В текущем <i>speed.py</i> число токенов для baseline получается повторной токенизацией текста, а для EAGLE берется внутренний счетчик. Кроме того, усредняются скорости отдельных вопросов. Я бы заменил это отношением общего числа token-id к общему GPU-времени.",
+            s["body"],
+        ),
+        P(
+            "<b>Дрейф кода и параметров.</b> Значения depth, total_token, версии Transformers и интеграции с SGLang менялись. Без фиксации commit и весов можно случайно проверить уже другую систему.",
+            s["body"],
+        ),
+        P(
+            "<b>Граница lossless-гарантии.</b> Она относится к строгому speculative acceptance. Квантизация, relaxed acceptance, разные fp16/bf16 logits или другая обработка EOS могут изменить ответ. Поэтому проверка token-id должна идти до теста скорости.",
+            s["body"],
+        ),
+        P(
+            "<b>Готовый checkpoint не заменяет абляцию.</b> Такой опыт подтверждает работу опубликованной модели, но не доказывает, что выигрыш дали именно удаление feature-loss и fusion трех слоев. Для причинной проверки придется обучить три варианта на одинаковых ShareGPT и UltraChat; это уже отдельный multi-GPU эксперимент. Еще один практический барьер - gated-доступ и лицензия весов Llama.",
+            s["body"],
+        ),
+        P("4. Практическая польза", s["section"]),
+        P(
+            "EAGLE-3 особенно полезен для интерактивных чатов, помощников программиста и reasoning-агентов, где ответы длинные, batch небольшой, а задержка заметна пользователю. Для сервера с большим постоянным batch эффект слабее: основная GPU и так хорошо загружена, а draft-проход добавляет работу. Кроме того, под каждую версию target-модели нужен свой draft-checkpoint. Поэтому перед внедрением я бы профилировал метод на реальном распределении запросов, а не ориентировался на максимальные 6,5x из статьи.",
+            s["body"],
+        ),
+        P("Источники", s["section"]),
     ]
-    risks = Table(risk_cells, colWidths=[84.5 * mm, 84.5 * mm])
-    risks.setStyle(
-        TableStyle(
-            [
-                ("ROWBACKGROUNDS", (0, 0), (-1, -1), [PALE_GRAY, colors.white, PALE_GRAY]),
-                ("GRID", (0, 0), (-1, -1), 0.45, LINE),
-                ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                ("LEFTPADDING", (0, 0), (-1, -1), 6),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 6),
-                ("TOPPADDING", (0, 0), (-1, -1), 5),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
-            ]
-        )
-    )
-    story.append(risks)
 
-    story.append(section("Источники", "", s))
     sources = [
-        "[1] Li et al. EAGLE-3, arXiv:2503.01840v3, 23.04.2025: https://arxiv.org/abs/2503.01840",
-        "[2] Официальный код и протокол оценки, commit cb7e084: https://github.com/SafeAILab/EAGLE",
-        "[3] Официальный draft-checkpoint: https://huggingface.co/yuhuili/EAGLE3-LLaMA3.1-Instruct-8B",
-        "[4] MT-Bench / Chatbot Arena: Zheng et al., arXiv:2306.05685; 80 вопросов включены в [2].",
+        "[1] Li Y., Wei F., Zhang C., Zhang H. EAGLE-3. arXiv:2503.01840v3, 2025. https://arxiv.org/abs/2503.01840",
+        "[2] Официальный репозиторий и код оценки: https://github.com/SafeAILab/EAGLE (commit cb7e084).",
+        "[3] Официальные веса EAGLE-3 для Llama-3.1-8B-Instruct: https://huggingface.co/yuhuili/EAGLE3-LLaMA3.1-Instruct-8B",
+        "[4] Zheng L. et al. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. arXiv:2306.05685.",
     ]
-    for item in sources:
-        story.append(P(item, s["source"]))
+    story.extend(P(item, s["source"]) for item in sources)
 
     doc.build(story)
     print(OUTPUT)
