@@ -6,3 +6,6 @@ __pycache__/
 
 # Large downloaded audio, model weights, and inference checkpoints.
 D_audio_word_count/work/
+
+# Local recorder checkout used while preparing task E.
+E_typing_sound/typing-sound-recorder/
