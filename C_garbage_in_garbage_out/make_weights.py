@@ -9,7 +9,7 @@ from torchvision import models
 HERE = Path(__file__).resolve().parent
 RESEARCH = HERE / "work" / "research"
 OUTPUT = HERE / "weights.pt"
-READY = RESEARCH / "contrastive_refit_weights.pt"
+READY = RESEARCH / "invariant_head_weights.pt"
 
 
 def check_saved_weights():
@@ -27,7 +27,7 @@ def check_saved_weights():
 
 
 def main():
-    # Исследовательские скрипты уже выбрали contrastive backbone и новую голову.
+    # Backbone остаётся от лучшей посылки, меняется только устойчивая голова.
     # Здесь только готовим ровно тот файл, который нужно отправить.
     shutil.copyfile(READY, OUTPUT)
 

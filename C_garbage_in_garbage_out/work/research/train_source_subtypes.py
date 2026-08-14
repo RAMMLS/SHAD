@@ -179,7 +179,12 @@ def main():
         num_workers=0,
     )
 
-    initial = torch.load(TASK_ROOT / "weights.pt", map_location="cpu", weights_only=True)
+    # Берём именно подтверждённую сервером модель, а не последнюю неудачную попытку.
+    initial = torch.load(
+        RESEARCH / "score_14_16_weights.pt",
+        map_location="cpu",
+        weights_only=True,
+    )
     model = models.resnet18(weights=None)
     model.fc = nn.Linear(model.fc.in_features, subtype_count)
     backbone = {name: value for name, value in initial.items() if not name.startswith("fc.")}
