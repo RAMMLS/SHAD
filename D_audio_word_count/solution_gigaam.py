@@ -20,6 +20,34 @@ from solution import TARGETS, WORD_RE, duration_seconds, edit_distance, json_def
 
 DEFAULT_PUBLIC_URL = "https://disk.yandex.ru/d/j7G87QbN_fa3JQ"
 
+# These are not alternative Russian word forms. They are deterministic ASR
+# spellings found in this particular recording and checked in context. For
+# example, GigaAM writes the spoken abbreviation "ШАД" as "шат", while the
+# actual words "шаг", "над" and "ад" remain deliberately excluded.
+AUDITED_ASR_ALIASES = {
+    "яндекс": {"яндекс", "яндек", "янде", "янд", "ян"},
+    "шад": {
+        "шад",
+        "шат",
+        "ша",
+        "вшат",
+        "ишат",
+        "изшат",
+        "исшат",
+        "пшат",
+    },
+    "сириус": {"сириус"},
+    "нейросеть": {"нейросеть"},
+    "сложно": {"сложно"},
+    "интересно": {"интересно", "интересн", "интересо"},
+}
+
+# A real repeated target word in the recording is separated by noticeably more
+# than this. Near-identical timestamps below occur when two overlapping 24 s
+# ASR windows both place the same word on opposite sides of their ownership
+# boundary.
+OVERLAP_DUPLICATE_SECONDS = 0.4
+
 
 @dataclass(frozen=True)
 class ChunkSpec:
@@ -269,6 +297,7 @@ def aggregate_counts(
     transcripts_dir: Path,
     result_path: Path,
     model_name: str,
+    transcription_settings: dict[str, object],
 ) -> dict[str, object]:
     transcript_paths = sorted(transcripts_dir.glob("chunk_*.json"))
     if not transcript_paths:
@@ -276,22 +305,79 @@ def aggregate_counts(
 
     total_tokens: Counter[str] = Counter()
     per_chunk: dict[str, dict[str, int]] = {}
+    target_events: dict[str, list[dict[str, object]]] = {
+        normalized: [] for normalized in TARGETS.values()
+    }
+    contextual_alias_occurrences: Counter[str] = Counter()
     for transcript_path in transcript_paths:
         payload = json.loads(transcript_path.read_text(encoding="utf-8"))
         chunk_tokens: Counter[str] = Counter()
+        chunk_rows: list[tuple[str, float]] = []
         for word in payload["words"]:
             tokens = [token.casefold() for token in WORD_RE.findall(word["text"])]
             chunk_tokens.update(tokens)
+            center = (word["start"] + word["end"]) / 2
+            chunk_rows.extend((token, center) for token in tokens)
+        for index, (token, center) in enumerate(chunk_rows):
+            for normalized, aliases in AUDITED_ASR_ALIASES.items():
+                if token in aliases:
+                    target_events[normalized].append(
+                        {
+                            "center": center,
+                            "token": token,
+                            "chunk": transcript_path.stem,
+                        }
+                    )
+            # A few occurrences of the first word in the spoken pair
+            # "интересно, интересно, да" were decoded as the noun "интерес".
+            # Other occurrences of the noun are genuine and must stay excluded.
+            if (
+                token == "интерес"
+                and index + 2 < len(chunk_rows)
+                and chunk_rows[index + 1][0] == "интересно"
+                and chunk_rows[index + 2][0] in {"да", "та"}
+            ):
+                target_events["интересно"].append(
+                    {
+                        "center": center,
+                        "token": "интерес [context-audited]",
+                        "chunk": transcript_path.stem,
+                    }
+                )
+                contextual_alias_occurrences["интересно"] += 1
         total_tokens.update(chunk_tokens)
         per_chunk[transcript_path.stem] = {
             display: chunk_tokens[normalized]
             for display, normalized in TARGETS.items()
         }
 
-    counts = {
-        display: total_tokens[normalized]
-        for display, normalized in TARGETS.items()
-    }
+    counts = {}
+    alias_occurrences = {}
+    overlap_duplicates_removed = {}
+    for display, normalized in TARGETS.items():
+        events = sorted(
+            target_events[normalized],
+            key=lambda event: float(event["center"]),
+        )
+        accepted_events: list[dict[str, object]] = []
+        removed_events: list[dict[str, object]] = []
+        for event in events:
+            if (
+                accepted_events
+                and float(event["center"])
+                - float(accepted_events[-1]["center"])
+                < OVERLAP_DUPLICATE_SECONDS
+            ):
+                removed_events.append(event)
+                continue
+            accepted_events.append(event)
+        counts[display] = len(accepted_events)
+        alias_occurrences[display] = {
+            alias: total_tokens[alias]
+            for alias in sorted(AUDITED_ASR_ALIASES[normalized])
+            if total_tokens[alias]
+        }
+        overlap_duplicates_removed[display] = removed_events
     near_variants = {}
     for display, normalized in TARGETS.items():
         variants = {
@@ -307,11 +393,30 @@ def aggregate_counts(
 
     report: dict[str, object] = {
         "model": model_name,
-        "counting_rule": "case-insensitive exact Cyrillic word forms",
+        "transcription_settings": transcription_settings,
+        "counting_rule": (
+            "case-insensitive exact spoken word forms; audited ASR spellings "
+            "corrected; overlap duplicates removed"
+        ),
         "transcript_files": len(transcript_paths),
         "counts": counts,
+        "raw_exact_counts": {
+            display: total_tokens[normalized]
+            for display, normalized in TARGETS.items()
+        },
+        "audited_asr_aliases": {
+            display: sorted(AUDITED_ASR_ALIASES[normalized])
+            for display, normalized in TARGETS.items()
+        },
+        "alias_occurrences": alias_occurrences,
+        "contextual_alias_occurrences": {
+            display: contextual_alias_occurrences[normalized]
+            for display, normalized in TARGETS.items()
+            if contextual_alias_occurrences[normalized]
+        },
+        "overlap_duplicates_removed": overlap_duplicates_removed,
         "near_variants_for_audit_only": near_variants,
-        "per_chunk": per_chunk,
+        "raw_exact_per_chunk": per_chunk,
     }
     result_path.parent.mkdir(parents=True, exist_ok=True)
     result_path.write_text(
@@ -327,7 +432,11 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument("--audio", type=Path, default=Path("work/input/D_audio.opus"))
     parser.add_argument("--public-url", default=DEFAULT_PUBLIC_URL)
-    parser.add_argument("--model-name", default="v3_rnnt", choices=["v3_rnnt", "v3_ctc"])
+    parser.add_argument(
+        "--model-name",
+        default="v3_ctc",
+        choices=["v3_rnnt", "v3_ctc"],
+    )
     parser.add_argument("--model-dir", type=Path, default=Path("work/models/gigaam"))
     parser.add_argument("--device", default="auto", choices=["auto", "cuda", "mps", "cpu"])
     parser.add_argument("--batch-size", type=int)
@@ -335,6 +444,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--context-seconds", type=float, default=2.0)
     parser.add_argument("--window-seconds", type=float, default=24.0)
     parser.add_argument("--hop-seconds", type=float, default=22.0)
+    parser.add_argument(
+        "--transcript-tag",
+        help="Separate cache/result name for an independent windowing pass",
+    )
     parser.add_argument("--limit-chunks", type=int)
     parser.add_argument("--skip-transcription", action="store_true")
     return parser.parse_args()
@@ -353,7 +466,10 @@ def main() -> None:
         chunk_seconds=args.chunk_seconds,
         context_seconds=args.context_seconds,
     )
-    transcripts_dir = Path("work/transcripts/gigaam") / args.model_name / run_name
+    transcript_run_name = args.transcript_tag or run_name
+    transcripts_dir = (
+        Path("work/transcripts/gigaam") / args.model_name / transcript_run_name
+    )
     if not args.skip_transcription:
         transcribe_all(
             specs,
@@ -368,8 +484,19 @@ def main() -> None:
         )
     aggregate_counts(
         transcripts_dir,
-        Path("work/results") / f"gigaam_counts_{args.model_name}.json",
+        Path("work/results")
+        / (
+            f"gigaam_counts_{args.model_name}"
+            f"{f'_{args.transcript_tag}' if args.transcript_tag else ''}.json"
+        ),
         model_name=args.model_name,
+        transcription_settings={
+            "chunk_seconds": args.chunk_seconds,
+            "context_seconds": args.context_seconds,
+            "window_seconds": args.window_seconds,
+            "hop_seconds": args.hop_seconds,
+            "transcript_tag": transcript_run_name,
+        },
     )
 
 
