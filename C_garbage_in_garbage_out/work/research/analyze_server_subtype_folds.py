@@ -19,6 +19,7 @@ MODELS = {
     "13.98_b": (TASK_ROOT / "work" / "attempt_7_probs.npy", 13.98),
     "13.88": (TASK_ROOT / "work" / "attempt_8_probs.npy", 13.88),
     "14.08": (TASK_ROOT / "work" / "grouped_candidate_probs.npy", 14.08),
+    "14.16": (TASK_ROOT / "work" / "grouped_final_candidate_probs.npy", 14.16),
 }
 
 

@@ -1,10 +1,9 @@
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 import torch
 from sklearn.svm import LinearSVC
-
-from build_grouped_candidate import checked_labels
 
 
 TASK_ROOT = Path(__file__).resolve().parents[2]
@@ -12,16 +11,19 @@ RESEARCH = TASK_ROOT / "work" / "research"
 OUTPUT = RESEARCH / "grouped_final_candidate_weights.pt"
 SEED = 20260720
 
-# Alpha=0.5 был лучшим и по среднему качеству, и по худшим групповым фолдам.
-BACKBONE = RESEARCH / "grouped_final_soup_0.50.pt"
-FEATURES = RESEARCH / "grouped_final_soup_0.50_features.npy"
-C_VALUE = 0.001
+# К старой стабильной модели добавляем только 40% запуска на восстановленных
+# кадрах. Эта доля лучше всего держит незнакомые визуальные подгруппы.
+BACKBONE = RESEARCH / "recovered_final_soup_0.40.pt"
+FEATURES = RESEARCH / "recovered_final_soup_0.40_features.npy"
+C_VALUE = 0.003
 WILD_WEIGHT = 0.75
-CUTOFF = -0.1548317256187772
+CUTOFF = -0.14259307603405645
 
 
 def main():
-    indexes, targets = checked_labels()
+    table = pd.read_csv(RESEARCH / "recovered_manifest.csv")
+    indexes = table["source_index"].to_numpy()
+    targets = table["target"].to_numpy()
     features = np.load(FEATURES)
     head = LinearSVC(
         C=C_VALUE,
@@ -29,7 +31,7 @@ def main():
         dual="auto",
         max_iter=20_000,
         random_state=SEED,
-    ).fit(features, targets)
+    ).fit(features[indexes], targets)
 
     state = torch.load(BACKBONE, map_location="cpu", weights_only=True)
     state = {name: value.detach().cpu().clone() for name, value in state.items()}
@@ -41,9 +43,9 @@ def main():
     state["fc.bias"][1].copy_(shift / 2)
     torch.save(state, OUTPUT)
 
-    answers = head.decision_function(features) > CUTOFF
-    print("checked rows:", len(indexes))
-    print("checked prediction counts:", np.bincount(answers, minlength=2).tolist())
+    answers = head.decision_function(features[indexes]) > CUTOFF
+    print("recovered rows:", len(indexes))
+    print("recovered prediction counts:", np.bincount(answers, minlength=2).tolist())
     print("saved:", OUTPUT)
 
 

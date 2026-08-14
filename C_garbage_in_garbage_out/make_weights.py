@@ -32,8 +32,8 @@ def check_saved_weights():
 
 
 def main():
-    # Backbone собран как усреднение мягких fine-tune запусков. Здесь
-    # пересобираем регуляризованную голову по всей проверенной разметке.
+    # Backbone собран из стабильного запуска и модели на восстановленных
+    # кадрах. Здесь пересобираем голову по всей проверенной разметке.
     build_candidate()
     ready = RESEARCH / "grouped_final_candidate_weights.pt"
     shutil.copyfile(ready, OUTPUT)
