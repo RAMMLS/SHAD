@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Large downloaded audio, model weights, and inference checkpoints.
+D_audio_word_count/work/
+
