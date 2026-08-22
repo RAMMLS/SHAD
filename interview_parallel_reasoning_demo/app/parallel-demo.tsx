@@ -208,16 +208,31 @@ export function ParallelDemo() {
         </section>
       ) : (
         <section className="mask-canvas" aria-label="Структурная маска внимания">
-          <div className="mask-axis mask-axis-x">П0 П1 П2&nbsp;&nbsp; А0 А1 А2&nbsp;&nbsp; Б0 Б1 Б2&nbsp;&nbsp; Σ0 Σ1 О0</div>
-          <div className="mask-axis mask-axis-y">П · А · Б · Σ · О</div>
-          <div className="mask-grid" role="grid" aria-label="Матрица разрешённого внимания">
-            {MASK_TOKENS.flatMap((query, queryIndex) => MASK_TOKENS.map((key, keyIndex) => {
-              const allowed = allowedAttention(queryIndex, keyIndex);
-              const crossBlocked = (query.group === "path A" && key.group === "path B") || (query.group === "path B" && key.group === "path A");
-              const className = ["mask-cell", allowed ? "allowed-cell" : "", queryIndex === keyIndex ? "self-cell" : "", !allowed && crossBlocked ? "blocked-cell" : "", GROUP_STARTS.has(keyIndex) ? "group-x" : "", GROUP_STARTS.has(queryIndex) ? "group-y" : ""].filter(Boolean).join(" ");
-              const reason = crossBlocked ? "внимание между ветвями заблокировано" : allowed ? "причинное внимание разрешено" : "будущий токен заблокирован";
-              return <button key={`${query.name}-${key.name}`} type="button" role="gridcell" className={className} aria-label={`${query.name} → ${key.name}: ${reason}`} />;
-            }))}
+          <div className="mask-layout">
+            <div className="mask-board">
+              <div className="mask-axis mask-axis-x">П0 П1 П2&nbsp;&nbsp; А0 А1 А2&nbsp;&nbsp; Б0 Б1 Б2&nbsp;&nbsp; Σ0 Σ1 О0</div>
+              <div className="mask-axis mask-axis-y">П · А · Б · Σ · О</div>
+              <div className="mask-grid" role="grid" aria-label="Матрица разрешённого внимания">
+                {MASK_TOKENS.flatMap((query, queryIndex) => MASK_TOKENS.map((key, keyIndex) => {
+                  const allowed = allowedAttention(queryIndex, keyIndex);
+                  const crossBlocked = (query.group === "path A" && key.group === "path B") || (query.group === "path B" && key.group === "path A");
+                  const className = ["mask-cell", allowed ? "allowed-cell" : "", queryIndex === keyIndex ? "self-cell" : "", !allowed && crossBlocked ? "blocked-cell" : "", GROUP_STARTS.has(keyIndex) ? "group-x" : "", GROUP_STARTS.has(queryIndex) ? "group-y" : ""].filter(Boolean).join(" ");
+                  const reason = crossBlocked ? "внимание между ветвями заблокировано" : allowed ? "причинное внимание разрешено" : "будущий токен заблокирован";
+                  return <button key={`${query.name}-${key.name}`} type="button" role="gridcell" className={className} aria-label={`${query.name} → ${key.name}: ${reason}`} />;
+                }))}
+              </div>
+            </div>
+            <aside className="mask-legend" aria-label="Объяснение маски внимания">
+              <span>маска внимания</span>
+              <p>Строка — текущий токен. Столбец — токен, информацию которого он может прочитать.</p>
+              <ul>
+                <li><i className="allowed-swatch" />связь разрешена</li>
+                <li><i className="self-swatch" />токен видит себя</li>
+                <li><i className="blocked-swatch" />ветви А ↔ Б изолированы</li>
+                <li><i className="future-swatch" />будущий токен закрыт</li>
+              </ul>
+              <small>П — префикс · А/Б — ветви · Σ — сводка · О — ответ</small>
+            </aside>
           </div>
         </section>
       )}
