@@ -263,6 +263,15 @@ export function Dashboard() {
         </div>
       </section>
 
+      <section className="terms-legend" aria-label="Расшифровка сокращений">
+        <span>обозначения</span>
+        <dl>
+          <div className="term-apr"><dt>APR</dt><dd>адаптивное параллельное рассуждение с дочерними потоками</dd></div>
+          <div className="term-sos"><dt>SoS+</dt><dd>последовательный контроль: те же рассуждения в одной цепочке</dd></div>
+          <div><dt>SFT</dt><dd>обучение на готовых правильных примерах</dd></div>
+        </dl>
+      </section>
+
       <footer className="dashboard-foot"><span>{data.experiment.model}</span><span>{data.experiment.train_samples} обучающих · {data.experiment.test_samples} тестовых</span><span>локальные данные ≠ результаты статьи</span></footer>
     </main>
   );
