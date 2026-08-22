@@ -47,6 +47,8 @@ test("keeps the implementation deterministic and starter-free", async () => {
   assert.match(component, /type Mode = "parallel" \| "serial"/);
   assert.match(dashboard, /структура ответа/);
   assert.match(dashboard, /Правильность решения эта метрика не проверяет/);
+  assert.match(dashboard, /сопоставление результатов/);
+  assert.match(dashboard, /это не прямой рейтинг моделей/);
   assert.doesNotMatch(dashboard, /валидный формат/i);
   assert.match(styles, /--ground: #292a27/);
   assert.doesNotMatch(styles, /radial-gradient|box-shadow:\s*0 0|text-shadow/i);

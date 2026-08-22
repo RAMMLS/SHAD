@@ -90,6 +90,18 @@ function finalRows(rows: Row[]) {
   return variants.map((variant) => rows.filter((row) => row.variant === variant).sort((a, b) => number(b.step) - number(a.step))[0]).filter(Boolean);
 }
 
+function bestRow(rows: Row[], variant: string) {
+  return rows
+    .filter((row) => row.variant === variant)
+    .sort((left, right) => number(right.exact_match) - number(left.exact_match) || number(left.step) - number(right.step))[0];
+}
+
+function deltaLabel(value: number, baseline: number) {
+  const delta = value - baseline;
+  if (Math.abs(delta) < 0.05) return "—";
+  return `${delta > 0 ? "+" : ""}${delta.toFixed(1)} п.п.`;
+}
+
 function MetricTooltip({ active, payload, label, metric }: { active?: boolean; payload?: Array<{ dataKey: string; value: number; color: string }>; label?: number; metric: MetricKey }) {
   if (!active || !payload?.length) return null;
   return (
@@ -118,6 +130,19 @@ export function Dashboard() {
   const history = useMemo(() => wideHistory(sourceRows, metric), [sourceRows, metric]);
   const finals = useMemo(() => finalRows(data?.evaluation_history ?? []), [data]);
   const aprBudget = data?.paper_benchmarks.apr.equal_budget ?? [];
+  const localComparison = useMemo(() => {
+    const rows = data?.evaluation_history ?? [];
+    const base = bestRow(rows, "base");
+    const sequential = bestRow(rows, "sequential_sft");
+    const parallel = bestRow(rows, "parallel_sft");
+    const parallelFinal = rows.filter((row) => row.variant === "parallel_sft").sort((left, right) => number(right.step) - number(left.step))[0];
+    return [
+      base && { label: "Наша база", row: base },
+      sequential && { label: `Последовательное SFT · лучший шаг ${sequential.step}`, row: sequential },
+      parallel && { label: `Параллельное SFT · лучший шаг ${parallel.step}`, row: parallel },
+      parallelFinal && parallelFinal !== parallel && { label: `Параллельное SFT · финальный шаг ${parallelFinal.step}`, row: parallelFinal },
+    ].filter(Boolean) as Array<{ label: string; row: Row }>;
+  }, [data]);
 
   async function upload(file: File | undefined) {
     if (!file || !data) return;
@@ -209,17 +234,29 @@ export function Dashboard() {
       </section>
 
       <section className="paper-section">
-        <div className="section-title"><span>Parallel-R1 · статья</span><b>Qwen3-4B</b></div>
+        <div className="section-title"><span>Parallel-R1 · сопоставление результатов</span><b>статья ↔ наш запуск</b></div>
         <div className="paper-table">
-          <div className="paper-row paper-row-head"><span>метод</span><span>среднее</span><span>параллельность</span></div>
+          <div className="paper-row paper-row-head"><span>метод</span><span>точность</span><span>к своей базе</span><span>ответы по шаблону</span></div>
+          <div className="paper-group"><span>Статья · Qwen3-4B · среднее по AIME25, AIME24, AMC23 и MATH</span></div>
           {data.paper_benchmarks.parallel_r1.rows.map((row) => (
             <div className="paper-row" key={String(row.method)}>
               <span>{row.method}</span>
               <span>{number(row.average_percent).toFixed(1)}%</span>
+              <span>{deltaLabel(number(row.average_percent), number(data.paper_benchmarks.parallel_r1.rows[0]?.average_percent))}</span>
               <span>{number(row.parallel_ratio_percent).toFixed(1)}%</span>
             </div>
           ))}
+          <div className="paper-group paper-group-local"><span>Наш запуск · Qwen2.5-0.5B · точное совпадение на 16 задачах GSM8K</span></div>
+          {localComparison.map(({ label, row }) => (
+            <div className="paper-row paper-row-local" key={`${row.variant}-${row.step}`}>
+              <span>{label}</span>
+              <span>{formatted(row.exact_match, "exact_match")}</span>
+              <span>{deltaLabel(number(row.exact_match) * 100, number(localComparison[0]?.row.exact_match) * 100)}</span>
+              <span>{formatted(row.valid_parallel_structure_rate, "valid_parallel_structure_rate")}</span>
+            </div>
+          ))}
         </div>
+        <p className="comparison-note">Проценты показаны рядом для обзора, но это не прямой рейтинг моделей: в статье другая модель и четыре сложных набора, у нас — 16 задач GSM8K. Честнее сравнивать изменение каждого метода относительно своей базы.</p>
       </section>
 
       <section className="apr-grid">
