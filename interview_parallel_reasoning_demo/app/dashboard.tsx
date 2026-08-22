@@ -62,6 +62,12 @@ function formatted(value: unknown, metric: MetricKey) {
   return `${numeric.toFixed(config.digits)}${config.percent ? "%" : config.unit ?? ""}`;
 }
 
+function metricAxisWidth(metric: MetricKey) {
+  if (metric === "average_generation_tokens_per_second") return 104;
+  if (metric === "average_latency_seconds") return 82;
+  return 72;
+}
+
 function wideHistory(rows: Row[], metric: MetricKey) {
   const byStep = new Map<number, Record<string, number>>();
   const base = rows.find((row) => row.variant === "base");
@@ -165,11 +171,12 @@ export function Dashboard() {
                 label={{ value: "шаг обучения, №", position: "insideBottom", offset: -5, fill: "#9c9c94", fontSize: 9 }}
               />
               <YAxis
-                width={72}
+                width={metricAxisWidth(metric)}
                 stroke="#9c9c94"
                 tickLine={false}
                 axisLine={false}
                 tick={{ fontSize: 10 }}
+                tickMargin={8}
                 tickFormatter={(value) => formatted(value, metric)}
                 label={{ value: METRICS[metric].axisLabel, angle: -90, position: "insideLeft", offset: 0, fill: "#9c9c94", fontSize: 9 }}
               />
