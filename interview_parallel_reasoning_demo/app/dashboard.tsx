@@ -1,0 +1,227 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Legend,
+  Line,
+  LineChart,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
+import { readBenchmarkWorkbook } from "./xlsx-loader";
+
+type Row = Record<string, string | number | boolean | null>;
+type DashboardData = {
+  experiment: {
+    id: string;
+    claim: string;
+    model: string;
+    hardware: string;
+    train_samples: number;
+    test_samples: number;
+  };
+  training_history: Row[];
+  evaluation_history: Row[];
+  paper_benchmarks: {
+    parallel_r1: { rows: Row[] };
+    apr: { equal_budget: Row[]; before_after_rl: Row[] };
+  };
+};
+
+type MetricKey =
+  | "train_loss"
+  | "validation_loss"
+  | "exact_match"
+  | "valid_parallel_structure_rate"
+  | "average_latency_seconds"
+  | "average_generation_tokens_per_second";
+
+const COLORS = { sequential_sft: "#f0795e", parallel_sft: "#7888ff" };
+const VARIANT_LABELS = { base: "База", sequential_sft: "Последовательное SFT", parallel_sft: "Параллельное SFT" };
+const METRICS: Record<MetricKey, { label: string; source: "train" | "eval"; digits: number; percent?: boolean; unit?: string }> = {
+  train_loss: { label: "ошибка обучения", source: "train", digits: 2 },
+  validation_loss: { label: "ошибка проверки", source: "train", digits: 2 },
+  exact_match: { label: "точность", source: "eval", digits: 0, percent: true },
+  valid_parallel_structure_rate: { label: "валидный формат", source: "eval", digits: 0, percent: true },
+  average_latency_seconds: { label: "задержка", source: "eval", digits: 2, unit: " с" },
+  average_generation_tokens_per_second: { label: "скорость", source: "eval", digits: 1, unit: " ток/с" },
+};
+
+function number(value: unknown) {
+  return typeof value === "number" ? value : Number(value ?? 0);
+}
+
+function formatted(value: unknown, metric: MetricKey) {
+  const config = METRICS[metric];
+  const numeric = number(value) * (config.percent ? 100 : 1);
+  return `${numeric.toFixed(config.digits)}${config.percent ? "%" : config.unit ?? ""}`;
+}
+
+function wideHistory(rows: Row[], metric: MetricKey) {
+  const byStep = new Map<number, Record<string, number>>();
+  const base = rows.find((row) => row.variant === "base");
+  if (base && metric in base) {
+    byStep.set(0, { step: 0, sequential_sft: number(base[metric]), parallel_sft: number(base[metric]) });
+  }
+  for (const row of rows) {
+    const variant = String(row.variant ?? "");
+    if (!(variant in COLORS) || row[metric] === null || row[metric] === undefined) continue;
+    const step = number(row.step);
+    const point = byStep.get(step) ?? { step };
+    point[variant] = number(row[metric]);
+    byStep.set(step, point);
+  }
+  return [...byStep.values()].sort((left, right) => left.step - right.step);
+}
+
+function finalRows(rows: Row[]) {
+  const variants = ["base", "sequential_sft", "parallel_sft"];
+  return variants.map((variant) => rows.filter((row) => row.variant === variant).sort((a, b) => number(b.step) - number(a.step))[0]).filter(Boolean);
+}
+
+function MetricTooltip({ active, payload, label, metric }: { active?: boolean; payload?: Array<{ dataKey: string; value: number; color: string }>; label?: number; metric: MetricKey }) {
+  if (!active || !payload?.length) return null;
+  return (
+    <div className="chart-tooltip">
+      <span>шаг {label}</span>
+      {payload.map((item) => <b key={item.dataKey} style={{ color: item.color }}>{VARIANT_LABELS[item.dataKey as keyof typeof VARIANT_LABELS]} · {formatted(item.value, metric)}</b>)}
+    </div>
+  );
+}
+
+export function Dashboard() {
+  const [data, setData] = useState<DashboardData | null>(null);
+  const [metric, setMetric] = useState<MetricKey>("train_loss");
+  const [sourceLabel, setSourceLabel] = useState("встроенный прогон");
+  const [uploadState, setUploadState] = useState("");
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    fetch("/data/dashboard_data.json").then((response) => {
+      if (!response.ok) throw new Error("Не удалось загрузить данные");
+      return response.json();
+    }).then(setData).catch((error) => setUploadState(error instanceof Error ? error.message : "Ошибка данных"));
+  }, []);
+
+  const sourceRows = useMemo(() => !data ? [] : METRICS[metric].source === "train" ? data.training_history : data.evaluation_history, [data, metric]);
+  const history = useMemo(() => wideHistory(sourceRows, metric), [sourceRows, metric]);
+  const finals = useMemo(() => finalRows(data?.evaluation_history ?? []), [data]);
+  const aprBudget = data?.paper_benchmarks.apr.equal_budget ?? [];
+
+  async function upload(file: File | undefined) {
+    if (!file || !data) return;
+    try {
+      const imported = await readBenchmarkWorkbook(file);
+      setData({ ...data, training_history: imported.training_history as Row[], evaluation_history: imported.evaluation_history as Row[] });
+      setSourceLabel(file.name);
+      setUploadState("книга загружена");
+    } catch (error) {
+      setUploadState(error instanceof Error ? error.message : "Не удалось прочитать книгу");
+    }
+  }
+
+  if (!data) return <main className="dashboard dashboard-loading"><span>{uploadState || "загрузка метрик"}</span></main>;
+
+  return (
+    <main className="dashboard">
+      <header className="dashboard-head">
+        <div>
+          <span className="eyebrow">{data.experiment.id}</span>
+          <h1>Динамика обучения</h1>
+        </div>
+        <div className="data-actions">
+          <a href="/data/parallel_r1_benchmarks.xlsx" download>скачать Excel</a>
+          <button type="button" onClick={() => inputRef.current?.click()}>загрузить Excel</button>
+          <input ref={inputRef} type="file" accept=".xlsx" onChange={(event) => upload(event.target.files?.[0])} />
+        </div>
+      </header>
+
+      <section className="dyno-panel">
+        <div className="panel-meta">
+          <span>история · {sourceLabel}</span>
+          <span>{data.experiment.hardware}</span>
+        </div>
+        <div className="metric-switcher" role="group" aria-label="Метрика истории обучения">
+          {(Object.keys(METRICS) as MetricKey[]).map((key) => (
+            <button type="button" key={key} className={metric === key ? "selected" : ""} aria-pressed={metric === key} onClick={() => setMetric(key)}>{METRICS[key].label}</button>
+          ))}
+        </div>
+        <div className="history-chart" aria-label={`График: ${METRICS[metric].label}`}>
+          <ResponsiveContainer width="100%" height="100%">
+            <LineChart data={history} margin={{ top: 16, right: 20, bottom: 2, left: -16 }}>
+              <CartesianGrid stroke="#555650" strokeDasharray="2 7" vertical={false} />
+              <XAxis dataKey="step" stroke="#9c9c94" tickLine={false} axisLine={false} tick={{ fontSize: 10 }} />
+              <YAxis stroke="#9c9c94" tickLine={false} axisLine={false} tick={{ fontSize: 10 }} tickFormatter={(value) => formatted(value, metric)} />
+              <Tooltip content={<MetricTooltip metric={metric} />} cursor={{ stroke: "#e7e4dc", strokeDasharray: "3 5" }} />
+              <Line type="monotone" dataKey="sequential_sft" stroke={COLORS.sequential_sft} strokeWidth={2} dot={{ r: 2, fill: COLORS.sequential_sft }} connectNulls />
+              <Line type="monotone" dataKey="parallel_sft" stroke={COLORS.parallel_sft} strokeWidth={2} dot={{ r: 2, fill: COLORS.parallel_sft }} connectNulls />
+            </LineChart>
+          </ResponsiveContainer>
+        </div>
+        <div className="chart-legend"><span className="coral">последовательное SFT</span><span className="blue">параллельное SFT</span><i>{uploadState}</i></div>
+      </section>
+
+      <section className="local-grid" aria-label="Итоговые локальные метрики">
+        {finals.map((row) => (
+          <article className="run-card" key={String(row.variant)}>
+            <div><span>{VARIANT_LABELS[String(row.variant) as keyof typeof VARIANT_LABELS]}</span><b>шаг {row.step}</b></div>
+            <strong>{formatted(row.exact_match, "exact_match")}</strong>
+            <dl>
+              <div><dt>валидный формат</dt><dd>{formatted(row.valid_parallel_structure_rate, "valid_parallel_structure_rate")}</dd></div>
+              <div><dt>задержка</dt><dd>{formatted(row.average_latency_seconds, "average_latency_seconds")}</dd></div>
+              <div><dt>скорость</dt><dd>{formatted(row.average_generation_tokens_per_second, "average_generation_tokens_per_second")}</dd></div>
+            </dl>
+          </article>
+        ))}
+      </section>
+
+      <section className="paper-section">
+        <div className="section-title"><span>Parallel-R1 · статья</span><b>Qwen3-4B</b></div>
+        <div className="paper-table">
+          <div className="paper-row paper-row-head"><span>метод</span><span>среднее</span><span>параллельность</span></div>
+          {data.paper_benchmarks.parallel_r1.rows.map((row) => (
+            <div className="paper-row" key={String(row.method)}>
+              <span>{row.method}</span>
+              <span>{number(row.average_percent).toFixed(1)}%</span>
+              <span>{number(row.parallel_ratio_percent).toFixed(1)}%</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="apr-grid">
+        <div className="section-title"><span>APR · статья №2</span><b>Countdown · 228M</b></div>
+        <div className="apr-chart" aria-label="Точность APR при равном бюджете">
+          <ResponsiveContainer width="100%" height="100%">
+            <BarChart data={aprBudget} layout="vertical" margin={{ top: 8, right: 18, bottom: 0, left: 26 }}>
+              <CartesianGrid stroke="#555650" strokeDasharray="2 7" horizontal={false} />
+              <XAxis type="number" domain={[0, 100]} stroke="#9c9c94" axisLine={false} tickLine={false} tickFormatter={(value) => `${value}%`} tick={{ fontSize: 9 }} />
+              <YAxis type="category" dataKey="constraint" width={116} stroke="#9c9c94" axisLine={false} tickLine={false} tick={{ fontSize: 9 }} />
+              <Tooltip formatter={(value) => `${Number(value).toFixed(1)}%`} contentStyle={{ background: "#292a27", border: "1px solid #555650", fontSize: 10 }} />
+              <Legend wrapperStyle={{ fontSize: 10 }} />
+              <Bar name="SoS+" dataKey="baseline_accuracy_percent" fill={COLORS.sequential_sft} radius={0} />
+              <Bar name="APR" dataKey="apr_accuracy_percent" fill={COLORS.parallel_sft} radius={0} />
+            </BarChart>
+          </ResponsiveContainer>
+        </div>
+        <div className="apr-evolution">
+          {data.paper_benchmarks.apr.before_after_rl.map((row) => (
+            <article key={String(row.stage)}>
+              <span>{row.stage}</span>
+              <strong>{number(row.accuracy_percent).toFixed(1)}%</strong>
+              <div><i style={{ width: `${number(row.accuracy_percent)}%` }} /></div>
+              <small>{row.average_sequence_tokens} токенов · {row.average_child_threads} дочерних потоков</small>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <footer className="dashboard-foot"><span>{data.experiment.model}</span><span>{data.experiment.train_samples} обучающих · {data.experiment.test_samples} тестовых</span><span>локальные данные ≠ результаты статьи</span></footer>
+    </main>
+  );
+}

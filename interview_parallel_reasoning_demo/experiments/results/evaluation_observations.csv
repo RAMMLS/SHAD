@@ -1,0 +1,797 @@
+experiment_id,variant,step,sample_order,sample_id,ground_truth,prediction,exact_match,parallel_used,valid_parallel_structure,path_count,summary_present,branch_diversity,accuracy_reward,alternating_parallel_reward,format_error_count,output_preview,latency_seconds,prompt_tokens,output_tokens,prompt_tokens_per_second,generation_tokens_per_second,peak_memory_gb,finish_reason
+parallel-r1-mini-m3-20260822,base,0,1,gsm8k-filter-4298,10,,0,0,0,0,0,0.0,-1.0,-1.0,1,"To find out how many notebooks Jack has left, we need to follow these steps:
+
+1. Determine the number of notebooks Jack initially has.
+2. Subtract the notebooks he gives to Paula and Mike.
+3. Subtract the notebooks he gives to Paula and Mike from the initial number of notebooks Jack has.
+
+Let's start with the initial number of notebooks Jack has:
+- Gerald has 8 notebooks.
+- Jack has 13 more notebooks than Gerald.
+
+So, Jack has:
+\[ 8 + 13 = 21 \text{ notebooks} \]
+
+Next, we subtract the notebooks",1.27943170799972,74,225,1173.9967773283875,197.57484916153734,0.352366874,stop
+parallel-r1-mini-m3-20260822,base,0,2,gsm8k-filter-6559,10,,0,0,0,0,0,0.0,-1.0,-1.0,1,"To determine how many days of rain the sewers can handle before they overflow, we need to calculate the total amount of runoff that can be handled by the sewers in one day and then determine how many days it can handle before it exceeds the maximum capacity of the sewers.
+
+1. **Calculate the total amount of runoff per day:**
+   \[
+   \text{Total runoff per day} = \text{Number of sewers} \times \text{Runoff per hour}
+   \]
+   \[
+   \text{Total runoff per day} = 240,000 \text{ gallons} \times 1000",3.876262624999981,78,512,1754.7674669721248,136.72528652057807,0.357102002,length
+parallel-r1-mini-m3-20260822,base,0,3,gsm8k-filter-308,150,,0,0,0,0,0,0.0,-1.0,-1.0,1,"To find out how much money Sally and Jolly have altogether, we need to determine the amount of money each of them has.
+
+Let's denote:
+- \( S \) as the amount of money Sally has,
+- \( J \) as the amount of money Jolly has.
+
+From the problem, we have two key pieces of information:
+1. If Sally had $20 less, she would have $80. This can be written as:
+\[ S - 20 = 80 \]
+Solving for \( S \):
+\[ S = 80 + 20 \]
+\[ S = 100 \]
+
+2. If Jolly has $20 more, she would have $70. This can be written as:
+\[ J = 7",1.770021624999572,72,248,1412.8393225527573,152.10659973982865,0.357102002,stop
+parallel-r1-mini-m3-20260822,base,0,4,gsm8k-filter-1110,828,,0,0,0,0,0,0.0,-1.0,-1.0,1,"4 acres * $1,863 per acre = $7,452
+9 lots * $7,452 per lot = $666,68
+Break even = $666,68 / 9 = $774. 88",0.5515635000001566,76,62,1265.1046209153606,153.14222553640073,0.357102002,stop
+parallel-r1-mini-m3-20260822,base,0,5,gsm8k-filter-3666,352,88,0,0,0,0,0,0.0,-1.0,-1.0,1,"To determine the total weight Tom can hold after the training and specialization, we will follow these steps:
+
+1. Calculate the initial weight Tom could lift per hand.
+2. Double this initial weight to find the weight he can lift per hand after the training.
+3. Calculate the weight he can lift per hand after the training and specialization.
+4. Add the extra weight he gains from the training to the weight he can lift per hand after the training.
+
+Let's start with the initial weight:
+
+1. Initial we",2.2082239589999517,87,311,1614.191287031598,150.95390363651973,0.365719986,stop
+parallel-r1-mini-m3-20260822,base,0,6,gsm8k-filter-637,15,15,1,0,0,0,0,0.0,1.0,1.0,1,"Liza reads 20 pages per hour, so in 3 hours she reads 20 x 3 = 60 pages. Suzie reads 15 pages per hour, so in 3 hours she reads 15 x 3 = 45 pages. Therefore, Liza reads 60 - 45 = 15 more pages than Suzie in 3 hours. Final Answer: 15.",0.6871436660003383,69,92,1378.2978022096372,166.96700037343254,0.365719986,stop
+parallel-r1-mini-m3-20260822,base,0,7,gsm8k-filter-295,126,126,1,0,0,0,0,0.0,1.0,1.0,1,"To determine how much money James made from selling all the water, we need to follow these steps:
+
+1. Calculate the total amount of rainwater collected on Monday and Tuesday.
+2. Calculate the total amount of rainwater collected over the two days.
+3. Calculate the total amount of water sold.
+4. Calculate the total amount of money made.
+
+Let's start with the rainwater collected:
+
+1. **Rainwater collected on Monday:**
+   \[
+   \text{Rainwater collected on Monday} = 4 \text{ inches} \times 15 \text{",2.429749625000113,96,345,1774.1500680081103,151.02813221811658,0.373780914,stop
+parallel-r1-mini-m3-20260822,base,0,8,gsm8k-filter-3195,67,,0,0,0,0,0,0.0,-1.0,-1.0,1,"To find the total number of chairs in the classroom, we need to calculate the number of chairs for each color and then sum them up.
+
+1. **Blue chairs**: Given as 10.
+2. **Green chairs**: Green chairs are 3 times the number of blue chairs. Therefore, the number of green chairs is 3 * 10 = 30.
+3. **White chairs**: The number of white chairs is the sum of the number of blue and green chairs, which is 10 + 30 = 40.
+
+Now, we can calculate the total number of chairs by adding the number of blue, green",1.260991916000421,94,181,1766.4786951607766,161.95160930285425,0.373780914,stop
+parallel-r1-mini-m3-20260822,base,0,9,gsm8k-filter-6704,100,100,1,0,0,0,0,0.0,1.0,1.0,1,"2 3-hour appointments = 2 * 3 = 6 hours
+8 hours workday - 6 hours = 2 hours
+50 applications per hour * 2 hours = 100 applications
+Total number of permits = 100
+
+Final Answer: 100",0.49930304200006503,77,63,1490.2156216219216,175.9151659108743,0.373780914,stop
+parallel-r1-mini-m3-20260822,base,0,10,gsm8k-filter-6263,90,,0,0,0,0,0,0.0,-1.0,-1.0,1,"To find the total number of chips they have together, we need to calculate the number of chips each person has and then sum them up.
+
+1. **Viviana has 20 Vanilla chips and Susana has 25 chocolate chips.**
+
+2. **Viviana has five more chocolate chips than Susana.**
+
+3. **Susana has 3/4 as many vanilla chips as Viviana.**
+
+4. **The total number of chips is the sum of Viviana's and Susana's chips.**
+
+Let's calculate the number of chips each person has:
+
+- **Viviana's chocolate chips:** 20
+- **Susana",3.483495416000551,86,512,1691.9169866163377,153.3253311006381,0.373780914,length
+parallel-r1-mini-m3-20260822,base,0,11,gsm8k-filter-6290,4200,,0,0,0,0,0,0.0,-1.0,-1.0,1,"To find out how much the president saved for the presidency, we need to calculate the amount raised by his friends and family, and then subtract that from the total amount raised by the campaign.
+
+1. Calculate the amount raised by his friends and family:
+   - His friends raised 40% of the total amount raised by the campaign.
+   - His family raised 30% of the remaining amount after his friends.
+
+2. Subtract the amount raised by his friends and family from the total amount raised by the campaign t",2.694325249999565,104,387,1600.254391204907,152.49913628055222,0.381841842,stop
+parallel-r1-mini-m3-20260822,base,0,12,gsm8k-filter-176,150,300,0,0,0,0,0,0.0,-1.0,-1.0,1,"To find out how many pages Janine read in two months, we need to follow these steps:
+
+1. Calculate the number of books Janine read this month: 5 books * 2 = 10 books
+2. Calculate the total number of books she read last month and this month: 5 books + 10 books = 15 books
+3. Calculate the total number of books she read in two months: 15 books + 15 books = 30 books
+4. Calculate the total number of pages she read in two months: 30 books * 10 pages/book = 300 pages
+
+Final Answer: 300",0.9962177079996763,69,143,1264.9245514702463,167.8633779923399,0.381841842,stop
+parallel-r1-mini-m3-20260822,base,0,13,gsm8k-filter-7292,175,30,0,0,0,0,0,0.0,-1.0,-1.0,1,"10 + 15 = 25
+25 + 5 = 30
+30 = 30
+Final Answer: 30",0.34656358400025056,126,35,1872.1409454518207,182.76659041156822,0.401011178,stop
+parallel-r1-mini-m3-20260822,base,0,14,gsm8k-filter-5146,120,,0,0,0,0,0,0.0,-1.0,-1.0,1,"To find out how many seeds Mike started with, we need to calculate the total number of seeds he initially threw out and then add the number of seeds he threw out to the bigger group and the additional seeds he threw.
+
+1. Calculate the number of seeds Mike threw to the bigger group of birds on the right: \( 20 \times 2 = 40 \) seeds.
+2. Add the seeds he threw to the bigger group and the additional seeds: \( 30 \) seeds.
+3. Add the seeds he threw to the bigger group to the initial number of seeds:",1.2322155419997216,123,182,1979.631013186204,169.1919703940935,0.401011178,stop
+parallel-r1-mini-m3-20260822,base,0,15,gsm8k-filter-6595,60,35,0,0,0,0,0,0.0,-1.0,-1.0,1,"15 + 25 = 40
+40 / 2 = 20
+20 + 15 = 35
+Final Answer: 35",0.38324062500032596,101,39,1544.3021527142482,176.4968766865572,0.401011178,stop
+parallel-r1-mini-m3-20260822,base,0,16,gsm8k-filter-5296,88,,0,0,0,0,0,0.0,-1.0,-1.0,1,6 cans of soda weigh 6 cans * 2 ounces/can = 12 ounces. 6 cans of soda weigh 12 ounces in total. 6 cans of soda weigh 6 cans * 2 ounces/can = 12 ounces in total. 6 cans of soda weigh 12 ounces in total. 6 cans of soda weigh 6 cans * 2 ounces/can = 12 ounces in total. 6 cans of soda weigh 6 cans * 2 ounces/can = 12 ounces in total. 6 cans of soda weigh 6 cans * 2 ounces/can = 12 ounces in total. 6 cans of soda weigh 6 cans * 2 ounces/can = 12 ounces in total. 6 cans of soda weigh 6 cans * 2 ounce,3.4638464159997966,89,512,1837.2581502463465,154.12682281967975,0.401011178,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,1,gsm8k-filter-4298,10,10,1,0,0,0,0,0.0,1.0,1.0,1,"Jack has 8 + 13 = 21 notebooks. After giving 5 notebooks to Paula and 6 notebooks to Mike, Jack has 21 - 5 - 6 = 10 notebooks left.
+
+Final Answer: 10",0.4671171249992767,74,53,1049.2150333167708,161.7175625651351,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,20,2,gsm8k-filter-6559,10,2,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we need to find the daily runoff amount. Since each hour of rain produces 1000 gallons of runoff, the daily runoff amount is 240,000 gallons/hour * 2 hours/day = 480,000 gallons/day.
+
+Now, to find out how many days of rain the sewers can handle before they overflow, we need to divide the total runoff amount by the daily runoff amount. This gives 480,000 gallons/day / 240,000 gallons/day = 2.
+
+Final Answer: 2",0.8983948329996565,78,125,1553.7203904488822,160.03023931401137,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,20,3,gsm8k-filter-308,150,,0,1,0,0,0,0.0,-1.0,-1.0,198,"First, we find Sally's current amount of money by subtracting $20 from her current amount of $80, which is 80 - 20 = 60. Next, we find Jolly's current amount of money by subtracting $20 from her current amount of $70, which is 70 - 20 = 50. Finally, we find the total amount of money by adding Sally's and Jolly's amounts together, which is 60 + 50 = 110.
+
+<Parallel>
+<Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path>",5.300478416999795,72,512,1443.8357807586824,98.84420412248139,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,4,gsm8k-filter-1110,828,850.56,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we need to find the total cost of the land. The land cost is calculated by multiplying the number of acres by the price per acre: 4 acres × $1,863 per acre = $7,352. Next, we need to find the total cost of the land by multiplying the number of lots by the number of acres per lot: 9 lots × 4 acres per lot = 36 acres. Finally, we can find the cost per lot by dividing the total cost by the number of lots: $7,352 ÷ 9 = $850.56. So, the developer should sell each lot for $850.56 to break even.",1.2999782499991852,76,161,1331.9303200034224,139.81947591348086,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,20,5,gsm8k-filter-3666,352,,0,1,0,0,0,0.0,-1.0,-1.0,217,"First, Tom can lift 80 kg per hand. After training, he doubles this number, so he can lift 80 kg × 2 = 160 kg per hand. Then, he adds an extra 10% to his weight, so he can lift 160 kg × 110% = 176 kg.
+
+<Parallel>
+<Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path",5.520604875000572,87,512,1356.5515075977153,95.61062275102373,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,6,gsm8k-filter-637,15,,0,1,0,0,0,0.0,-1.0,-1.0,244,"First, we need to find the total number of pages Liza and Suzie read in 3 hours.
+
+<Parallel>
+<Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path",5.329068959000324,69,512,1060.6708817135457,99.80040243084767,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,7,gsm8k-filter-295,126,,0,0,0,0,0,0.0,-1.0,-1.0,231,"First, I need to find the total amount of rainwater collected. On Monday, it rained 4 inches, and on Tuesday, it rained 3 inches. To find the total amount of rainwater collected, I need to add the two amounts together.
+
+<Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Pat",5.494786665999527,96,512,1434.6416278736504,96.67412909436612,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,8,gsm8k-filter-3195,67,102,0,1,0,14,0,0.6291638764166237,-1.0,-1.0,9,"First, I need to find the number of green chairs. Since the green chairs are 3 times as many as the blue chairs, I can find this by multiplying the number of blue chairs by 3.
+
+<Parallel>
+<Path>Find the number of blue chairs: 10 × 3 = 30</Path>
+<Path>Find the number of green chairs: 30 × 3 = 90</Path>
+<Path>Find the number of white chairs: 10 + 30 = 40</Path>
+<Path>Find the number of white chairs: 40 - 13 = 27</Path>
+</Parallel>
+<Path>Calculate the total number of chairs: 10 + 30 + 40 + 27 = 102",7.263328375000128,94,512,1434.8890400305559,73.57301182549006,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,9,gsm8k-filter-6704,100,,0,1,0,0,0,0.0,-1.0,-1.0,200,"First, we find the total time Andrew spends on his workday. He has two 3-hour appointments, so the total time is 2 × 3 hours = 6 hours. Then, we find the total time Andrew spends on his workday by adding the time spent on appointments to the time spent on work: 8 hours + 6 hours = 14 hours. Finally, we find the total number of permits by multiplying the total hours by the number of hours per permit: 50 × 1 = 50.
+
+<Parallel>
+<Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path>",6.368645916999412,77,512,1286.458355083885,84.76201381053933,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,10,gsm8k-filter-6263,90,35,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we find the number of chocolate chips Susana has. Since Susana has 3/4 as many vanilla chips as Viviana, Susana has 3/4 × 20 = 15 vanilla chips. Now, we can find the number of chocolate chips Susana has by multiplying the number of vanilla chips by 3/4, which gives 15 × 3/4 = 9.75. Since the number of chips must be an integer, we round to the nearest whole number, which is 10. Now, we can find the number of chocolate chips Viviana has by adding the number of chocolate chips to Susana's nu",3.4098323329999403,86,230,1057.2275554768353,75.37203061648393,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,20,11,gsm8k-filter-6290,4200,,0,1,0,0,0,0.0,-1.0,-1.0,223,"First, we find the amount raised by his friends and family. 40% of the amount raised by the 40th president is 40% of 10,000, which is 40% of 10,000 = 4,000.
+
+<Parallel>
+<Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><Path><",7.189473125000404,104,512,1204.122972633664,74.25333566704381,0.402288592,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,12,gsm8k-filter-176,150,50,0,1,1,7,1,0.5956950456950457,-1.0,-1.0,0,"First, Janine read 5 books last month. This month, she read twice as many books, so she read 2 × 5 = 10 books this month. In total, Janine read 5 + 10 = 15 books.
+
+<Parallel>
+<Path>Janine read 5 books last month.</Path>
+<Path>Janine read 2 × 5 = 10 books this month.</Path>
+<Path>Janine read 5 + 10 = 15 books in total.</Path>
+<Path>Each book has 10 pages.</Path>
+<Path>Janine read 5 × 10 = 50 pages in total.</Path>
+<Path>Janine read 5 + 10 = 15 books in total.</Path>
+<Path>Janine read 5 × 10 = 50 ",3.4922043329997905,69,217,1041.5140087673706,70.7910134636916,0.402288592,stop
+parallel-r1-mini-m3-20260822,parallel_sft,20,13,gsm8k-filter-7292,175,,0,0,0,20,0,0.5482675219517325,-1.0,-1.0,23,"The total distance is 15 + 10 = 25 feet.
+
+<Path>From the first 5 seconds, the distance is 5 × 10 = 50 feet.</Path>
+<Path>From the next 10 seconds, the distance is 10 × 15 = 150 feet.</Path>
+<Path>So, the total distance is 50 + 150 = 200 feet.</Path>
+<Path>Therefore, the answer is 200.</Path>
+
+<Path>From the first 5 seconds, the distance is 5 × 10 = 50 feet.</Path>
+<Path>From the next 10 seconds, the distance is 10 × 15 = 150 feet.</Path>
+<Path>So, the total distance is 50 + 150 = 200 feet.</Path",6.290220791999673,126,512,1725.5871361526354,85.30496825133613,0.424489648,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,14,gsm8k-filter-5146,120,,0,1,0,9,0,0.21006944444444445,-1.0,-1.0,2,"First, let's find out how many seeds Mike threw to the bigger group of birds on the right. He threw twice as much to the right group, so 20 seeds × 2 = 40 seeds.
+
+<Parallel>
+<Path>First, let's find out how many seeds Mike threw to the bigger group of birds on the right. He threw twice as much to the right group, so 20 seeds × 2 = 40 seeds.</Path>
+<Path>Now, let's find out how many seeds Mike threw for the birds. He threw 30 more seeds for them. So, 40 seeds + 30 seeds = 70 seeds.</Path>
+<Path>No",7.489993541999866,123,512,1397.8993731924468,71.31779155682952,0.424489648,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,15,gsm8k-filter-6595,60,,0,1,0,9,0,0.1794871794871795,-1.0,-1.0,2,"First, we need to find the total time the bus journey took. The bus journey is 15 minutes plus 25 minutes, which is 35 minutes.
+
+<Parallel>
+<Path>Calculate the total time: 15 minutes + 25 minutes = 35 minutes.</Path>
+<Path>Now, to find the total time spent traveling, we need to consider the bus journey time and the walk time. The walk time is half the bus journey time, so 35 minutes / 2 = 17.5 minutes.</Path>
+<Path>Now, to find the total time spent traveling, we need to consider the bus journey ",7.330871332999777,101,512,1411.0719016280727,72.38888638441145,0.424489648,length
+parallel-r1-mini-m3-20260822,parallel_sft,20,16,gsm8k-filter-5296,88,64,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we need to find the total weight of the soda cans. Each can has 12 ounces and 2 ounces are empty, so each can has 10 ounces. There are 6 cans of soda, so the total weight is 6 * 10 = 60 ounces.
+
+Next, we need to find the total weight of the empty cans. There are 2 more empty cans, so the total weight is 2 * 2 = 4 ounces.
+
+Now, we can find the total weight the bridge must hold up by adding the weight of the soda cans and the weight of the empty cans: 60 + 4 = 64 ounces.
+
+Final Answer: 64",1.609724500000084,89,147,1195.1810086803323,117.22091151077937,0.424489648,stop
+parallel-r1-mini-m3-20260822,parallel_sft,40,1,gsm8k-filter-4298,10,,0,1,1,3,1,0.5833333333333334,-1.0,-1.0,0,"Jack has 8 + 13 = 21 notebooks.
+
+<Parallel>
+<Path>One way to find the number of notebooks Jack has left after giving notebooks to Paula and Mike is to first find the total notebooks Jack has before giving notebooks to Paula and Mike, then subtract the notebooks given to Paula and Mike.</Path>
+<Path>First, add the notebooks Jack has before giving notebooks to Paula and Mike to the notebooks Jack has after giving notebooks to Paula and Mike.</Path>
+<Path>Then, subtract the notebooks given to Paula",5.8369052500002,74,512,1041.1378319709074,90.12549028909173,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,40,2,gsm8k-filter-6559,10,2400,0,1,1,2,1,0.75,-1.0,-1.0,0,"The sewers can handle 240,000 gallons of run-off. Each hour of rain produces 1000 gallons of runoff. To find the number of days of rain the sewers can handle before they overflow, I need to divide the total run-off by the runoff per hour.
+
+<Parallel>
+<Path>First alternative: Direct calculation: 240,000 gallons ÷ 1000 gallons per hour = 2,400 hours.</Path>
+<Path>Second alternative: Using the total run-off and the hourly runoff rate, I can directly find the number of days by dividing the total run",4.085000666999804,78,253,595.3831062807784,70.82193946775433,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,40,3,gsm8k-filter-308,150,70,0,1,0,4,1,0.09523809523809527,-1.0,-1.0,2,"Sally has $10 left after spending $20, so Sally has $10 + $20 = $30 left.
+
+<Parallel>
+<Path>One way to find Sally's total money is to consider the total money Sally has before spending $20. Since Sally has $30 left after spending $20, the total money Sally has is $30 + $20 = $50.</Path>
+<Path>Another way to find Sally's total money is to consider the total money Sally has after spending $20. Since Sally has $30 left after spending $20, the total money Sally has is $30 + $20 = $50.</Path>
+</Paral",6.005499042000338,72,412,502.33375892089776,74.87759637099798,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,40,4,gsm8k-filter-1110,828,,0,1,0,1,0,0.0,-1.0,-1.0,21,"The developer bought land for $1,863 per acre. He purchased 4 acres, so the land cost $1,863 × 4 = $7,452.
+
+<Parallel>
+<Path>One way to find the cost per lot is to divide the land cost by the number of lots. </Path>One way to find the cost per lot is to divide the land cost by the number of lots. </Path>One way to find the cost per lot is to divide the land cost by the number of lots. </Path>One way to find the cost per lot is to divide the land cost by the number of lots. </Path>One way to fin",7.654586958999971,76,512,1312.0423615653835,68.88412946403473,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,40,5,gsm8k-filter-3666,352,,0,1,0,1,0,0.0,-1.0,-1.0,17,"Tom's weight before training is doubled to 80 kg per hand, so he can lift 80 kg per hand. With the training, he doubles this to 160 kg per hand. With the training and the special training, he adds an extra 10% to his weight, so he can lift 160 kg + 16 kg = 176 kg.
+
+<Parallel>
+<Path>One way to find the total weight is to add the weight from the training to the weight from the special training. </Path>One way to find the total weight is to add the weight from the training to the weight from the sp",6.46883491600056,87,512,1501.5500915885623,82.1212079044745,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,40,6,gsm8k-filter-637,15,,0,1,1,2,1,0.0,-1.0,-1.0,0,"Liza reads 20 pages per hour, so in 3 hours, Liza reads 20 × 3 = 60 pages. Suzie reads 15 pages per hour, so in 3 hours, Suzie reads 15 × 3 = 45 pages. Liza reads 60 - 45 = 15 more pages than Suzie.
+
+<Parallel>
+<Path>Direct calculation: Liza reads 20 × 3 = 60 pages, Suzie reads 15 × 3 = 45 pages, so Liza reads 60 - 45 = 15 more pages than Suzie.</Path>
+<Path> Direct calculation: Liza reads 20 × 3 = 60 pages, Suzie reads 15 × 3 = 45 pages, so Liza reads 60 - 45 = 15 more pages than Suzie.</Path>
+",7.239080041999841,69,512,581.3726925442907,75.85964104111945,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,40,7,gsm8k-filter-295,126,,0,0,0,0,0,0.0,-1.0,-1.0,1,"James collected rainwater from the barrel in two ways: one for Monday and one for Tuesday. For Monday, it rained 4 inches, so the rainwater collected is $4 \times 15 = $60$ gallons. For Tuesday, it rained 3 inches, so the rainwater collected is $3 \times 15 = $45$ gallons. To find the total rainwater collected, the sum of the rainwater from Monday and Tuesday is $60 + 45 = $105$ gallons. To find the total rainwater sold, the product of the rainwater collected and the price per gallon is $105 \ti",2.5704270000005636,96,160,1379.0131437122923,70.62727503970362,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,40,8,gsm8k-filter-3195,67,67,1,1,0,2,1,0.0,1.0,1.0,3,"The green chairs are 3 times as many as the blue chairs, so there are 3 * 10 = 30 green chairs. The green and blue chairs combined are 10 + 30 = 40 chairs. There are 13 fewer white chairs than the green and blue chairs combined, so there are 40 - 13 = 27 white chairs.
+
+<Parallel>
+<Path>One way to find the total number of chairs in the classroom is to add the blue chairs, green chairs, and white chairs together. The blue chairs are 10, the green chairs are 30, and the white chairs are 27. The tot",5.5867367079999894,94,457,1576.3833094923084,85.98303375777634,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,40,9,gsm8k-filter-6704,100,100,1,0,0,0,0,0.0,1.0,1.0,1,"Andrew's workday is 8 hours long. He has 2 appointments, each lasting 3 hours, so the total time for the appointments is 2 * 3 = 6 hours. Now, to find the total time he spends stamping permit applications, we can consider the workday time minus the time for appointments, which is 8 - 6 = 2 hours. With 50 permit applications per hour, the total number of permit applications he stamps is 2 * 50 = 100.
+
+Now, to find the total permit applications stamped, we can directly multiply the number of hours",1.9004389170004288,77,151,1229.4419345928425,88.60703937672083,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,40,10,gsm8k-filter-6263,90,,0,1,0,2,1,0.06666666666666665,-1.0,-1.0,1,"Viviana has 20 chocolate chips + 20/5 = 20 chocolate chips + 4 = 24 chocolate chips.
+Susana has 25 chocolate chips + 3/4 × 25 = 25 chocolate chips + 7.5 = 32.5 chocolate chips.
+The total number of chips they have together is 24 chocolate chips + 32.5 chocolate chips = 56.5.
+
+<Parallel>
+<Path>One way to find the total number of chips they have together is to use the given information. Viviana has 20 chocolate chips + 20/5 = 20 chocolate chips + 4 = 24 chocolate chips. Susana has 25 chocolate chip",5.582021749999512,86,512,1124.313441594319,95.39798357169695,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,40,11,gsm8k-filter-6290,4200,,0,1,0,3,1,0.05797101449275366,-1.0,-1.0,6,"The friends raised $4,000, and his family raised $1,200, so the total raised is $4,000 + $1,200 = $5,200. The president has raised $10,000, so the rest is $10,000 - $5,200 = $4,800.
+
+<Parallel>
+<Path>One way to find the amount saved is to consider the total raised as the base amount, and the amount saved as the increase. The base amount is $5,200, and the increase is $4,800, so the amount saved is $5,200 + $4,800 = $10,000.</Path>
+<Path>Another way to find the amount saved is to consider the tot",5.722290583999893,104,512,1293.1195211618856,93.01546298048467,0.402288592,length
+parallel-r1-mini-m3-20260822,parallel_sft,40,12,gsm8k-filter-176,150,,0,1,0,2,0,0.09090909090909094,-1.0,-1.0,93,"Janine read 5 books last month, so the books she read this month are 2 × 5 = 10 books. With each book having 10 pages, the total pages read are 10 × 10 = 100 pages.
+
+<Parallel>
+<Path>One way to think about this is to think in terms of the books as a whole, with each book having 10 pages. The books read last month are the same as this month, so the books read this month are the same as last month. The books read this month are twice as many as last month, so the books read this month are 2 × 5 ",5.491416332999506,69,512,1049.3339010894351,97.5436402945158,0.402288592,length
+parallel-r1-mini-m3-20260822,parallel_sft,40,13,gsm8k-filter-7292,175,,0,1,0,2,0,0.675,-1.0,-1.0,1,"The monkey runs at a speed of 15 feet per second for 5 seconds, so the distance it travels is 15 feet/second * 5 seconds = 75 feet.
+
+<Parallel>
+<Path>One way to think about this is to think in terms of the distance the monkey travels in each direction. The distance the monkey travels in the x-direction (left or right) is 10 feet per second for 5 seconds, so the distance is 10 feet/second * 5 seconds = 50 feet. The distance the monkey travels in the y-direction (up or down) is 15 feet per second ",5.612881082999593,126,512,1520.9240217029085,95.00115708625269,0.424391344,length
+parallel-r1-mini-m3-20260822,parallel_sft,40,14,gsm8k-filter-5146,120,120,1,0,0,0,0,0.0,1.0,1.0,1,"The total seeds Mike has thrown out are 20 + 2*20 = 60. After throwing out 30 seeds, he has 60 + 30 = 90 seeds left. Since he has 30 seeds left, he started with 90 + 30 = 120 seeds.
+
+With 120 seeds, the answer is 120.
+
+Now, with 120 seeds, the answer is 120.
+
+Final Answer: 120",1.4576037500000893,123,112,1389.6165703317654,94.05527284237657,0.424391344,stop
+parallel-r1-mini-m3-20260822,parallel_sft,40,15,gsm8k-filter-6595,60,60,1,0,0,0,0,0.0,1.0,1.0,1,"Harry has been on the bus for 15 minutes and the journey will take another 25 minutes, so the bus journey is 15 + 25 = 40 minutes. The walk from the bus stop to his house will take half the bus journey time, so the walk is 40 / 2 = 20 minutes. The total time Harry spent traveling is the sum of the bus journey time and the walk time, so the total time is 40 + 20 = 60 minutes.
+
+Now, with the total time in minutes, the bus journey time is 40 minutes, and the walk time is 20 minutes, the total time ",2.667097083000044,101,163,1075.2549887364912,70.91692153340313,0.424391344,stop
+parallel-r1-mini-m3-20260822,parallel_sft,40,16,gsm8k-filter-5296,88,,0,1,0,2,0,0.0,-1.0,-1.0,134,"John needs to support 6 cans of soda that weigh 2 ounces each. Since the cans are empty, the weight of each can is 2 ounces. With 6 cans, the total weight is $6 \times 2 = 12$ ounces.
+
+<Parallel>
+<Path>Direct calculation: The bridge needs to hold up the total weight of the cans, which is $12$ ounces.</Path>
+<Path>Direct calculation: The bridge needs to hold up the total weight of the cans, which is $12$ ounces.</Path>
+</Parallel>
+</Path>
+</Path>
+</Path>
+</Path>
+</Path>
+</Path>
+</Path>
+</Path>
+</",7.393316125000638,89,512,1417.7966745262531,72.21690064689716,0.424391344,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,1,gsm8k-filter-4298,10,,0,1,0,5,0,0.0,-1.0,-1.0,17,"Jack has 8 + 13 = 21 notebooks. He gives 5 notebooks to Paula and 6 notebooks to Mike, so 21 - 5 - 6 = 8 notebooks left.
+
+<Parallel>
+<Path>One way to find the number of notebooks Jack has left is to first calculate the total number of notebooks Jack has. He has 8 notebooks + 13 notebooks = 21 notebooks. Then, we subtract the notebooks he gave away: 21 notebooks - 5 notebooks - 6 notebooks = 8 notebooks left.</Path>
+
+<Summary>
+The number of notebooks Jack has left is 8 notebooks.
+<Parallel>
+<Path",5.825212040999759,74,512,1052.831886587306,90.22757658257471,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,2,gsm8k-filter-6559,10,,0,1,0,6,0,0.3652173913043478,-1.0,-1.0,14,"First, I need to determine how many gallons of runoff the sewers can handle in one day. Since each hour of rain produces 1000 gallons of runoff, one day (24 hours) would be 24 hours * 1000 gallons/hour = 24,000 gallons.
+
+Now, I need to find out how many days of rain the sewers can handle before they overflow. The sewers can handle 240,000 gallons of runoff, and one day is 24,000 gallons. To find the number of days, I need to divide the total runoff by the daily runoff.
+
+<Parallel>
+<Path>One way ",7.383818999999676,78,512,1118.009756865411,72.09442525104035,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,3,gsm8k-filter-308,150,,0,1,0,8,1,0.2040816326530612,-1.0,-1.0,2,"Sally has $10. Jolly has $60. Together, Sally and Jolly have $70.
+
+<Parallel>
+<Path>One way to find Sally's money is to use the equation 20 + 20 = 40. Another way is to use the equation 20 + 20 = 40.</Path>
+<Path>Another way is to use the equation 20 + 20 = 40.</Path>
+</Parallel>
+
+<Summary>
+The parallel block shows that Sally has $10 and Jolly has $60, so Sally has $40 and Jolly has $60.</Summary>
+
+<Parallel>
+<Path>One way to find Sally's money is to use the equation 20 + 20 = 40. Another way is",8.344431083000018,72,512,717.3797703928497,65.31703048471583,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,4,gsm8k-filter-1110,828,,0,0,0,0,0,0.0,-1.0,-1.0,1,"The developer bought 4 acres at $1,863 per acre. He purchased land for 4 acres. The cost per lot is $1,863 per lot. He has 9 lots. To break even, he needs to sell each lot for $1,863 per lot. The total cost is 4 acres * $1,863 per acre = $7,468. The total selling price is 9 lots * $1,863 per lot = $1,4,454. The total cost is $7,468 + $1,4,454 = $2,1,922. The total selling price is $1,4,454. The total cost is $2,1,922. The total selling price is $1,4,454. The total cost is $2,1,922. The total sel",6.812990792000164,76,512,1053.6062669048633,80.0062244342542,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,5,gsm8k-filter-3666,352,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Tom's initial weight is 80 kg per hand. He doubles this to 80 kg per hand, so the weight doubles to 160 kg per hand. He then adds an additional 10% to his weight, so the weight increases to 160 kg * 110% = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * 1.1 = 160 kg * ",7.787702708999859,87,512,584.0533301105608,70.89731386071557,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,6,gsm8k-filter-637,15,,0,1,0,0,0,0.0,-1.0,-1.0,5,"Liza reads 20 pages in an hour, and Suzie reads 15 pages in an hour. To find how many pages Suzie reads in 3 hours, I need to calculate the number of pages Suzie reads in 3 hours.
+
+<Parallel>
+<Path>One way to find Suzie's reading rate is to calculate the number of pages Suzie reads in 3 hours. Suzie's reading rate is 15 pages per hour. To find Suzie's reading rate in 3 hours, I can use the formula: Suzie's reading rate = Suzie's reading rate per hour × number of hours. Suzie's reading rate in 3 ",8.545825666999917,69,512,419.98936331371385,64.1093652319628,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,7,gsm8k-filter-295,126,,0,1,0,1,0,0.0,-1.0,-1.0,6,"First, I need to calculate the total rainwater collected. On Monday, it rained 4 inches, and on Tuesday, it rained 3 inches. The total rainwater collected is 4 inches + 3 inches = 7 inches.
+
+Now, I need to calculate the total rainwater collected in gallons. Since each inch of rain is 15 gallons, the total rainwater collected is 7 inches * 15 gallons/inch = 105 gallons.
+
+Now, I need to calculate the total rainwater collected in gallons. Since each gallon sells for $1.2, the total rainwater collec",7.081898292000005,96,512,971.3395834303188,76.86548266549794,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,8,gsm8k-filter-3195,67,,0,1,0,6,0,0.46698872785829304,-1.0,-1.0,15,"First, I need to find the number of green chairs. There are 3 times as many green chairs as blue chairs, so 3 × 10 = 30 green chairs.
+
+Now, I need to find the number of white chairs. The green and blue chairs are 13 fewer, so 30 + 13 = 43 white chairs.
+
+Finally, I need to find the total number of chairs. I have 10 blue chairs, 30 green chairs, and 43 white chairs. I can add them together to get the total.
+
+<Parallel>
+<Path>One way to find the total number of chairs is to add the number of blue c",7.777352500000234,94,512,664.4173876216556,71.08093873346796,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,9,gsm8k-filter-6704,100,,0,1,0,8,1,0.08163265306122451,-1.0,-1.0,12,"Andrew has 2 3-hour appointments, so he spends 2 × 3 = 6 hours on appointments. He spends the rest of his 8-hour workday on permit applications, so he stamps 8 - 6 = 2 permits.
+
+<Parallel>
+<Path>One way to find the number of permits is to calculate the number of permits per hour and then multiply by the number of hours. The number of permits is 50 × 2 = 100.</Path>
+<Path>Another way is to calculate the number of permits per hour and then multiply by the number of hours. The number of permits is ",7.123876208000183,77,512,601.3475652269864,76.99164760923522,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,10,gsm8k-filter-6263,90,,0,1,0,0,0,0.0,-1.0,-1.0,3,"Viviana has 20 Vanilla chips. Susana has 25 chocolate chips. Viviana has 5 more chocolate chips than Susana, so Susana has 25 + 5 = 30 chocolate chips. Susana has 3/4 as many vanilla chips as Viviana, so Susana has 3/4 × 20 = 15 vanilla chips. The total number of chips is Susana's chocolate chips and Viviana's vanilla chips: Susana's chocolate chips + Susana's vanilla chips + Viviana's vanilla chips = 30 + 15 + 20 = 65.
+
+<Parallel>
+<Path>One way to find the total number of chips is to add the nu",5.80412187499951,86,512,1241.9063985271118,91.4458692638887,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,11,gsm8k-filter-6290,4200,,0,1,0,0,0,0.0,-1.0,-1.0,3,"First, I need to find the total amount raised. The total is the sum of the campaign funds and the friends and family contributions. The friends and family raised 40% of the total, and the remaining amount is 30% of the total. The remaining amount is the amount saved for the presidency.
+
+Let's denote the total amount raised as T. The friends and family raised 40% of T, so the amount raised by friends and family is 0.4T. The remaining amount is 30% of T, so the amount raised by friends and family ",5.806620499999553,104,512,1359.7644877346884,91.71315310091879,0.402288592,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,12,gsm8k-filter-176,150,,0,1,0,2,1,0.5,-1.0,-1.0,5,"Janine read 5 books last month. This month, she read twice as many books, so 5 books * 2 = 10 books. Each book has 10 pages, so 10 books * 10 pages = 100 pages. In two months, Janine read 5 + 10 = 15 books. Each book has 10 pages, so 15 books * 10 pages = 150 pages.
+
+<Parallel>
+<Path>One way to find the number of pages Janine read in two months is to first determine the number of books she read. Janine read 5 books last month and 10 books this month. The total number of books is 5 + 10 = 15 book",5.741406000000097,69,512,1032.0020392427034,92.60060920363478,0.402288592,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,13,gsm8k-filter-7292,175,,0,1,0,0,0,0.0,-1.0,-1.0,14,"The monkey's speed when running is 15 feet per second, and when swinging is 10 feet per second. The total time is 5 seconds for running and 10 seconds for swinging. To find the distance, I need to calculate the distance the monkey travels in each direction and then add them together.
+
+First, I need to find the distance the monkey travels in one direction. The distance is the same as the distance it travels in the other direction, but since the running and swinging times are different, I need to ",5.808664916999987,126,512,1500.1979546969233,91.69545294376195,0.424391344,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,14,gsm8k-filter-5146,120,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, let's determine how many seeds Mike threw to the bigger group on the right. He threw twice as many to the right as to the left. Since he threw 20 seeds to the left, he threw twice that amount to the right. So, 20 seeds × 2 = 40 seeds.
+
+Now, let's consider the seeds he threw for the birds. He threw 30 seeds for them. He also threw 30 seeds. The total seeds thrown are 40 + 30 + 30 = 100 seeds.
+
+Now, let's consider the seeds left. He has 30 seeds left. The total seeds thrown are 100 + 30 = 1",5.839788499999486,123,512,1478.6223308028875,91.17033890006913,0.424391344,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,15,gsm8k-filter-6595,60,,0,1,0,4,1,0.14285714285714288,-1.0,-1.0,8,"First, I need to calculate the total journey time. The bus journey is 15 minutes + 25 minutes = 40 minutes. The walk time is half the bus journey time, so 40 minutes / 2 = 20 minutes. Now, I can add all the times together to find the total travel time.
+
+<Parallel>
+<Path>One way to find the total travel time is to add the bus journey time and the walk time together. The bus journey is 40 minutes, and the walk time is 20 minutes. The total travel time is 40 minutes + 20 minutes = 60 minutes.</Path",5.814356041999417,101,512,1139.6547227551903,91.41451985788134,0.424391344,length
+parallel-r1-mini-m3-20260822,parallel_sft,60,16,gsm8k-filter-5296,88,,0,1,0,6,1,0.0,-1.0,-1.0,20,"John needs to support 6 cans of soda. Each can has 2 ounces of soda. He has 6 cans, so the total weight of the soda is 6 cans * 2 ounces per can = 12 ounces. He also adds 2 more empty cans, so the total weight of the empty cans is 2 cans * 2 ounces per can = 4 ounces. The bridge needs to hold up the total weight of the soda and the empty cans, so the bridge must hold up 12 ounces + 4 ounces = 16 ounces.
+
+<Parallel>
+<Path>One way to find the total weight is to add the weight of the soda and the w",6.131287707999945,89,512,1332.42841982406,86.5985434657546,0.424391344,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,1,gsm8k-filter-4298,10,,0,1,1,4,1,0.09876543209876543,-1.0,-1.0,0,"Jack has 8 + 13 = 21 notebooks. He gives 5 + 6 = 11 notebooks to Paula and Mike. So, he has 21 - 11 = 10 notebooks left.
+
+<Parallel>
+<Path>One way to find the total notebooks is to consider the initial 8 + 13 = 21 notebooks, then subtract the 5 + 6 = 11 notebooks given to Paula and Mike. This gives 21 - 11 = 10 notebooks left.</Path>
+<Path>Another way is to consider the initial 8 + 13 = 21 notebooks, then subtract the 5 + 6 = 11 notebooks given to Paula and Mike. This gives 21 - 11 = 10 notebook",5.471439666000151,74,512,974.0030042871807,96.14040704368766,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,2,gsm8k-filter-6559,10,,0,1,0,4,1,0.2610835401157982,-1.0,-1.0,2,"First, I need to find the daily rate of runoff. The sewers can handle 240,000 gallons of run-off each day, and each hour of rain produces 1000 gallons of runoff. To find the daily rate of runoff, I can use different strategies.
+
+<Parallel>
+<Path>One way to find the daily rate of runoff is to multiply the daily rate of run-off by the number of hours per day: 240,000 gallons * 24 hours = 6,000,000 gallons per day.</Path>
+<Path>Another way is to consider the total run-off for a day and find the dai",5.9796443750001345,78,512,1158.9788356363279,88.2029710576697,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,3,gsm8k-filter-308,150,100,0,1,1,4,1,0.458994708994709,-1.0,-1.0,0,"First, let's find Sally's current money. Sally has $20 less than $20, so Sally has $20. Now, let's find Sally's total money. Sally has $20, so Sally has $20 + $20 = $40.
+
+<Parallel>
+<Path>Direct calculation: Sally has $40.</Path>
+<Path>Direct calculation: Sally has $40 + $20 = $60.</Path>
+</Parallel>
+<Summary>The parallel block shows that Sally has $40.</Summary>
+
+Now, let's find Jolly's current money. Jolly has $20 more than $20, so Jolly has $40. Now, let's find Jolly's total money. Jolly has ",3.1779867919995013,72,277,1057.0378349952166,93.38375269354975,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,80,4,gsm8k-filter-1110,828,,0,1,0,4,1,0.3251748251748252,-1.0,-1.0,4,"First, I need to find the total cost of the land. He bought 4 acres at $1,863 per acre, so the cost is 4 * 1,863 = $6,488. Now, I need to find the total cost of all lots. He split the land into 9 lots, so the cost is 9 * 6,488 = $54,412. To break even, he needs to sell each lot for $54,412 / 9 = $6,333.55.
+
+<Parallel>
+<Path>Assume the developer bought 4 acres at $1,863 per acre, so the cost is 4 * 1,863 = $6,488. Now, the cost of all lots is 9 * 6,488 = $54,412. To break even, he needs to sell e",5.693283874999906,76,512,1158.2805629966883,93.18641033637908,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,5,gsm8k-filter-3666,352,,0,1,0,4,1,0.5050505050505051,-1.0,-1.0,8,"Tom was able to lift 80 kg per hand initially, so he was able to lift 80 kg * 2 = 160 kg per hand after training. He was also able to increase his weight by 10%, so 160 kg * 1.10 = 176 kg. To find the total weight, I need to add the initial weight and the increase, so 80 kg + 176 kg = 176 kg. This confirms that the total weight is 176 kg.
+
+<Parallel>
+<Path>Assume that the parallel block shows two different methods for calculating the total weight: one by multiplying the initial weight by the mul",5.719516166000176,87,512,1309.6837565309181,92.87619270756538,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,6,gsm8k-filter-637,15,15,1,1,1,4,1,0.3715919701213819,1.0,1.2,0,"Liza reads 20 pages in an hour, and Suzie reads 15 pages in an hour. To find how many pages Suzie reads in 3 hours, I can consider the total pages for Suzie and subtract the pages for Liza.
+
+<Parallel>
+<Path> Direct calculation: Suzie reads 15 * 3 = 45 pages in 3 hours, and Liza reads 20 * 3 = 60 pages in 3 hours. </Path>
+<Path> The difference is 45 - 60 = -15, so Liza reads 15 more pages than Suzie in 3 hours. </Path>
+</Parallel>
+<Summary> This parallel block shows that Liza reads 15 more pages",4.539720125001622,69,400,1004.5703144960357,92.30390607958114,0.39944852,stop
+parallel-r1-mini-m3-20260822,parallel_sft,80,7,gsm8k-filter-295,126,,0,1,1,4,1,0.0,-1.0,-1.0,0,"First, I need to find the total inches of rain that fell on Monday and Tuesday. On Monday, it rained 4 inches, and on Tuesday, it rained 3 inches, so the total inches is 4 + 3 = 7 inches.
+
+Now, for each inch of rain, 15 gallons of water are collected. So, for 7 inches of rain, 7 * 15 = 105 gallons of water are collected.
+
+Now, for each gallon of water, there is a sale price of $1.2. So, for 105 gallons of water, the total revenue is 105 * 1.2 = $126.
+
+<Parallel>
+<Path>Assume that the total rainw",5.676520125000025,96,512,1467.9740810815333,93.4031863754039,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,8,gsm8k-filter-3195,67,60,0,1,0,8,1,0.0857142857142857,-1.0,-1.0,2,"First, I need to find the number of green chairs. There are 10 blue chairs, so the green chairs are 3 times 10, which is 30.
+
+Now, I need to find the total number of green and blue chairs. There are 10 blue + 30 green = 40 chairs.
+
+Then, I need to find the total number of white chairs. There are 13 fewer white chairs than the green and blue chairs, so 40 - 13 = 27 white chairs.
+
+Now, I can find the total number of chairs by adding the blue, green, and white chairs together: 10 + 30 + 27 = 67.
+
+<",5.7595734169990465,94,512,1471.2941204202625,92.25257084774373,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,9,gsm8k-filter-6704,100,,0,1,0,4,1,0.09195402298850579,-1.0,-1.0,1,"Andrew has 2 3-hour appointments, so he spends 2 * 3 = 6 hours on them. He has 8 - 6 = 2 hours left for work. He stamps 50 permits per hour, so he stamps 50 * 2 = 100 permits.
+
+<Parallel>
+<Path> The parallel block shows that Andrew has 2 3-hour appointments, so he spends 2 * 3 = 6 hours on them. He has 8 - 6 = 2 hours left for work. He stamps 50 permits per hour, so he stamps 50 * 2 = 100 permits.</Path>
+<Path> This parallel block demonstrates that Andrew has 2 3-hour appointments, so he spends ",5.7339649999994435,77,512,1168.428905284489,92.59995954433475,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,10,gsm8k-filter-6263,90,,0,1,0,1,0,0.0,-1.0,-1.0,17,"First, I need to find the number of chocolate chips Susana has. Susana has 3/4 of Viviana's 20, so Susana has (3/4) * 20 = 15 chocolate chips.
+
+Now, I can find the total number of chips Susana has by adding her chocolate and vanilla chips: 15 + 25 = 40.
+
+<Parallel>
+<Path>First, I need to find the number of chocolate chips Susana has. Susana has 3/4 of Viviana's 20, so Susana has (3/4) * 20 = 15 chocolate chips.
+
+Now, I can find the total number of chips Susana has by adding her chocolate and van",5.735564208998767,86,512,1282.9438154312588,92.62801392972544,0.39944852,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,11,gsm8k-filter-6290,4200,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the total amount raised from friends and family. The friends raised 40% of $10,000, so 40% of $10,000 is 0.40 * 10,000 = $4,000.
+
+Now, I need to find the total amount raised from friends and family, which is $4,000.
+
+Now, I need to find the total amount raised from friends and family, which is $4,000.
+
+Now, I need to find the total amount raised from friends and family, which is $4,000.
+
+Now, I need to find the total amount raised from friends and family, which is $4,000.
+
+",5.7091834579987335,104,512,1249.7390118280819,93.30077433947955,0.402288592,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,12,gsm8k-filter-176,150,,0,1,0,4,1,0.45,-1.0,-1.0,8,"First, Janine read 5 books last month. This month, she read twice as many, so 5 * 2 = 10 books. Now, for the two months, she read 5 + 10 = 15 books. Each book has 10 pages, so 15 * 10 = 150 pages.
+
+<Parallel>
+<Path>First, Janine read 5 books last month. This month, she read twice as many, so 5 * 2 = 10 books. Now, for the two months, she read 5 + 10 = 15 books. Each book has 10 pages, so 15 * 10 = 150 pages.</Path>
+<Path>Both methods confirm that Janine read 15 books in two months, and each book",7.177228332999221,69,512,1029.7649376527904,73.56199367874108,0.402288592,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,13,gsm8k-filter-7292,175,5,0,1,1,4,1,0.06666666666666665,-1.0,-1.0,0,"The monkey starts from rest and evades for 5 seconds, so the distance it travels is 5 feet.
+
+<Parallel>
+<Path> The parallel block shows the path the monkey takes. The path is a straight line, so the distance is simply the length of the path, which is 5 feet.</Path>
+<Path> The parallel block shows the path the monkey takes. The path is a straight line, so the distance is simply the length of the path, which is 10 feet.</Path>
+</Parallel>
+<Summary>The parallel block shows the path the monkey takes",4.622528750000129,126,307,1555.0755939620913,71.41087447471173,0.424391344,stop
+parallel-r1-mini-m3-20260822,parallel_sft,80,14,gsm8k-filter-5146,120,,0,1,0,3,1,0.5295647336948964,-1.0,-1.0,10,"First, I need to find the total seeds that Mike has thrown. He throws 20 seeds to the left and twice that to the right, so 20 * 2 = 40 seeds to the right. Then, he throws 30 more seeds for the last group, so 40 + 30 = 70 seeds. Finally, I can find the total seeds by multiplying the total thrown by the group by the number of groups, so 70 * 3 = 210. Then, I can find the total seeds by adding the initial 30, so 210 + 30 = 240. Therefore, Mike has 240 seeds.
+
+<Parallel>
+<Path>First, I need to find ",7.221547624998493,123,512,1722.6056233478191,73.24572815214154,0.424391344,length
+parallel-r1-mini-m3-20260822,parallel_sft,80,15,gsm8k-filter-6595,60,30,0,1,1,6,1,0.3652173913043478,-1.0,-1.0,0,"First, I need to find the total journey time. The bus journey is 15 minutes + 25 minutes = 30 minutes.
+
+Now, the walk from the bus stop to the house is half the journey time, so 30 minutes / 2 = 15 minutes.
+
+<Parallel>
+<Path>First, I need to find the total journey time. The bus journey is 15 minutes + 25 minutes = 30 minutes.</Path>
+<Path>Now, the walk from the bus stop to the house is half the journey time, so 30 minutes / 2 = 15 minutes.</Path>
+</Parallel>
+
+<Summary>The parallel block shows th",5.434302249999746,101,398,1451.7456213442645,77.49795074534137,0.424391344,stop
+parallel-r1-mini-m3-20260822,parallel_sft,80,16,gsm8k-filter-5296,88,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the total weight of the empty cans. There are 6 cans of soda, each with 2 ounces, so 6 * 2 = 12 ounces of empty cans. Now, I need to find the total weight of the empty cans. There are 6 empty cans, each with 2 ounces, so 6 * 2 = 12 ounces of empty cans. Now, I can find the total weight of the empty cans by multiplying the total weight of the empty cans by the number of empty cans. 12 * 2 = 24 ounces. Now, I can find the total weight of the bridge by adding the total weight ",7.8220324580015586,89,512,1041.2492651343514,69.44133828011276,0.424391344,length
+parallel-r1-mini-m3-20260822,sequential_sft,20,1,gsm8k-filter-4298,10,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Jack has 13 + 5 = 18 notebooks. After giving 5 notebooks to Paula and 6 notebooks to Mike, Jack has 18 - 5 - 6 = 7 notebooks left.
+
+The answer: 7.",0.47014929199940525,74,52,994.7122307598001,159.98597046131673,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,2,gsm8k-filter-6559,10,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we need to determine how many gallons of runoff can be handled by the sewers in one day. Since there are 24 hours in a day, we can calculate the daily runoff by multiplying the daily hours by the hourly runoff. Then, we can find the total runoff by multiplying the daily runoff by the daily hours. Finally, we can determine how many days of rain can be handled by dividing the total runoff by the daily runoff.
+
+Now, let's calculate the daily runoff and then find the number of days of rain th",3.544064542000342,78,512,1632.700051529954,149.39487601091574,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,20,3,gsm8k-filter-308,150,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Sally has $10 left after receiving $20, so Sally has $10 + $20 = $30 left. Sally has $10 left after receiving $20, so Sally has $10 + $20 = $30 left.
+
+Jolly has $20 left after receiving $20, so Jolly has $20 + $20 = $40 left.
+
+The total amount of money Sally and Jolly have is $30 + $40 = $70.
+
+The total amount of money Sally and Jolly have is $70.
+
+The total amount of money Sally and Jolly have is $70.
+
+The total amount of money Sally and Jolly have is $70.
+
+The total amount of money Sally and J",4.403290541999922,72,512,965.7483530990023,120.73449133413217,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,20,4,gsm8k-filter-1110,828,856,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, calculate the total cost of the land: 4 acres × $1,863 per acre = $7,452. Next, find the total cost per lot: $7,452 ÷ 9 = $856.56. The developer should sell each lot for $856.56 to break even.
+
+Final Answer: 856",0.7716509589999987,76,84,1252.7506943601363,138.24066656317586,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,5,gsm8k-filter-3666,352,176,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, Tom can lift 80 kg per hand. After training, he doubles this to 160 kg per hand. Then, he adds an extra 10% to his weight, so he can hold 160 kg + 10% of 160 kg = 160 kg + 16 kg = 176 kg.
+
+The total weight he can hold is 176 kg.
+
+Final Answer: 176",0.9038433329997133,87,100,1528.9680124962304,134.26100978039653,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,6,gsm8k-filter-637,15,15,1,0,0,0,0,0.0,1.0,1.0,1,"Liza reads 20 pages per hour, so in 3 hours, Liza reads 20 × 3 = 60 pages. Suzie reads 15 pages per hour, so in 3 hours, Suzie reads 15 × 3 = 45 pages. Liza reads more pages than Suzie, so Liza reads 60 - 45 = 15 more pages than Suzie.
+
+Final Answer: 15",0.8935218340002393,69,99,1191.0858307832814,136.94957853092342,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,7,gsm8k-filter-295,126,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we need to find the total amount of rainwater collected. On Monday, it rained 4 inches, and on Tuesday, it rained 3 inches. To find the total rainwater collected, we can sum the individual rainwater amounts.
+
+Now, we can calculate the total amount of rainwater collected by multiplying the total rainwater amount by the rate of rainwater collection per inch.
+
+Next, we can find the total amount of water sold by multiplying the total rainwater amount by the price per gallon.
+
+Finally, we can ",4.165808415999891,96,512,1743.4258317553085,127.928009823709,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,20,8,gsm8k-filter-3195,67,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the number of green chairs. Since the green chairs are 3 times as many as the blue chairs, I can use the number of blue chairs to find the number of green chairs. Then, I can find the number of white chairs by adding the number of blue and green chairs together, and subtracting the number of white chairs from the total number of chairs.
+
+Now, I can use the total number of chairs to find the total number of chairs in the classroom.
+
+First, I need to find the number of green ",4.236649750000652,94,512,1454.354166180308,126.21155466166711,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,20,9,gsm8k-filter-6704,100,100,1,0,0,0,0,0.0,1.0,1.0,1,"Andrew has 2 3-hour appointments, so he spends 2 * 3 = 6 hours on appointments. He has 8 - 6 = 2 hours left for work. At a rate of 50 applications per hour, he can stamp 50 * 2 = 100 applications.
+
+The total number of permits stamped is 100.
+
+Final Answer: 100",0.8030450830001428,77,86,1221.185997452184,135.66928134022973,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,10,gsm8k-filter-6263,90,35,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we need to find out how many chocolate chips Susana has. Since Susana has 3/4 as many vanilla chips as Viviana, and Viviana has 20 Vanilla chips, Susana has (3/4) * 20 = 15 Vanilla chips. Now, we can find out how many chocolate chips Susana has by subtracting the number of Vanilla chips from the total number of chips. Susana has 25 chocolate chips. Now, we can find out how many chocolate chips Viviana has by adding the number of chocolate chips to the number of Vanilla chips. Viviana has ",2.469950207999318,86,284,1475.3321547334574,123.60993005958939,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,11,gsm8k-filter-6290,4200,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we need to find the total amount raised by the campaign funds. Since the 40th president raised $10,000, the remaining amount is calculated by subtracting the raised amount from the total raised amount. The remaining amount is then calculated by multiplying the remaining amount by 30% (since his family raised 30% of the remaining amount).
+
+Now, we can find the total amount raised by the campaign funds and then calculate the amount saved by the president.
+
+First, let's find the remaining am",4.456874874999812,104,512,1306.173022691414,120.35799214423777,0.402288656,length
+parallel-r1-mini-m3-20260822,sequential_sft,20,12,gsm8k-filter-176,150,500,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, Janine read 5 books last month. This month, she read twice as many books, so she read 5 books × 2 = 10 books this month. Now, to find the total number of books read in two months, we can consider the total number of books read last month and this month separately. Last month, she read 5 books, and this month, she read 10 books. So, the total number of books read in two months is 5 + 10 = 15 books. Now, to find the total number of pages read, we can multiply the number of books by the numb",2.1743269579992557,69,247,1106.2974168661824,123.47227022712444,0.402288656,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,13,gsm8k-filter-7292,175,200,0,0,0,0,0,0.0,-1.0,-1.0,1,"The total distance traveled by the monkey is the sum of the distance it ran and the distance it traveled while swinging. The distance it ran is calculated by multiplying its speed by the time it ran. The distance it traveled while swinging is calculated by multiplying its speed by the time it swung. The total distance is then found by summing the distance run and the distance swung.
+
+First, we calculate the distance run: 5 seconds × 10 feet/second = 50 feet.
+Next, we calculate the distance swung",1.551987625000038,126,166,1657.2360291166926,121.64891810788376,0.42445688,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,14,gsm8k-filter-5146,120,0,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, let's determine how many seeds Mike threw to the bigger group of birds on the right. He threw twice as much to the right group as he did to the left group, so he threw 20 * 2 = 40 seeds to the right group.
+Now, to find out how many seeds Mike threw for the birds, we can sum the seeds he threw to the left and right groups: 20 + 40 = 60 seeds. Then, to find out how many seeds Mike has left to feed the last group, we can subtract the number of seeds he threw for the birds and the remaining s",1.6990241670000614,123,181,1515.3335119784433,120.47654135166744,0.42445688,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,15,gsm8k-filter-6595,60,90,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, to find the total time spent on the bus, we can sum the time spent on the bus and the time spent on the walk. The bus journey time is 15 minutes, and the walk time is 25 minutes. The total time spent on the bus is 15 + 25 = 40 minutes. Now, to find the total time spent traveling, we can sum the bus time and the walk time. The bus time is 40 minutes, and the walk time is 50 minutes. The total time spent traveling is 40 + 50 = 90 minutes.
+
+Now, to find the total time spent traveling, we can",1.8333541249994596,101,195,1241.4534839091482,119.33706118121155,0.42445688,stop
+parallel-r1-mini-m3-20260822,sequential_sft,20,16,gsm8k-filter-5296,88,84,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, we need to find the total weight of the soda cans. Each can has 12 ounces of soda, so 6 cans have 6 * 12 = 72 ounces of soda. Now, we need to find the total weight of the empty cans. Each empty can has 2 ounces of weight, so 6 * 2 = 12 ounces of weight from the empty cans. Now, we can find the total weight of the bridge by adding the weight of the soda cans and the weight of the empty cans. This is 72 + 12 = 84 ounces. The bridge must hold up 84 ounces of weight.
+
+Final Answer: 84",1.3964621670002089,89,146,1361.5571587678617,120.11615478985821,0.42445688,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,1,gsm8k-filter-4298,10,10,1,0,0,0,0,0.0,1.0,1.0,1,"Jack has 8 + 13 = 21 notebooks. After giving notebooks to Paula and Mike, Jack has 21 - 5 - 6 = 10 notebooks left.
+
+Final Answer: 10",0.4311158329992395,74,47,1153.037870707807,159.21766536981494,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,2,gsm8k-filter-6559,10,8,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, to find the daily runoff capacity of the sewers, I need to consider the total capacity and the rate at which it is produced. The total capacity is 240,000 gallons, and the production rate is 1000 gallons per hour. To find the daily runoff capacity, I can use the formula: daily runoff capacity = total capacity / production rate. Now, with the total capacity and the production rate, I can find the daily runoff capacity: daily runoff capacity = 240,000 gallons / 1000 gallons per hour = 240 h",1.3464950840007077,78,192,1608.4768212992242,156.1459492088848,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,3,gsm8k-filter-308,150,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Sally has $10 left after spending $20, so Sally has $10 left after spending $20 less than $20, which is $10. The parallel block shows that Sally has $10 left after spending $20 less than $20, which is $10. The parallel block also shows that Sally has $10 left after spending $20 less than $20, which is $10.
+
+This parallel block demonstrates two approaches to finding Sally's current amount: one by directly applying the given information and the other by considering the opposite scenario.
+
+First ap",5.151718541999799,72,512,1431.187463200589,101.7576775559076,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,40,4,gsm8k-filter-1110,828,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, to find the land price per acre, multiply the land price per acre by the number of acres: $1,863 per acre × 4 acres = $7,492. Now, to find the land price per lot, divide the land price per acre by the number of lots: $7,492 / 9 lots = $866.56 per lot.",0.9894582500000979,76,86,1260.133232877875,105.55470917452547,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,5,gsm8k-filter-3666,352,176,0,0,0,0,0,0.0,-1.0,-1.0,1,"Tom's initial weight is 80 kg per hand, so the total weight he can hold is 80 kg per hand × 2 hands = 160 kg. After training, he doubles this to 160 kg, and then adds an extra 10% to the total weight. The additional weight is 160 kg × 10% = 16 kg. The total weight is 160 kg + 16 kg = 176 kg.
+
+Final Answer: 176",1.204760124999666,87,113,1346.0581314326973,111.09057519359412,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,6,gsm8k-filter-637,15,15,1,0,0,0,0,0.0,1.0,1.0,1,"Liza reads 20 pages in an hour, so in 3 hours, Liza reads 20 pages/hour × 3 hours = 60 pages. Suzie reads 15 pages in an hour, so in 3 hours, Suzie reads 15 pages/hour × 3 hours = 45 pages. The difference in the number of pages read by Liza and Suzie is 60 pages - 45 pages = 15 pages.
+
+Final Answer: 15",1.089114375000463,69,110,1204.8990566933364,120.91880709597793,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,7,gsm8k-filter-295,126,,0,0,0,0,0,0.0,-1.0,-1.0,1,"James's rainwater barrel can hold 4 inches of rain, so the total rainwater collected is 4 inches * 15 gallons/inch = 60 gallons.
+The total rainwater collected is 60 gallons.
+The total rainwater collected is 60 gallons.
+The total rainwater collected is 60 gallons.
+The total rainwater collected is 60 gallons.
+The total rainwater collected is 60 gallons.
+The total rainwater collected is 60 gallons.
+The total rainwater collected is 60 gallons.
+The total rainwater collected is 60 gallons.
+The total r",5.066465666000113,96,512,1461.6544100793415,104.92962860743967,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,40,8,gsm8k-filter-3195,67,87,0,0,0,0,0,0.0,-1.0,-1.0,1,"The green chairs are 3 times as many as the blue chairs, so the green chairs are 3 * 10 = 30. The green and blue chairs combined are 10 + 30 = 40. Subtracting the 13 from the combined count, the white chairs are 40 - 13 = 27. The total number of chairs in the classroom is 10 + 30 + 27 = 87.
+
+Final Answer: 87",1.204754082999898,94,109,1387.1450581655565,108.70336666580741,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,9,gsm8k-filter-6704,100,100,1,0,0,0,0,0.0,1.0,1.0,1,"Andrew's workday is 8 hours long. He has 2 3-hour appointments, so the total time for the appointments is 2 * 3 = 6 hours. Subtracting the appointments from the workday, the time Andrew spends on permit applications is 8 - 6 = 2 hours. With 50 applications per hour, the total number of permit applications Andrew stamps is 2 * 50 = 100.
+
+Final Answer: 100",1.096878082999865,77,101,1228.980816899424,110.73981598002274,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,10,gsm8k-filter-6263,90,90,1,0,0,0,0,0.0,1.0,1.0,1,"Viviana has 20 Vanilla chips. Susana has 25 chocolate chips. Viviana has five more chocolate chips than Susana, so Susana has 25 - 5 = 20 chocolate chips. The total number of chips Susana has is Susana's chocolate chips + Viviana's chocolate chips = 20 + 25 = 45 chocolate chips. The total number of chips Susana has is Susana's vanilla chips + Viviana's vanilla chips = 25 + 20 = 45 vanilla chips. Together, Susana has 45 chocolate chips + 45 vanilla chips = 90 chips. The parallel block shows Vivia",2.0133211669999582,86,194,1454.5054787223414,106.60061584077607,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,11,gsm8k-filter-6290,4200,,0,0,0,0,0,0.0,-1.0,-1.0,1,"The friends raised $4,000. The family raised $1,200. The remaining funds are $1,000. The president has $1,000.",0.5471760830005223,104,42,1291.442177690795,123.48640362941256,0.402419664,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,12,gsm8k-filter-176,150,150,1,0,0,0,0,0.0,1.0,1.0,1,"First, to find the number of books Janine read last month, I need to consider the books she read last month and this month. Last month, she read 5 books. This month, she read twice as many books, so this month she read 2 * 5 = 10 books. Now, to find the total books read in two months, I can consider the books read last month and this month, which is 5 + 10 = 15 books. Each book has 10 pages, so the total pages Janine read in two months is 15 * 10 = 150 pages.
+
+Final Answer: 150",1.4932217909999963,69,142,1103.8359081617457,108.52830582959349,0.402419664,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,13,gsm8k-filter-7292,175,175,1,0,0,0,0,0.0,1.0,1.0,1,"The monkey runs at a speed of 15 feet per second for 5 seconds, so the running distance is 15 feet per second × 5 seconds = 75 feet.
+
+The monkey then swings at a speed of 10 feet per second for 10 seconds, so the swinging distance is 10 feet per second × 10 seconds = 100 feet.
+
+The total distance the monkey travels is the sum of the running distance and the swinging distance, which is 75 feet + 100 feet = 175 feet.
+
+Final Answer: 175",1.431184874999417,126,130,1616.8468668217074,105.68068216071579,0.424587952,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,14,gsm8k-filter-5146,120,56,0,0,0,0,0,0.0,-1.0,-1.0,1,"Mike throws out a total of 20 + (2*2) = 26 seeds. He throws out another 30 seeds. Therefore, Mike starts with 26 + 30 = 56 seeds.
+
+Final Answer: 56",0.6793857499997102,123,55,1503.0894353755775,114.94515121452567,0.424587952,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,15,gsm8k-filter-6595,60,60,1,0,0,0,0,0.0,1.0,1.0,1,"The bus journey is 15 minutes + 25 minutes = 40 minutes. The walk from the bus stop to his house is half the bus journey, so the walk is 40 minutes / 2 = 20 minutes. The total time Harry spent traveling is 40 minutes + 20 minutes = 60 minutes.
+
+Final Answer: 60",0.9102842920001422,101,81,1235.6957058059959,114.63886393616859,0.424587952,stop
+parallel-r1-mini-m3-20260822,sequential_sft,40,16,gsm8k-filter-5296,88,8,0,0,0,0,0,0.0,-1.0,-1.0,1,"John's bridge needs to support 6 cans of soda. Each can weighs 2 ounces empty, so each empty can weighs 2 ounces. With 2 additional empty cans, the total weight of the empty cans is 2 ounces. Therefore, the bridge needs to hold up 6 cans of soda plus the weight of the empty cans. The equation is 6 + 2 = 8 ounces. Thus, the bridge needs to hold up 8 ounces of weight.
+
+Final Answer: 8",1.1400219589995686,89,102,1473.656323473706,106.10951089712592,0.424587952,stop
+parallel-r1-mini-m3-20260822,sequential_sft,60,1,gsm8k-filter-4298,10,8,0,0,0,0,0,0.0,-1.0,-1.0,1,"Jack has 8 + 13 = 13 notebooks. He gives 5 notebooks to Paula and 6 notebooks to Mike, so 13 - 5 - 6 = 8 notebooks left.
+
+Now, with 8 notebooks left, Jack has 8 notebooks left.
+
+Final Answer: 8",0.5558958749998055,74,65,1042.2149885319411,157.09781498973862,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,60,2,gsm8k-filter-6559,10,,0,0,0,0,0,0.0,-1.0,-1.0,1,"To find how many days of rain the sewers can handle before they overflow, we need to determine how many gallons of runoff can be handled in one day.
+
+First, we need to calculate the daily runoff. Since each hour of rain produces 1000 gallons of runoff, the daily runoff is 1000 gallons per hour × 1 day = 1000 gallons per day.
+
+Now, we can calculate the daily runoff using the total capacity of the sewers.
+
+One way to calculate the daily runoff is to divide the total capacity by the daily runoff.
+
+",5.377320707999388,78,512,1503.8729645264132,97.44172261216995,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,3,gsm8k-filter-308,150,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Sally has $60 and Jolly has $50.
+
+Now, to find the total, we can add Sally's and Jolly's amounts directly.
+
+First, Sally has $60 and $20 less than $80, so Sally has $60 and $60.
+
+Both Sally and Jolly have $50 and $20 more than $70, so Sally has $50 and $50.
+
+Both Sally and Jolly have $70 and $50 more than $70, so Sally has $70 and $20.
+
+Both Sally and Jolly have $70 and $50.
+
+Now, we can add Sally's and Jolly's amounts directly.
+
+First, Sally has $50 and $50.
+
+Both Sally and Jolly have $70 and $",5.382872249999309,72,512,1138.8027880154316,98.40136854148226,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,4,gsm8k-filter-1110,828,8076,0,0,0,0,0,0.0,-1.0,-1.0,1,"The developer bought land at $1,863 per acre. He purchased 4 acres, so the land cost $1,863 per acre. To find the cost of the land, we multiply the price per acre by the number of acres.
+
+First, we calculate the land cost: 4 acres × $1,863 per acre = $7,268.
+Both methods confirm that the land cost $7,268.
+
+Now, the developer wants to break even, meaning he wants to sell the land for $7,268. To find the selling price per lot, we divide the cost of the land by the number of lots.
+
+First, we calcul",3.043190874999709,76,291,1234.4350530722443,102.12148316680089,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,60,5,gsm8k-filter-3666,352,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Tom doubles his initial ability to lift 80 kg per hand, so he can lift 80 kg per hand. Now, he wants to increase this to 100% of his initial ability, so he can lift 100 kg per hand.
+
+Now, he wants to increase this to 100% of his initial ability, so he can lift 100 kg per hand.
+
+Now, he wants to increase this to 100% of his initial ability, so he can lift 100 kg per hand.
+
+Now, he wants to increase this to 100% of his initial ability, so he can lift 100 kg per hand.
+
+Now, he wants to increase thi",5.311625458999515,87,512,1332.0684705208073,100.05296342701223,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,6,gsm8k-filter-637,15,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Liza reads 20 pages in an hour, and Suzie reads 15 pages in an hour. To find how many pages Suzie reads in 3 hours, we need to calculate the total number of pages Suzie reads in 3 hours.
+
+One way to calculate Suzie's total pages in 3 hours is to multiply the number of pages Suzie reads in one hour by the number of hours.
+
+Now, let's calculate Suzie's total pages in 3 hours.
+
+One way to calculate Liza's total pages in 3 hours is to multiply the number of pages Liza reads in one hour by the number",5.29341312500037,69,512,1081.3436870773664,100.72037856692576,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,7,gsm8k-filter-295,126,,0,0,0,0,0,0.0,-1.0,-1.0,1,"James collects rainwater from the barrel in inches. He collects 4 inches on Monday and 3 inches on Tuesday. To find the total rainwater collected, we can add the inches directly.
+
+Now, let's calculate the total rainwater collected.
+
+One way to calculate the total rainwater collected is to add the inches directly.
+
+Now, let's calculate the total rainwater collected.
+
+One way to calculate the total rainwater collected is to add the inches directly.
+
+One way to calculate the total rainwater collect",5.269929375000174,96,512,1426.9505443990251,100.88831968433729,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,8,gsm8k-filter-3195,67,87,0,0,0,0,0,0.0,-1.0,-1.0,1,"The green chairs are 3 times as many as the blue chairs, so 3 × 10 = 30 green chairs. The green and blue chairs combined are 10 + 30 = 40 chairs. There are 13 fewer white chairs than the green and blue chairs combined, so 40 - 13 = 27 white chairs.
+
+The total number of chairs is 10 + 30 + 27 = 87 chairs.
+
+Final Answer: 87",1.1959408749999056,94,109,1444.2855184102602,109.89245952144648,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,60,9,gsm8k-filter-6704,100,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Andrew spends 2 hours on appointments and 8 hours on work, so he spends 2 hours + 8 hours = 10 hours on his workday.
+
+One way to find the number of permits he stamps is to calculate the number of permits per hour and multiply it by the total hours.
+
+One way to find the number of permits he stamps is to calculate the number of permits per hour and multiply it by the total hours.
+
+One way to find the number of permits he stamps is to calculate the number of permits per hour and multiply it by the ",5.355653082999197,77,512,1156.6236161748047,99.13056492515098,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,10,gsm8k-filter-6263,90,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Viviana has 20 chocolate chips and Susana has 3/4 chocolate chips, so Susana has 3/4 × 20 = 30 chocolate chips. Susana has 25 chocolate chips and Viviana has 20 Vanilla chips, so Susana has 25 chocolate chips + 20 Vanilla chips = 45 chocolate chips. The total number of chips Susana has is 45 chocolate chips + 30 chocolate chips = 75 chocolate chips. The total number of chips Viviana has is 20 chocolate chips + 45 chocolate chips = 65 chocolate chips. The total number of chips Susana has is 45 ch",5.209738790999836,86,512,1322.436904291301,102.36974548161866,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,11,gsm8k-filter-6290,4200,,0,0,0,0,0,0.0,-1.0,-1.0,1,"The friends raised $4,000.
+
+The family raised $3,600.
+
+The remaining funds are $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The president has $1,400.
+
+The pre",5.225521290999495,104,512,1373.5273574662351,102.0868765799732,0.402288592,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,12,gsm8k-filter-176,150,140,0,0,0,0,0,0.0,-1.0,-1.0,1,"Janine read 5 books last month and this month, she read twice as many books, so this month, she read 5 books + 2 books = 7 books.
+
+Now, for two months, she read 7 books last month and 7 books this month, so in two months, she read 7 books + 7 books = 14 books.
+
+Now, for each book has 10 pages, so in two months, she read 14 books * 10 pages = 140 pages.
+
+Final Answer: 140",1.2613849169993046,69,119,1147.6393632140155,110.5266065805168,0.402288592,stop
+parallel-r1-mini-m3-20260822,sequential_sft,60,13,gsm8k-filter-7292,175,175,1,0,0,0,0,0.0,1.0,1.0,1,"The monkey runs at a speed of 15 feet per second for 5 seconds, so the running distance is 15 feet per second × 5 seconds = 75 feet.
+
+The monkey swings at a speed of 10 feet per second for 10 seconds, so the swinging distance is 10 feet per second × 10 seconds = 100 feet.
+
+The total distance the monkey travels is the sum of the running distance and the swinging distance: 75 feet + 100 feet = 175 feet.
+
+Final Answer: 175",1.3658681249999063,126,124,1529.2205464591038,107.04996308826087,0.424587952,stop
+parallel-r1-mini-m3-20260822,sequential_sft,60,14,gsm8k-filter-5146,120,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Mike throws out a total of 20 + 20 = 40 seeds. He throws out another 30 seeds. He has 30 seeds left. To find the total number of seeds, we can use the equation 40 + 30 = 70 seeds.
+
+Now, let's consider the number of seeds thrown out.
+
+The parallel block shows that the number of seeds thrown out can be calculated using the equation 30 + 30 = 60 seeds.
+
+The parallel block shows that the number of seeds thrown out can be calculated using the equation 30 + 30 = 60 seeds.
+
+The parallel block shows tha",5.20225549999941,123,512,1477.7474304176858,102.50218356577538,0.424587952,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,15,gsm8k-filter-6595,60,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Harry has been on the bus for 15 minutes + 25 minutes = 40 minutes. The bus journey takes half the time of the bus journey, so the bus journey is 40 minutes / 2 = 20 minutes. The total time Harry has spent traveling is 40 minutes + 20 minutes = 60 minutes.
+
+Now, let's consider the total journey time.
+
+The bus journey takes 40 minutes, and the walk from the bus stop to his house takes half the bus journey, so the walk takes 20 minutes. The total journey time is 40 minutes + 20 minutes = 60 minute",5.080052667000018,101,512,1251.874077188901,105.07262734924485,0.424587952,length
+parallel-r1-mini-m3-20260822,sequential_sft,60,16,gsm8k-filter-5296,88,,0,0,0,0,0,0.0,-1.0,-1.0,1,"John needs to support 6 cans of soda. Each can weighs 2 ounces empty, so the empty cans weigh 6 ounces. Now, he adds 2 more empty cans, so the total weight of the empty cans is 6 ounces + 2 ounces = 8 ounces. He needs to support 6 cans of soda, and each can weighs 2 ounces empty, so the empty cans weigh 6 ounces + 2 ounces = 8 ounces. Now, the bridge needs to hold up the total weight of the empty cans, which is 8 ounces.
+
+One way to find the total weight is to add the weight of the empty cans to",5.087868124999659,89,512,1375.3555236112095,104.53312116375116,0.424587952,length
+parallel-r1-mini-m3-20260822,sequential_sft,80,1,gsm8k-filter-4298,10,,0,0,0,0,0,0.0,-1.0,-1.0,1,"Jack has 8 + 13 = 21 notebooks. He gives 5 to Paula and 6 to Mike, so 21 - 5 - 6 = 10 notebooks left.
+
+First, I need to find the total number of notebooks Jack has. He has 13 more notebooks than Gerald, and Gerald has 8. So, Jack has 13 + 8 = 21 notebooks. Then, he gives 5 to Paula and 6 to Mike, so 21 - 5 - 6 = 10 notebooks left.
+
+The parallel block shows that Jack has 10 notebooks left.
+
+First, I need to find the total number of notebooks Jack has. He has 13 + 8 = 21 notebooks. Then, he gives ",4.9183627909997085,74,512,1097.1299687882802,107.18090708259132,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,80,2,gsm8k-filter-6559,10,1,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the daily runoff. One way to calculate this is to multiply the daily run-off by the number of hours in a day: 1000 * 24 = 240,000. This shows that the sewers can handle 240,000 gallons of runoff per day.
+
+Now, to find how many days of rain can handle 240,000 gallons of runoff, I need to divide the total runoff by the daily runoff: 240,000 / 240,000 = 1. This shows that the sewers can handle 1 day of rain before they overflow.
+
+Final Answer: 1",1.3109622080000918,78,151,1058.1215017020054,131.84798665486178,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,3,gsm8k-filter-308,150,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, Sally has $20 less than $20, so Sally has $20. Sally has $20, and Sally has $20, so Sally has $40. Sally has $40, and Sally has $40, so Sally has $80. Sally has $80, and Sally has $80, so Sally has $160. Sally has $160, and Sally has $160, so Sally has $320. Sally has $320, and Sally has $320, so Sally has $640. Sally has $640, and Sally has $640, so Sally has $1280. Sally has $1280, and Sally has $1280, so Sally has $2560. Sally has $2560, and Sally has $2560, so Sally has $5120. Sally h",5.081973875000585,72,512,1222.0374079286553,103.88474940684073,0.39944852,length
+parallel-r1-mini-m3-20260822,sequential_sft,80,4,gsm8k-filter-1110,828,9403,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the total cost of the land. There are 4 acres, each at $1,863 per acre, so the land cost is 4 * 1,863 = $7,292. Now, I need to find the cost per lot by dividing the land cost by the number of lots. There are 9 lots, so the lot cost is $7,292 / 9 = $8,403. Finally, I can find the selling price per lot by dividing the lot cost by the number of lots. So, the selling price per lot is $8,403 / 9 = $9,403.
+
+Final Answer: 9403",1.6699747080001544,76,156,1192.0812988187736,105.55303401833774,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,5,gsm8k-filter-3666,352,336,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find how many handles per hand he can lift after doubling the initial number.
+
+One way to approach this is to directly multiply the initial number by 2: 80 * 2 = 160.
+This parallel block shows that the initial number of handles is 160.
+
+Now, I need to find how many handles he can lift after an extra 10% increase.
+
+One way to calculate this is to find 10% of the initial number and then add that to the initial number: 160 * 0.10 = 16.
+This parallel block demonstrates that the incr",2.360309542000323,87,234,1342.9794452798003,108.15487778501327,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,6,gsm8k-filter-637,15,0,0,0,0,0,0,0.0,-1.0,-1.0,1,"Liza reads 20 pages in an hour, and Suzie reads 15 pages in an hour. To find how many pages each reads in 3 hours, I can use different strategies.
+
+One way is to find the total for 3 hours by multiplying the individual rates: 20 * 3 = 60. Then, to find the total for 3 hours, I can multiply the individual rates: 15 * 3 = 3 * 3 = 9. Then, to find the difference, I can subtract the total for Suzie from the total for Liza: 60 - 9 = 51.
+The parallel block shows that Liza reads 51 pages in 3 hours, wh",3.6929458750000776,69,366,1179.6115125423441,104.09723097534186,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,7,gsm8k-filter-295,126,126,1,0,0,0,0,0.0,1.0,1.0,1,"First, I need to find the total rainfall in inches. One way to calculate this is to add the inches on Monday and Tuesday directly: 4 + 3 = 7 inches. Now, with the total rainfall, I can find the total gallons by multiplying the inches by the gallons per inch: 7 * 15 = 105 gallons. Finally, to find the total money made, I can multiply the total gallons by the price per gallon: 105 * 1.2 = $126.
+
+Final Answer: 126",1.211846707999939,96,118,1480.1937357925494,116.11250895918376,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,8,gsm8k-filter-3195,67,67,1,0,0,0,0,0.0,1.0,1.0,1,"First, I need to find the number of green chairs. There are 3 times as many green chairs as blue, so 3 * 10 = 30. Then, I need to find the number of white chairs. The total number of blue and green chairs is 10 + 30 = 40, so 13 fewer white chairs than that is 40 - 13 = 27. The total number of chairs is 10 + 30 + 27 = 67.
+
+Final Answer: 67",1.3275407500004803,94,120,1469.4072153432094,105.75309314380074,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,9,gsm8k-filter-6704,100,250,0,0,0,0,0,0.0,-1.0,-1.0,1,"Andrew has 2 3-hour appointments, so he spends 2 * 3 = 6 hours on appointments. He has 8 - 6 = 2 hours left for permit stamping. He can stamp 50 applications per hour, so he stamps 50 * 5 = 250 applications. The parallel block shows that the total number of permits is 250.
+
+Now, let's consider the total time spent on the permit stamping. The parallel block shows that the total time is 2 * 3 = 6 hours.
+
+The parallel block demonstrates that the total number of permits is 250, and the total time is",1.7320653329998095,77,169,1173.0153098859673,109.9940973326943,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,10,gsm8k-filter-6263,90,50,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the number of chocolate chips and vanilla chips for Susana. Susana has 3/4 of Viviana's chocolate chips, so Susana has 3/4 * 20 = 15 chocolate chips. Then, Viviana has 20 chocolate chips and Susana has 25 chocolate chips, so Susana has 25 + 20 = 45 chocolate chips. Now, I can find the total number of chips for Susana and Viviana by adding their individual amounts: Susana has 45 chocolate chips and 15 chocolate chips, so Susana has 45 + 15 = 50 chocolate chips. The total num",2.444441665999875,86,239,1288.7040534404732,105.88804543349832,0.39944852,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,11,gsm8k-filter-6290,4200,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the total amount raised from friends and family. I can calculate this by multiplying the initial amount by the individual contributions: 40% of 10,000 = 0.40 * 10,000 = 4,000. Then, I can find the remaining amount by subtracting the individual contributions from the initial amount: 10,000 - 4,000 = 6,000. Finally, I can find the savings by subtracting the initial amount from the remaining amount: 6,000 - 10,000 = 6,000.
+
+The parallel block shows that the remaining amount is",5.113010209000095,104,512,1314.387748337132,104.51995649564631,0.402354128,length
+parallel-r1-mini-m3-20260822,sequential_sft,80,12,gsm8k-filter-176,150,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the number of books Janine read last month and this month. She read 5 books last month and twice that last this month, so 5 * 2 = 10 books this month.
+
+Now, for this month, she read twice as many books as last month, so 5 * 2 = 10 books this month.
+
+This parallel block shows that for this month, she read 5 * 2 = 10 books, and for last month, she read 5 books. This parallel block demonstrates that for this month, she read 5 * 2 = 10 books, and for last month, she read 5 book",5.134374792000017,69,512,1083.8781575272499,103.53978406241248,0.402354128,length
+parallel-r1-mini-m3-20260822,sequential_sft,80,13,gsm8k-filter-7292,175,,0,0,0,0,0,0.0,-1.0,-1.0,1,"The monkey starts running from the branch and then swings from the branch to the next one, so the total swing distance is 5 seconds * 10 feet/second = 50 feet. Then, it adds 10 seconds * 15 feet/second = 150 feet to the swing distance, so the total distance is 50 feet + 150 feet = 200 feet.
+
+The parallel block shows that the total distance is 50 + 150 = 200 feet.
+
+The parallel block shows that the total distance is 50 + 150 = 200 feet.
+
+The parallel block shows that the total distance is 50 + 15",5.157051500000307,126,512,1643.5809846735078,103.73255182540709,0.424391344,length
+parallel-r1-mini-m3-20260822,sequential_sft,80,14,gsm8k-filter-5146,120,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the total number of seeds he has thrown out. He starts with 20 seeds and throws 20 to the left and 20 to the right, so 20 + 20 = 40 seeds. Then, he throws 30 more for the last group, so 40 + 30 = 70 seeds. Finally, he has 30 seeds left to feed the last group, so 70 - 30 = 40 seeds. The parallel block shows that the total number of seeds is 40, and since the total number of seeds is 40, the number of seeds thrown out is 40, and the number of seeds thrown for the last group i",5.191820791999817,123,512,1495.3914770245792,102.80185588826184,0.424391344,length
+parallel-r1-mini-m3-20260822,sequential_sft,80,15,gsm8k-filter-6595,60,22.5,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the total journey time. The bus journey is 15 minutes, and the walk from the bus stop to his house is half of the bus journey, so 7.5 minutes.
+
+Now, I can find the total journey time by adding the bus journey time and the walk time directly: 15 + 7.5 = 22.5 minutes.
+
+Both methods confirm that the total journey time is 22.5 minutes, so the total time spent traveling is 22.5 minutes.
+
+Final Answer: 22.5",1.346136457999819,101,120,1220.2384447439988,105.97150536607975,0.424391344,stop
+parallel-r1-mini-m3-20260822,sequential_sft,80,16,gsm8k-filter-5296,88,,0,0,0,0,0,0.0,-1.0,-1.0,1,"First, I need to find the total weight of the empty cans. There are 6 cans of soda, each with 2 ounces of empty space, so the total empty weight is 6 * 2 = 12 ounces. Then, I need to find the total weight of the full cans. There are 6 cans of soda, each with 12 ounces of soda, so the total full weight is 6 * 12 = 72 ounces. The bridge needs to support 6 cans of soda, so the bridge needs to hold 72 * 6 = 432 ounces.
+
+Now, I can find the weight the bridge needs to hold by multiplying the total wei",5.182160665999618,89,512,1310.833963173344,102.56877094309104,0.424391344,length

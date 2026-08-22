@@ -1,0 +1,171 @@
+[
+  {
+    "variant": "parallel_sft",
+    "step": 1,
+    "validation_loss": 1.381
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 5,
+    "train_loss": 1.378,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.711,
+    "training_tokens_per_second": 775.22,
+    "trained_tokens": 2266,
+    "training_peak_memory_gb": 2.06
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 10,
+    "train_loss": 1.332,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.797,
+    "training_tokens_per_second": 781.175,
+    "trained_tokens": 4439,
+    "training_peak_memory_gb": 2.06
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 15,
+    "train_loss": 1.261,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.561,
+    "training_tokens_per_second": 740.979,
+    "trained_tokens": 6813,
+    "training_peak_memory_gb": 2.064
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 20,
+    "validation_loss": 1.123,
+    "train_loss": 1.121,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.83,
+    "training_tokens_per_second": 773.02,
+    "trained_tokens": 8925,
+    "training_peak_memory_gb": 2.064
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 25,
+    "train_loss": 1.112,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.643,
+    "training_tokens_per_second": 788.125,
+    "trained_tokens": 11324,
+    "training_peak_memory_gb": 2.064
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 30,
+    "train_loss": 1.119,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.885,
+    "training_tokens_per_second": 780.642,
+    "trained_tokens": 13395,
+    "training_peak_memory_gb": 2.064
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 35,
+    "train_loss": 1.036,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.75,
+    "training_tokens_per_second": 810.35,
+    "trained_tokens": 15710,
+    "training_peak_memory_gb": 2.064
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 40,
+    "validation_loss": 1.06,
+    "train_loss": 0.933,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 2.088,
+    "training_tokens_per_second": 744.459,
+    "trained_tokens": 17493,
+    "training_peak_memory_gb": 2.064
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 45,
+    "train_loss": 1.065,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.71,
+    "training_tokens_per_second": 744.392,
+    "trained_tokens": 19669,
+    "training_peak_memory_gb": 2.064
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 50,
+    "train_loss": 1.143,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.61,
+    "training_tokens_per_second": 776.542,
+    "trained_tokens": 22081,
+    "training_peak_memory_gb": 2.131
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 55,
+    "train_loss": 0.855,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.608,
+    "training_tokens_per_second": 771.59,
+    "trained_tokens": 24480,
+    "training_peak_memory_gb": 2.131
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 60,
+    "validation_loss": 1.073,
+    "train_loss": 0.967,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.555,
+    "training_tokens_per_second": 777.402,
+    "trained_tokens": 26980,
+    "training_peak_memory_gb": 2.131
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 65,
+    "train_loss": 1.043,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.756,
+    "training_tokens_per_second": 745.547,
+    "trained_tokens": 29103,
+    "training_peak_memory_gb": 2.131
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 70,
+    "train_loss": 1.063,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.556,
+    "training_tokens_per_second": 724.911,
+    "trained_tokens": 31433,
+    "training_peak_memory_gb": 2.131
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 75,
+    "train_loss": 0.957,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.783,
+    "training_tokens_per_second": 716.714,
+    "trained_tokens": 33443,
+    "training_peak_memory_gb": 2.131
+  },
+  {
+    "variant": "parallel_sft",
+    "step": 80,
+    "validation_loss": 1.042,
+    "train_loss": 1.091,
+    "learning_rate": 0.0001,
+    "iterations_per_second": 1.193,
+    "training_tokens_per_second": 680.226,
+    "trained_tokens": 36294,
+    "training_peak_memory_gb": 2.132
+  }
+]

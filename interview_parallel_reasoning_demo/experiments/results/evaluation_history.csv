@@ -1,0 +1,10 @@
+experiment_id,source_type,variant,step,model,test_samples,exact_match,parallel_usage_rate,valid_parallel_structure_rate,average_path_count,average_branch_diversity,average_accuracy_reward,average_alternating_parallel_reward,average_latency_seconds,average_output_tokens,average_generation_tokens_per_second,peak_memory_gb
+parallel-r1-mini-m3-20260822,local_real_run,base,0,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.1875,0.0,0.0,0.0,0.0,-0.625,-0.625,1.6976622629375129,240.5625,162.6646798803482,0.401011178
+parallel-r1-mini-m3-20260822,local_real_run,parallel_sft,20,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.0625,0.5625,0.0625,3.6875,0.13516769174968912,-0.875,-0.875,4.672170210937338,378.3125,98.59253745487196,0.424489648
+parallel-r1-mini-m3-20260822,local_real_run,parallel_sft,40,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.25,0.75,0.1875,1.625,0.14494488753999624,-0.5,-0.5,5.079633513062561,394.75,82.87841822920628,0.424391344
+parallel-r1-mini-m3-20260822,local_real_run,parallel_sft,60,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.0,0.8125,0.0,2.875,0.11004859673337934,-1.0,-1.0,6.726834614624863,512.0,81.51428072433586,0.424391344
+parallel-r1-mini-m3-20260822,local_real_run,parallel_sft,80,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.0625,0.875,0.375,3.625,0.22561113012029296,-0.875,-0.8625,5.717127288999791,470.375,86.58975189288553,0.424391344
+parallel-r1-mini-m3-20260822,local_real_run,sequential_sft,20,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.125,0.0,0.0,0.0,0.0,-0.75,-0.75,2.2358752422499037,262.5,129.89964414800244,0.42445688
+parallel-r1-mini-m3-20260822,local_real_run,sequential_sft,40,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.4375,0.0,0.0,0.0,0.0,-0.125,-0.125,1.6122097473749477,158.0,116.1904830225183,0.424587952
+parallel-r1-mini-m3-20260822,local_real_run,sequential_sft,60,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.0625,0.0,0.0,0.0,0.0,-0.875,-0.875,4.076158190062188,396.25,106.24301245276284,0.424587952
+parallel-r1-mini-m3-20260822,local_real_run,sequential_sft,80,mlx-community/Qwen2.5-0.5B-Instruct-4bit,16,0.125,0.0,0.0,0.0,0.0,-0.75,-0.75,3.304686117062545,328.5625,107.6000597108164,0.424391344

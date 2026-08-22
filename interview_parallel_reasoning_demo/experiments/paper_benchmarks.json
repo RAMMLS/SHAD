@@ -1,0 +1,30 @@
+{
+  "parallel_r1": {
+    "source_type": "paper_reported",
+    "source_url": "https://arxiv.org/html/2509.07980v2",
+    "model": "Qwen3-4B-Base",
+    "rows": [
+      {"method": "Qwen3-4B-Base", "parallel_ratio_percent": 0.0, "aime25_mean16_percent": 1.3, "aime24_mean16_percent": 2.9, "amc23_mean16_percent": 8.1, "math_mean1_percent": 13.9, "average_percent": 6.6},
+      {"method": "Parallel-SFT-Seen", "parallel_ratio_percent": 95.6, "aime25_mean16_percent": 8.0, "aime24_mean16_percent": 10.6, "amc23_mean16_percent": 48.9, "math_mean1_percent": 76.6, "average_percent": 36.0},
+      {"method": "Parallel-SFT-Unseen", "parallel_ratio_percent": 95.6, "aime25_mean16_percent": 5.2, "aime24_mean16_percent": 8.5, "amc23_mean16_percent": 41.7, "math_mean1_percent": 71.5, "average_percent": 31.7},
+      {"method": "GRPO (DAPO)", "parallel_ratio_percent": 0.0, "aime25_mean16_percent": 14.8, "aime24_mean16_percent": 18.5, "amc23_mean16_percent": 63.6, "math_mean1_percent": 83.5, "average_percent": 45.1},
+      {"method": "Parallel-R1-Seen", "parallel_ratio_percent": 27.3, "aime25_mean16_percent": 19.2, "aime24_mean16_percent": 19.4, "amc23_mean16_percent": 70.5, "math_mean1_percent": 86.7, "average_percent": 48.9},
+      {"method": "Parallel-R1-Unseen (S1)", "parallel_ratio_percent": 13.6, "aime25_mean16_percent": 17.7, "aime24_mean16_percent": 18.3, "amc23_mean16_percent": 69.7, "math_mean1_percent": 82.6, "average_percent": 47.1},
+      {"method": "Parallel-R1-Unseen (S2)", "parallel_ratio_percent": 63.0, "aime25_mean16_percent": 19.0, "aime24_mean16_percent": 16.3, "amc23_mean16_percent": 67.5, "math_mean1_percent": 84.5, "average_percent": 46.8}
+    ]
+  },
+  "apr": {
+    "source_type": "paper_reported",
+    "source_url": "https://arxiv.org/html/2504.15466v2",
+    "model": "Llama2 architecture, 228M non-embedding parameters",
+    "equal_budget": [
+      {"constraint": "Контекст 4k", "baseline": "SoS+", "baseline_accuracy_percent": 60.0, "apr_accuracy_percent": 83.4},
+      {"constraint": "Всего 20k токенов", "baseline": "SoS+ cons@7", "baseline_accuracy_percent": 66.6, "apr_accuracy_percent": 80.1},
+      {"constraint": "Задержка около 5000 мс", "baseline": "SoS+", "baseline_accuracy_percent": 57.3, "apr_accuracy_percent": 75.2}
+    ],
+    "before_after_rl": [
+      {"stage": "До RL", "accuracy_percent": 75.5, "average_sequence_tokens": 1471, "average_child_threads": 6.1},
+      {"stage": "После RL", "accuracy_percent": 83.4, "average_sequence_tokens": 1796, "average_child_threads": 8.2}
+    ]
+  }
+}

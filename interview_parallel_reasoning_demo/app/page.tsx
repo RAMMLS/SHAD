@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { ParallelDemo } from "./parallel-demo";
+import { Experience } from "./experience";
 
 export const metadata: Metadata = {
-  title: "Parallel-R1 — живая схема выполнения",
+  title: "Parallel-R1 — визуализация и метрики",
   description:
-    "Интерактивная визуализация ветвления, параллельных путей, объединения и структурной маски внимания в Parallel-R1.",
+    "Интерактивная схема Parallel-R1 и дашборд реального уменьшенного эксперимента обучения.",
 };
 
 export default function Home() {
-  return <ParallelDemo />;
+  return <Experience />;
 }

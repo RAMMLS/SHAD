@@ -38,3 +38,8 @@ yarn-error.log*
 /.wrangler/
 /outputs/
 /work/
+/.venv-experiment/
+/experiments/cache/
+/experiments/checkpoints/
+/experiments/runs/
+/experiments/tmp/

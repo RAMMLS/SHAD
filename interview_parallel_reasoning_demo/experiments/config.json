@@ -1,0 +1,23 @@
+{
+  "experiment_id": "parallel-r1-mini-m3-20260822",
+  "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+  "dataset_url": "https://huggingface.co/datasets/Parallel-R1/parallel-r1-cold-start-filter/resolve/main/Deepseek-Qwen-3-8B-GSM8k-Parallel-data.filtered.json",
+  "dataset_page": "https://huggingface.co/datasets/Parallel-R1/parallel-r1-cold-start-filter",
+  "seed": 42,
+  "train_samples": 128,
+  "valid_samples": 16,
+  "test_samples": 16,
+  "max_seq_length": 768,
+  "generation_max_tokens": 512,
+  "training": {
+    "iters": 80,
+    "batch_size": 1,
+    "grad_accumulation_steps": 4,
+    "learning_rate": 0.0001,
+    "num_layers": 8,
+    "steps_per_report": 5,
+    "steps_per_eval": 20,
+    "save_every": 20,
+    "val_batches": 8
+  }
+}

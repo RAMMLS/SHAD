@@ -3,9 +3,9 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://parallel-r1-visualization.gravitynode2.chatgpt.site"),
-  title: "Parallel-R1 — живая схема выполнения",
+  title: "Parallel-R1 — визуализация и метрики",
   description:
-    "Детерминированная интерактивная демонстрация параллельного ризонинга для собеседования в ШАД.",
+    "Интерактивная схема Parallel-R1 и дашборд реального уменьшенного эксперимента обучения.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
