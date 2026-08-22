@@ -43,13 +43,13 @@ type MetricKey =
 
 const COLORS = { sequential_sft: "#f0795e", parallel_sft: "#7888ff" };
 const VARIANT_LABELS = { base: "База", sequential_sft: "Последовательное SFT", parallel_sft: "Параллельное SFT" };
-const METRICS: Record<MetricKey, { label: string; source: "train" | "eval"; digits: number; percent?: boolean; unit?: string }> = {
-  train_loss: { label: "ошибка обучения", source: "train", digits: 2 },
-  validation_loss: { label: "ошибка проверки", source: "train", digits: 2 },
-  exact_match: { label: "точность", source: "eval", digits: 0, percent: true },
-  valid_parallel_structure_rate: { label: "валидный формат", source: "eval", digits: 0, percent: true },
-  average_latency_seconds: { label: "задержка", source: "eval", digits: 2, unit: " с" },
-  average_generation_tokens_per_second: { label: "скорость", source: "eval", digits: 1, unit: " ток/с" },
+const METRICS: Record<MetricKey, { label: string; axisLabel: string; source: "train" | "eval"; digits: number; percent?: boolean; unit?: string }> = {
+  train_loss: { label: "ошибка обучения", axisLabel: "ошибка, без единиц", source: "train", digits: 2 },
+  validation_loss: { label: "ошибка проверки", axisLabel: "ошибка, без единиц", source: "train", digits: 2 },
+  exact_match: { label: "точность", axisLabel: "точность, %", source: "eval", digits: 0, percent: true },
+  valid_parallel_structure_rate: { label: "валидный формат", axisLabel: "валидный формат, %", source: "eval", digits: 0, percent: true },
+  average_latency_seconds: { label: "задержка", axisLabel: "задержка, с", source: "eval", digits: 2, unit: " с" },
+  average_generation_tokens_per_second: { label: "скорость", axisLabel: "скорость, токенов/с", source: "eval", digits: 1, unit: " ток/с" },
 };
 
 function number(value: unknown) {
@@ -153,10 +153,26 @@ export function Dashboard() {
         </div>
         <div className="history-chart" aria-label={`График: ${METRICS[metric].label}`}>
           <ResponsiveContainer width="100%" height="100%">
-            <LineChart data={history} margin={{ top: 16, right: 20, bottom: 2, left: -16 }}>
+            <LineChart data={history} margin={{ top: 16, right: 20, bottom: 14, left: 12 }}>
               <CartesianGrid stroke="#555650" strokeDasharray="2 7" vertical={false} />
-              <XAxis dataKey="step" stroke="#9c9c94" tickLine={false} axisLine={false} tick={{ fontSize: 10 }} />
-              <YAxis stroke="#9c9c94" tickLine={false} axisLine={false} tick={{ fontSize: 10 }} tickFormatter={(value) => formatted(value, metric)} />
+              <XAxis
+                dataKey="step"
+                height={42}
+                stroke="#9c9c94"
+                tickLine={false}
+                axisLine={false}
+                tick={{ fontSize: 10 }}
+                label={{ value: "шаг обучения, №", position: "insideBottom", offset: -5, fill: "#9c9c94", fontSize: 9 }}
+              />
+              <YAxis
+                width={72}
+                stroke="#9c9c94"
+                tickLine={false}
+                axisLine={false}
+                tick={{ fontSize: 10 }}
+                tickFormatter={(value) => formatted(value, metric)}
+                label={{ value: METRICS[metric].axisLabel, angle: -90, position: "insideLeft", offset: 0, fill: "#9c9c94", fontSize: 9 }}
+              />
               <Tooltip content={<MetricTooltip metric={metric} />} cursor={{ stroke: "#e7e4dc", strokeDasharray: "3 5" }} />
               <Line type="monotone" dataKey="sequential_sft" stroke={COLORS.sequential_sft} strokeWidth={2} dot={{ r: 2, fill: COLORS.sequential_sft }} connectNulls />
               <Line type="monotone" dataKey="parallel_sft" stroke={COLORS.parallel_sft} strokeWidth={2} dot={{ r: 2, fill: COLORS.parallel_sft }} connectNulls />
@@ -198,10 +214,29 @@ export function Dashboard() {
         <div className="section-title"><span>APR · статья №2</span><b>Countdown · 228M</b></div>
         <div className="apr-chart" aria-label="Точность APR при равном бюджете">
           <ResponsiveContainer width="100%" height="100%">
-            <BarChart data={aprBudget} layout="vertical" margin={{ top: 8, right: 18, bottom: 0, left: 26 }}>
+            <BarChart data={aprBudget} layout="vertical" margin={{ top: 8, right: 18, bottom: 14, left: 34 }}>
               <CartesianGrid stroke="#555650" strokeDasharray="2 7" horizontal={false} />
-              <XAxis type="number" domain={[0, 100]} stroke="#9c9c94" axisLine={false} tickLine={false} tickFormatter={(value) => `${value}%`} tick={{ fontSize: 9 }} />
-              <YAxis type="category" dataKey="constraint" width={116} stroke="#9c9c94" axisLine={false} tickLine={false} tick={{ fontSize: 9 }} />
+              <XAxis
+                type="number"
+                domain={[0, 100]}
+                height={42}
+                stroke="#9c9c94"
+                axisLine={false}
+                tickLine={false}
+                tickFormatter={(value) => `${value}%`}
+                tick={{ fontSize: 9 }}
+                label={{ value: "точность, %", position: "insideBottom", offset: -5, fill: "#9c9c94", fontSize: 9 }}
+              />
+              <YAxis
+                type="category"
+                dataKey="constraint"
+                width={124}
+                stroke="#9c9c94"
+                axisLine={false}
+                tickLine={false}
+                tick={{ fontSize: 9 }}
+                label={{ value: "условие бюджета", angle: -90, position: "insideLeft", offset: -28, fill: "#9c9c94", fontSize: 9 }}
+              />
               <Tooltip formatter={(value) => `${Number(value).toFixed(1)}%`} contentStyle={{ background: "#292a27", border: "1px solid #555650", fontSize: 10 }} />
               <Legend wrapperStyle={{ fontSize: 10 }} />
               <Bar name="SoS+" dataKey="baseline_accuracy_percent" fill={COLORS.sequential_sft} radius={0} />
