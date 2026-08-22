@@ -20,9 +20,14 @@ test("server-renders the Parallel-R1 visualization", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>Parallel-R1 — Live Runtime Lab<\/title>/i);
+  assert.match(html, /<title>Parallel-R1 — живая схема выполнения<\/title>/i);
   assert.match(html, /Parallel—R1/);
   assert.match(html, /Анимация параллельного рассуждения/);
+  assert.match(html, /параллельно/);
+  assert.match(html, /последовательно/);
+  assert.match(html, /схема/);
+  assert.match(html, /маска/);
+  assert.doesNotMatch(html, />parallel<|>serial<|>flow<|>mask<|>input<|>answer<|workers?/i);
   assert.doesNotMatch(html, /Building your site|Your site is taking shape|react-loading-skeleton/i);
 });
 

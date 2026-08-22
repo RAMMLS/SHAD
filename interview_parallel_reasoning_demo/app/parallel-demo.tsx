@@ -12,7 +12,7 @@ type Timing = {
 };
 
 const COPY = {
-  prefix: "divisors(196)",
+  prefix: "делители(196)",
   pathA: "196 = 2² × 7²  →  (2 + 1)(2 + 1) = 9",
   pathB: "1 · 2 · 4 · 7 · 14 · 28 · 49 · 98 · 196  →  9",
   summary: "9 = 9",
@@ -35,10 +35,10 @@ const TIMINGS: Record<Mode, Timing> = {
 };
 
 const MASK_TOKENS = [
-  { name: "P0", group: "prefix" }, { name: "P1", group: "prefix" }, { name: "P2", group: "prefix" },
-  { name: "A0", group: "path A" }, { name: "A1", group: "path A" }, { name: "A2", group: "path A" },
-  { name: "B0", group: "path B" }, { name: "B1", group: "path B" }, { name: "B2", group: "path B" },
-  { name: "Σ0", group: "summary" }, { name: "Σ1", group: "summary" }, { name: "C0", group: "continuation" },
+  { name: "П0", group: "prefix" }, { name: "П1", group: "prefix" }, { name: "П2", group: "prefix" },
+  { name: "А0", group: "path A" }, { name: "А1", group: "path A" }, { name: "А2", group: "path A" },
+  { name: "Б0", group: "path B" }, { name: "Б1", group: "path B" }, { name: "Б2", group: "path B" },
+  { name: "Σ0", group: "summary" }, { name: "Σ1", group: "summary" }, { name: "О0", group: "continuation" },
 ];
 
 const GROUP_STARTS = new Set([0, 3, 6, 9, 11]);
@@ -162,7 +162,7 @@ export function ParallelDemo() {
     <main className="visualization" data-mode={mode} data-view={view}>
       <div className="visual-meta" aria-hidden="true">
         <span>Parallel—R1</span>
-        <span>{mode === "parallel" ? "02 workers" : "01 worker"}</span>
+        <span>{mode === "parallel" ? "02 потока" : "01 поток"}</span>
         <time>{elapsed.toFixed(1)} / {config.total.toFixed(1)}</time>
       </div>
 
@@ -178,20 +178,20 @@ export function ParallelDemo() {
           </svg>
 
           <div className={`main-value ${states.prefix}-node`}>
-            <span>input</span>
+            <span>вход</span>
             <strong>{typed(COPY.prefix, progress.prefix, "·")}</strong>
           </div>
 
           <div className={`parallel-token ${states.trigger}-node`}>&lt;Parallel&gt;</div>
 
           <article className={`path-node path-a ${states.pathA}-node`}>
-            <div className="path-id"><b>A</b><span>factorize</span></div>
+            <div className="path-id"><b>А</b><span>разложение</span></div>
             <p>{typed(COPY.pathA, progress.pathA, "·")}</p>
             <i style={{ transform: `scaleX(${progress.pathA})` }} />
           </article>
 
           <article className={`path-node path-b ${states.pathB}-node`}>
-            <div className="path-id"><b>B</b><span>enumerate</span></div>
+            <div className="path-id"><b>Б</b><span>перебор</span></div>
             <p>{typed(COPY.pathB, progress.pathB, "·")}</p>
             <i style={{ transform: `scaleX(${progress.pathB})` }} />
           </article>
@@ -202,20 +202,20 @@ export function ParallelDemo() {
           </div>
 
           <div className={`answer-value ${states.final}-node`}>
-            <span>answer</span>
+            <span>ответ</span>
             <strong>{typed(COPY.final, progress.final, "·")}</strong>
           </div>
         </section>
       ) : (
-        <section className="mask-canvas" aria-label="Структурная attention mask">
-          <div className="mask-axis mask-axis-x">P0 P1 P2&nbsp;&nbsp; A0 A1 A2&nbsp;&nbsp; B0 B1 B2&nbsp;&nbsp; Σ0 Σ1 C0</div>
-          <div className="mask-axis mask-axis-y">P · A · B · Σ · C</div>
-          <div className="mask-grid" role="grid" aria-label="Матрица разрешённого attention">
+        <section className="mask-canvas" aria-label="Структурная маска внимания">
+          <div className="mask-axis mask-axis-x">П0 П1 П2&nbsp;&nbsp; А0 А1 А2&nbsp;&nbsp; Б0 Б1 Б2&nbsp;&nbsp; Σ0 Σ1 О0</div>
+          <div className="mask-axis mask-axis-y">П · А · Б · Σ · О</div>
+          <div className="mask-grid" role="grid" aria-label="Матрица разрешённого внимания">
             {MASK_TOKENS.flatMap((query, queryIndex) => MASK_TOKENS.map((key, keyIndex) => {
               const allowed = allowedAttention(queryIndex, keyIndex);
               const crossBlocked = (query.group === "path A" && key.group === "path B") || (query.group === "path B" && key.group === "path A");
               const className = ["mask-cell", allowed ? "allowed-cell" : "", queryIndex === keyIndex ? "self-cell" : "", !allowed && crossBlocked ? "blocked-cell" : "", GROUP_STARTS.has(keyIndex) ? "group-x" : "", GROUP_STARTS.has(queryIndex) ? "group-y" : ""].filter(Boolean).join(" ");
-              const reason = crossBlocked ? "cross-path attention blocked" : allowed ? "causal attention allowed" : "future token blocked";
+              const reason = crossBlocked ? "внимание между ветвями заблокировано" : allowed ? "причинное внимание разрешено" : "будущий токен заблокирован";
               return <button key={`${query.name}-${key.name}`} type="button" role="gridcell" className={className} aria-label={`${query.name} → ${key.name}: ${reason}`} />;
             }))}
           </div>
@@ -224,14 +224,14 @@ export function ParallelDemo() {
 
       <div className="transport">
         <div className="mode-control" role="group" aria-label="Режим исполнения">
-          <button className={mode === "parallel" ? "selected" : ""} onClick={() => switchMode("parallel")} aria-pressed={mode === "parallel"} type="button">parallel</button>
-          <button className={mode === "serial" ? "selected" : ""} onClick={() => switchMode("serial")} aria-pressed={mode === "serial"} type="button">serial</button>
+          <button className={mode === "parallel" ? "selected" : ""} onClick={() => switchMode("parallel")} aria-pressed={mode === "parallel"} type="button">параллельно</button>
+          <button className={mode === "serial" ? "selected" : ""} onClick={() => switchMode("serial")} aria-pressed={mode === "serial"} type="button">последовательно</button>
         </div>
         <button className="reset-button" onClick={reset} type="button" aria-label="Сбросить демонстрацию">↺</button>
         <button className="play-button" onClick={togglePlay} type="button" aria-label={playing ? "Пауза" : "Запустить"}>{playing ? "Ⅱ" : "▶"}</button>
         <div className="view-control" role="group" aria-label="Представление">
-          <button className={view === "runtime" ? "selected" : ""} onClick={() => setView("runtime")} aria-pressed={view === "runtime"} type="button">flow</button>
-          <button className={view === "mask" ? "selected" : ""} onClick={() => setView("mask")} aria-pressed={view === "mask"} type="button">mask</button>
+          <button className={view === "runtime" ? "selected" : ""} onClick={() => setView("runtime")} aria-pressed={view === "runtime"} type="button">схема</button>
+          <button className={view === "mask" ? "selected" : ""} onClick={() => setView("mask")} aria-pressed={view === "mask"} type="button">маска</button>
         </div>
         <button className="speed-button" onClick={() => setSpeed((current) => current === 1 ? 1.8 : 1)} type="button" aria-label="Изменить скорость">{speed}×</button>
       </div>
