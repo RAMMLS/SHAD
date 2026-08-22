@@ -34,8 +34,9 @@ test("server-renders the Parallel-R1 visualization", async () => {
 });
 
 test("keeps the implementation deterministic and starter-free", async () => {
-  const [component, styles, packageJson] = await Promise.all([
+  const [component, dashboard, styles, packageJson] = await Promise.all([
     readFile(new URL("../app/parallel-demo.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/dashboard.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/globals.css", import.meta.url), "utf8"),
     readFile(new URL("../package.json", import.meta.url), "utf8"),
   ]);
@@ -44,6 +45,9 @@ test("keeps the implementation deterministic and starter-free", async () => {
   assert.match(component, /requestAnimationFrame/);
   assert.match(component, /allowedAttention/);
   assert.match(component, /type Mode = "parallel" \| "serial"/);
+  assert.match(dashboard, /структура ответа/);
+  assert.match(dashboard, /Правильность решения эта метрика не проверяет/);
+  assert.doesNotMatch(dashboard, /валидный формат/i);
   assert.match(styles, /--ground: #292a27/);
   assert.doesNotMatch(styles, /radial-gradient|box-shadow:\s*0 0|text-shadow/i);
   assert.doesNotMatch(packageJson, /react-loading-skeleton|site-creator-vinext-starter/);

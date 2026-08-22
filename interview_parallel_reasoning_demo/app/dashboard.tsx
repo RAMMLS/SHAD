@@ -47,7 +47,7 @@ const METRICS: Record<MetricKey, { label: string; axisLabel: string; source: "tr
   train_loss: { label: "ошибка обучения", axisLabel: "ошибка, без единиц", source: "train", digits: 2 },
   validation_loss: { label: "ошибка проверки", axisLabel: "ошибка, без единиц", source: "train", digits: 2 },
   exact_match: { label: "точность", axisLabel: "точность, %", source: "eval", digits: 0, percent: true },
-  valid_parallel_structure_rate: { label: "валидный формат", axisLabel: "валидный формат, %", source: "eval", digits: 0, percent: true },
+  valid_parallel_structure_rate: { label: "структура ответа", axisLabel: "ответы по шаблону, %", source: "eval", digits: 0, percent: true },
   average_latency_seconds: { label: "задержка", axisLabel: "задержка, с", source: "eval", digits: 2, unit: " с" },
   average_generation_tokens_per_second: { label: "скорость", axisLabel: "скорость, токенов/с", source: "eval", digits: 1, unit: " ток/с" },
 };
@@ -157,6 +157,11 @@ export function Dashboard() {
             <button type="button" key={key} className={metric === key ? "selected" : ""} aria-pressed={metric === key} onClick={() => setMetric(key)}>{METRICS[key].label}</button>
           ))}
         </div>
+        {metric === "valid_parallel_structure_rate" && (
+          <p className="metric-note">
+            Доля ответов, где модель закрыла <code>&lt;Parallel&gt;</code>, записала минимум две ветви <code>&lt;Path&gt;</code> и после них добавила <code>&lt;Summary&gt;</code>. Правильность решения эта метрика не проверяет.
+          </p>
+        )}
         <div className="history-chart" aria-label={`График: ${METRICS[metric].label}`}>
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={history} margin={{ top: 16, right: 20, bottom: 14, left: 12 }}>
@@ -195,7 +200,7 @@ export function Dashboard() {
             <div><span>{VARIANT_LABELS[String(row.variant) as keyof typeof VARIANT_LABELS]}</span><b>шаг {row.step}</b></div>
             <strong>{formatted(row.exact_match, "exact_match")}</strong>
             <dl>
-              <div><dt>валидный формат</dt><dd>{formatted(row.valid_parallel_structure_rate, "valid_parallel_structure_rate")}</dd></div>
+              <div><dt>структура соблюдена</dt><dd>{formatted(row.valid_parallel_structure_rate, "valid_parallel_structure_rate")}</dd></div>
               <div><dt>задержка</dt><dd>{formatted(row.average_latency_seconds, "average_latency_seconds")}</dd></div>
               <div><dt>скорость</dt><dd>{formatted(row.average_generation_tokens_per_second, "average_generation_tokens_per_second")}</dd></div>
             </dl>

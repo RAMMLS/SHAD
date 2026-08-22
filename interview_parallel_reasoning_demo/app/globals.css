@@ -281,6 +281,8 @@ button { color: inherit; }
 .metric-switcher { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 20px 0 8px; }
 .metric-switcher button { padding: 2px 0; border: 0; background: none; color: var(--quiet); cursor: pointer; font: 9px/1 ui-monospace, SFMono-Regular, Menlo, monospace; text-transform: uppercase; }
 .metric-switcher button.selected { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.metric-note { max-width: 780px; margin: 12px 0 4px; color: var(--quiet); font-size: 10px; line-height: 1.45; }
+.metric-note code { color: var(--ink); font: 9px/1 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .history-chart { width: 100%; height: min(43vw, 430px); min-height: 280px; }
 .chart-tooltip { display: grid; gap: 6px; padding: 9px 10px; border: 1px solid var(--line); background: var(--ground); font: 9px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .chart-tooltip span { color: var(--quiet); }
