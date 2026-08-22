@@ -2,6 +2,8 @@
 
 Полноэкранная интерактивная схема для показа механики Parallel-R1 на собеседовании. Это детерминированная учебная визуализация: она не вызывает модель и не выдаёт условную шкалу времени за benchmark статьи.
 
+Hosted version: [parallel-r1-visualization.gravitynode2.chatgpt.site](https://parallel-r1-visualization.gravitynode2.chatgpt.site)
+
 ## Что показано
 
 - fork после специального токена `<Parallel>`;

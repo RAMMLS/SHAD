@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://parallel-r1-visualization.gravitynode2.chatgpt.site"),
   title: "Parallel-R1 — Live Runtime Lab",
   description:
     "Детерминированная интерактивная демонстрация параллельного ризонинга для собеседования в ШАД.",
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     title: "Parallel-R1 — Live Runtime Lab",
     description: "Одна мысль. Две ветви. Один ответ.",
     type: "website",
+    url: "https://parallel-r1-visualization.gravitynode2.chatgpt.site",
     images: [
       {
         url: "/og.png",

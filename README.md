@@ -8,7 +8,7 @@
 - `D_audio_word_count` — воспроизводимый подсчёт целевых слов в 30-часовом аудио.
 - `E_typing_sound` — датасет звуков клавиатуры, анализ и готовый архив отправки.
 - `F_deep_learning_seminar` — аналитический разбор EAGLE-3 и план воспроизведения результатов.
-- `interview_parallel_reasoning_demo` — интерактивная визуализация fork / parallel paths / summary и structural attention mask из Parallel-R1.
+- `interview_parallel_reasoning_demo` — [интерактивная визуализация](https://parallel-r1-visualization.gravitynode2.chatgpt.site) fork / parallel paths / summary и structural attention mask из Parallel-R1.
 
 Все решения и их история объединены в ветке `main`. Исходные тематические
 ветки сохранены как журнал разработки и экспериментов.
