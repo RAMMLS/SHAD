@@ -28,14 +28,16 @@ test("server-renders the Parallel-R1 visualization", async () => {
   assert.match(html, /схема/);
   assert.match(html, /маска/);
   assert.match(html, /визуализация/);
+  assert.match(html, /сценарий/);
   assert.match(html, /метрики/);
   assert.doesNotMatch(html, />parallel<|>serial<|>flow<|>mask<|>input<|>answer<|workers?/i);
   assert.doesNotMatch(html, /Building your site|Your site is taking shape|react-loading-skeleton/i);
 });
 
 test("keeps the implementation deterministic and starter-free", async () => {
-  const [component, dashboard, styles, packageJson] = await Promise.all([
+  const [component, scenario, dashboard, styles, packageJson] = await Promise.all([
     readFile(new URL("../app/parallel-demo.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/decision-scenario.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/dashboard.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/globals.css", import.meta.url), "utf8"),
     readFile(new URL("../package.json", import.meta.url), "utf8"),
@@ -45,6 +47,9 @@ test("keeps the implementation deterministic and starter-free", async () => {
   assert.match(component, /requestAnimationFrame/);
   assert.match(component, /allowedAttention/);
   assert.match(component, /type Mode = "parallel" \| "serial"/);
+  assert.match(scenario, /два будущих/);
+  assert.match(scenario, /метро \+ экспресс/);
+  assert.match(scenario, /requestAnimationFrame/);
   assert.match(dashboard, /структура ответа/);
   assert.match(dashboard, /Правильность решения эта метрика не проверяет/);
   assert.match(dashboard, /сопоставление результатов/);
