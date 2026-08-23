@@ -187,7 +187,7 @@ export function Dashboard() {
       <header className="dashboard-head">
         <div className="dashboard-head-copy">
           <span className="eyebrow">наши данные · маленькая модель · реальное локальное обучение</span>
-          <h1>Наш мини-эксперимент</h1>
+          <h1>Локальное обучение</h1>
           <p>Qwen2.5-0.5B · Apple M3 · 16 задач GSM8K</p>
         </div>
         <div className="data-actions">
@@ -284,10 +284,10 @@ export function Dashboard() {
       </section>
 
       <section className="paper-section">
-        <div className="section-title"><span>Статья №1 · Parallel-R1</span><b>опубликованные данные ↔ наш мини-эксперимент</b></div>
+        <div className="section-title"><span>Статья №1 · Parallel-R1</span><b>опубликованные данные ↔ локальное обучение</b></div>
         <div className="source-pair" aria-label="Источники данных сравнительного графика">
           <div className="source-article"><span>серые столбцы · данные авторов</span><strong>Статья Parallel-R1</strong><small>Qwen3-4B · среднее по четырём математическим наборам</small></div>
-          <div className="source-local"><span>синие столбцы · обучили мы</span><strong>Наш мини-эксперимент</strong><small>Qwen2.5-0.5B · точное совпадение на 16 задачах GSM8K</small></div>
+          <div className="source-local"><span>синие столбцы · обучили мы</span><strong>Локальное обучение</strong><small>Qwen2.5-0.5B · точное совпадение на 16 задачах GSM8K</small></div>
         </div>
         <div className="article-local-chart" aria-label="График точности статьи Parallel-R1 и нашего локального запуска">
           <ResponsiveContainer width="100%" height="100%">

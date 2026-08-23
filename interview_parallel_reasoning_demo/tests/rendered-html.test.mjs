@@ -56,7 +56,7 @@ test("keeps the implementation deterministic and starter-free", async () => {
   assert.match(dashboard, /Правильность решения эта метрика не проверяет/);
   assert.match(dashboard, /сопоставления результатов/);
   assert.match(dashboard, /это не прямой рейтинг моделей/);
-  assert.match(dashboard, /Наш мини-эксперимент/);
+  assert.match(dashboard, /Локальное обучение/);
   assert.match(dashboard, /ReferenceLine/);
   assert.match(dashboard, /контроль до обучения · один замер/);
   assert.match(dashboard, /Результаты статей — не наши модели и не наше обучение/);
