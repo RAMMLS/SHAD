@@ -9,6 +9,7 @@ import {
   Legend,
   Line,
   LineChart,
+  ReferenceLine,
   ResponsiveContainer,
   Tooltip,
   XAxis,
@@ -44,7 +45,7 @@ type MetricKey =
 
 const COLORS = { base: "#e7e4dc", article: "#b9b8b0", sequential_sft: "#f0795e", parallel_sft: "#7888ff" };
 const TRAINED_VARIANTS = new Set(["sequential_sft", "parallel_sft"]);
-const VARIANT_LABELS = { base: "База", sequential_sft: "Последовательное SFT", parallel_sft: "Параллельное SFT" };
+const VARIANT_LABELS = { base: "Исходная модель", sequential_sft: "Наше последовательное SFT", parallel_sft: "Наше параллельное SFT" };
 const METRICS: Record<MetricKey, { label: string; axisLabel: string; source: "train" | "eval"; digits: number; percent?: boolean; unit?: string }> = {
   train_loss: { label: "ошибка обучения", axisLabel: "ошибка, без единиц", source: "train", digits: 2 },
   validation_loss: { label: "ошибка проверки", axisLabel: "ошибка, без единиц", source: "train", digits: 2 },
@@ -81,14 +82,13 @@ function wideHistory(rows: Row[], metric: MetricKey) {
     byStep.set(step, point);
   }
 
-  const base = rows.find((row) => row.variant === "base");
-  if (base && base[metric] !== null && base[metric] !== undefined) {
-    if (!byStep.has(0)) byStep.set(0, { step: 0 });
-    const baseValue = number(base[metric]);
-    for (const point of byStep.values()) point.base = baseValue;
-  }
-
   return [...byStep.values()].sort((left, right) => left.step - right.step);
+}
+
+function baselineMetric(rows: Row[], metric: MetricKey) {
+  const base = rows.find((row) => row.variant === "base");
+  if (!base || base[metric] === null || base[metric] === undefined) return null;
+  return number(base[metric]);
 }
 
 function finalRows(rows: Row[]) {
@@ -134,7 +134,8 @@ export function Dashboard() {
 
   const sourceRows = useMemo(() => !data ? [] : METRICS[metric].source === "train" ? data.training_history : data.evaluation_history, [data, metric]);
   const history = useMemo(() => wideHistory(sourceRows, metric), [sourceRows, metric]);
-  const hasBaseSeries = history.some((row) => typeof row.base === "number");
+  const baselineValue = useMemo(() => baselineMetric(sourceRows, metric), [sourceRows, metric]);
+  const hasBaseline = baselineValue !== null;
   const finals = useMemo(() => finalRows(data?.evaluation_history ?? []), [data]);
   const aprBudget = data?.paper_benchmarks.apr.equal_budget ?? [];
   const localComparison = useMemo(() => {
@@ -184,9 +185,10 @@ export function Dashboard() {
   return (
     <main className="dashboard">
       <header className="dashboard-head">
-        <div>
-          <span className="eyebrow">{data.experiment.id}</span>
-          <h1>Динамика обучения</h1>
+        <div className="dashboard-head-copy">
+          <span className="eyebrow">наши данные · маленькая модель · реальное локальное обучение</span>
+          <h1>Наш мини-эксперимент</h1>
+          <p>Qwen2.5-0.5B · Apple M3 · 16 задач GSM8K</p>
         </div>
         <div className="data-actions">
           <a href="/data/parallel_r1_benchmarks.xlsx" download>скачать Excel</a>
@@ -211,9 +213,9 @@ export function Dashboard() {
           </p>
         )}
         <p className="metric-origin">
-          {hasBaseSeries
-            ? "Три серии нашего воспроизведения: исходная модель без дообучения, последовательное SFT и параллельное SFT. Результаты статей показаны отдельно ниже."
-            : "Здесь две кривые нашего обучения. У исходной модели нет кривой ошибки: её не обучали, поэтому для неё train loss и validation loss не измерялись."}
+          {hasBaseline
+            ? "Две цветные линии — модели, которые мы обучали сами. Штриховая черта — один контрольный замер исходной модели до обучения, а не третья история обучения."
+            : "Две цветные линии — модели, которые мы обучали сами. Контрольной черты нет: исходная модель не обучалась, поэтому для неё train loss и validation loss не измерялись."}
         </p>
         <div className="history-chart" aria-label={`График: ${METRICS[metric].label}`}>
           <ResponsiveContainer width="100%" height="100%">
@@ -239,16 +241,25 @@ export function Dashboard() {
                 label={{ value: METRICS[metric].axisLabel, angle: -90, position: "insideLeft", offset: 0, fill: "#9c9c94", fontSize: 9 }}
               />
               <Tooltip content={<MetricTooltip metric={metric} />} cursor={{ stroke: "#e7e4dc", strokeDasharray: "3 5" }} />
-              {hasBaseSeries && <Line type="linear" dataKey="base" stroke={COLORS.base} strokeWidth={1.5} strokeDasharray="7 6" dot={false} activeDot={{ r: 3, fill: COLORS.base }} connectNulls isAnimationActive={false} />}
+              {baselineValue !== null && (
+                <ReferenceLine
+                  y={baselineValue}
+                  stroke={COLORS.base}
+                  strokeWidth={1.5}
+                  strokeDasharray="7 6"
+                  ifOverflow="extendDomain"
+                  label={{ value: `исходная модель до обучения · ${formatted(baselineValue, metric)}`, position: "insideTopRight", fill: COLORS.base, fontSize: 9 }}
+                />
+              )}
               <Line type="monotone" dataKey="sequential_sft" stroke={COLORS.sequential_sft} strokeWidth={2} dot={{ r: 2, fill: COLORS.sequential_sft }} connectNulls />
               <Line type="monotone" dataKey="parallel_sft" stroke={COLORS.parallel_sft} strokeWidth={2} dot={{ r: 2, fill: COLORS.parallel_sft }} connectNulls />
             </LineChart>
           </ResponsiveContainer>
         </div>
         <div className="chart-legend">
-          {hasBaseSeries && <span className="base">наша база · без дообучения</span>}
-          <span className="coral">наш последовательный SFT</span>
-          <span className="blue">наш параллельный SFT</span>
+          {hasBaseline && <span className="base">контроль до обучения · один замер</span>}
+          <span className="coral">обучили сами · последовательно</span>
+          <span className="blue">обучили сами · параллельно</span>
           <i>{uploadState}</i>
         </div>
       </section>
@@ -256,7 +267,7 @@ export function Dashboard() {
       <section className="local-grid" aria-label="Итоговые локальные метрики">
         {finals.map((row) => (
           <article className="run-card" key={String(row.variant)}>
-            <div><span>{VARIANT_LABELS[String(row.variant) as keyof typeof VARIANT_LABELS]}</span><b>шаг {row.step}</b></div>
+            <div><span>{VARIANT_LABELS[String(row.variant) as keyof typeof VARIANT_LABELS]}</span><b>{row.variant === "base" ? "до обучения" : `шаг ${row.step}`}</b></div>
             <strong>{formatted(row.exact_match, "exact_match")}</strong>
             <dl>
               <div><dt>структура соблюдена</dt><dd>{formatted(row.valid_parallel_structure_rate, "valid_parallel_structure_rate")}</dd></div>
@@ -267,8 +278,17 @@ export function Dashboard() {
         ))}
       </section>
 
+      <section className="source-break" aria-label="Переход к результатам статей">
+        <span>дальше — сравнение с публикациями</span>
+        <strong>Результаты статей — не наши модели и не наше обучение</strong>
+      </section>
+
       <section className="paper-section">
-        <div className="section-title"><span>Parallel-R1 · сопоставление результатов</span><b>статья ↔ наш запуск</b></div>
+        <div className="section-title"><span>Статья №1 · Parallel-R1</span><b>опубликованные данные ↔ наш мини-эксперимент</b></div>
+        <div className="source-pair" aria-label="Источники данных сравнительного графика">
+          <div className="source-article"><span>серые столбцы · данные авторов</span><strong>Статья Parallel-R1</strong><small>Qwen3-4B · среднее по четырём математическим наборам</small></div>
+          <div className="source-local"><span>синие столбцы · обучили мы</span><strong>Наш мини-эксперимент</strong><small>Qwen2.5-0.5B · точное совпадение на 16 задачах GSM8K</small></div>
+        </div>
         <div className="article-local-chart" aria-label="График точности статьи Parallel-R1 и нашего локального запуска">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={articleLocalChart} margin={{ top: 30, right: 18, bottom: 14, left: 8 }}>
@@ -303,7 +323,7 @@ export function Dashboard() {
             </BarChart>
           </ResponsiveContainer>
         </div>
-        <p className="comparison-note">На графике видны оба источника и три подхода. Статья: Qwen3-4B, среднее по четырём математическим наборам; наш прогон: Qwen2.5-0.5B, точное совпадение на 16 задачах GSM8K. Поэтому сравниваем направление изменения относительно своей базы, а не объявляем большие проценты победителем.</p>
+        <p className="comparison-note">Одинаковая шкала нужна для сопоставления результатов, но это не прямой рейтинг: модели и задания разные. Сравниваем каждый последовательный и параллельный подход прежде всего с его собственной исходной моделью.</p>
         <div className="paper-table">
           <div className="paper-row paper-row-head"><span>метод</span><span>точность</span><span>к своей базе</span><span>ответы по шаблону</span></div>
           <div className="paper-group"><span>Статья · Qwen3-4B · среднее по AIME25, AIME24, AMC23 и MATH</span></div>
@@ -329,7 +349,7 @@ export function Dashboard() {
       </section>
 
       <section className="apr-grid">
-        <div className="section-title"><span>APR · статья №2</span><b>Countdown · 228M</b></div>
+        <div className="section-title"><span>Статья №2 · APR · только данные авторов</span><b>не наш прогон · Countdown · 228M</b></div>
         <div className="apr-chart" aria-label="Точность APR при равном бюджете">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={aprBudget} layout="vertical" margin={{ top: 8, right: 18, bottom: 14, left: 34 }}>
