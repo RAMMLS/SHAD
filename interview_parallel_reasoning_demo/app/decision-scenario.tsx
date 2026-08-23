@@ -68,6 +68,11 @@ export function DecisionScenario() {
   const taxiProgress = progressOf(timing.taxi, elapsed);
   const railProgress = progressOf(timing.rail, elapsed);
   const decisionProgress = progressOf(timing.decision, elapsed);
+  const phase = elapsed < timing.context[1]
+    ? "условие: успеть до закрытия посадки"
+    : elapsed < timing.decision[0]
+      ? mode === "parallel" ? "оба маршрута проверяются одновременно" : "маршруты проверяются по очереди"
+      : "сравнение закончено — собираем одно решение";
 
   useEffect(() => {
     if (!playing) return;
@@ -132,12 +137,17 @@ export function DecisionScenario() {
       </div>
 
       <section className="future-stage" aria-label="Жизненный пример параллельного мышления: выбор пути в аэропорт">
+        <div className="scenario-heading">
+          <span>жизненный пример Parallel-R1</span>
+          <strong>как успеть на рейс</strong>
+          <small>две ветви отдельно оценивают время и риск</small>
+        </div>
         <header className={`scenario-brief ${stateOf(timing.context, elapsed)}`}>
           <div>
             <span>сейчас</span>
             <strong>17:12</strong>
           </div>
-          <p style={{ opacity: contextProgress }}>
+          <p style={{ opacity: 0.65 + contextProgress * 0.35 }}>
             дождь <i /> час пик
           </p>
           <div>
@@ -189,6 +199,7 @@ export function DecisionScenario() {
           </article>
         </div>
 
+        <div className="scenario-phase" aria-live="polite"><span>сейчас</span><strong>{phase}</strong></div>
         <div className={`scenario-decision ${stateOf(timing.decision, elapsed)}`} style={{ opacity: decisionProgress }} aria-live="polite">
           <span>&lt;Summary&gt;</span>
           <strong>метро → экспресс</strong>
