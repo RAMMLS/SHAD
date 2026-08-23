@@ -39,3 +39,14 @@ npm test
 
 - [Parallel-R1: Towards Parallel Thinking via Reinforcement Learning](https://arxiv.org/abs/2509.07980)
 - [zhengkid/Parallel-R1](https://github.com/zhengkid/Parallel-R1)
+
+## Русский перевод статьи
+
+- [Полный перевод в Markdown](research/Parallel_R1_2509.07980v2_полный_перевод_RU.md)
+- [Свёрстанный PDF](../output/pdf/Parallel_R1_2509.07980v2_полный_перевод_RU.pdf)
+
+PDF воспроизводимо собирается из Markdown и четырёх иллюстраций:
+
+```bash
+python3 research/build_parallel_r1_russian_pdf.py
+```
